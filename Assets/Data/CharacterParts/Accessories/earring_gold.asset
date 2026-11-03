@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9af035e5a638a4799b0c7eea6829df6c, type: 3}
+  m_Name: earring_gold
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterPart
+  slot: 100
+  walk:
+    down:
+    - {fileID: 836255049, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: -749386444, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: -225159027, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: 1957618198, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: 1037538353, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: -1353654835, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: 458176110, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: 2131808124, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    up:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    right:
+    - {fileID: 225790162, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: 140548619, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: -1943834688, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: -1653239309, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: -528244568, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: -1385941982, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: -741701391, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: 1230822342, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    left:
+    - {fileID: -181334121, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: 833902728, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: -4685438, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: -1482984100, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: 1402999473, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: 2041813712, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: 1027458291, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}
+    - {fileID: -1708619375, guid: 9bcb039bb58d549f59f23a85c64740a9, type: 3}

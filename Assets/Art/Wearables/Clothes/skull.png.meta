@@ -1,0 +1,2039 @@
+fileFormatVersion: 2
+guid: dbeaf1fd4f5bb4bd08e68adf7e7ede40
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3560852360957142242
+    second: skull_0
+  - first:
+      213: -8364288843974125302
+    second: skull_1
+  - first:
+      213: -4735518424326773910
+    second: skull_2
+  - first:
+      213: -7240170940732982824
+    second: skull_3
+  - first:
+      213: 7426374382577730863
+    second: skull_4
+  - first:
+      213: 2473236760306093928
+    second: skull_5
+  - first:
+      213: -5083441818905283321
+    second: skull_6
+  - first:
+      213: 9214178653601667702
+    second: skull_7
+  - first:
+      213: 9088645747949005959
+    second: skull_8
+  - first:
+      213: 6209811643064502694
+    second: skull_9
+  - first:
+      213: 2643512183824930599
+    second: skull_10
+  - first:
+      213: -69237984613756521
+    second: skull_11
+  - first:
+      213: -8523189754874938962
+    second: skull_12
+  - first:
+      213: -8642288604611012844
+    second: skull_13
+  - first:
+      213: 523501383259732580
+    second: skull_14
+  - first:
+      213: 3156155800439709916
+    second: skull_15
+  - first:
+      213: -3819694214127756243
+    second: skull_16
+  - first:
+      213: -1001927953130038740
+    second: skull_17
+  - first:
+      213: -1471798578565794788
+    second: skull_18
+  - first:
+      213: -1225006102900062764
+    second: skull_19
+  - first:
+      213: 3544708783255833993
+    second: skull_20
+  - first:
+      213: -1007661482230843508
+    second: skull_21
+  - first:
+      213: -6830703881124403111
+    second: skull_22
+  - first:
+      213: -303761209324610727
+    second: skull_23
+  - first:
+      213: 6111746203615982373
+    second: skull_24
+  - first:
+      213: -2655490404731851834
+    second: skull_25
+  - first:
+      213: 9215993096179426287
+    second: skull_26
+  - first:
+      213: 4188521356800585703
+    second: skull_27
+  - first:
+      213: 1579899114714471093
+    second: skull_28
+  - first:
+      213: 7654758140098183031
+    second: skull_29
+  - first:
+      213: -9190749012263922940
+    second: skull_30
+  - first:
+      213: 6045840364767210369
+    second: skull_31
+  - first:
+      213: -3439976042128659573
+    second: skull_32
+  - first:
+      213: 8737822908334426067
+    second: skull_33
+  - first:
+      213: 2702736527436475347
+    second: skull_34
+  - first:
+      213: 6865629382859259269
+    second: skull_35
+  - first:
+      213: -4053603523077283377
+    second: skull_36
+  - first:
+      213: -7720491718976217962
+    second: skull_37
+  - first:
+      213: -7020147480584282480
+    second: skull_38
+  - first:
+      213: 2933352439956708960
+    second: skull_39
+  - first:
+      213: -3711797678267594866
+    second: skull_40
+  - first:
+      213: 7875877372416547817
+    second: skull_41
+  - first:
+      213: 684227668987227372
+    second: skull_42
+  - first:
+      213: -4316796929705482025
+    second: skull_43
+  - first:
+      213: -696080022465644558
+    second: skull_44
+  - first:
+      213: -5266562775308829804
+    second: skull_45
+  - first:
+      213: 3953863519792814403
+    second: skull_46
+  - first:
+      213: -7053588313136777645
+    second: skull_47
+  - first:
+      213: 2477251789075560249
+    second: skull_48
+  - first:
+      213: 7612594946986178959
+    second: skull_49
+  - first:
+      213: -1198706362175044719
+    second: skull_50
+  - first:
+      213: -6624553887445205507
+    second: skull_51
+  - first:
+      213: -4554593231385305263
+    second: skull_52
+  - first:
+      213: 1096728983061837597
+    second: skull_53
+  - first:
+      213: 8128107838535923676
+    second: skull_54
+  - first:
+      213: -2207427336510662736
+    second: skull_55
+  - first:
+      213: 4594742832312964183
+    second: skull_56
+  - first:
+      213: 5519678020260469746
+    second: skull_57
+  - first:
+      213: 8777867322899548845
+    second: skull_58
+  - first:
+      213: -1325751700818060882
+    second: skull_59
+  - first:
+      213: -109153150812576914
+    second: skull_60
+  - first:
+      213: -4039741070785864342
+    second: skull_61
+  - first:
+      213: -879795053091717418
+    second: skull_62
+  - first:
+      213: 4488158537031752211
+    second: skull_63
+  - first:
+      213: -9184624391172284709
+    second: skull_64
+  - first:
+      213: -4287708312112619340
+    second: skull_65
+  - first:
+      213: 5841537566262348165
+    second: skull_66
+  - first:
+      213: -8763317182879811685
+    second: skull_67
+  - first:
+      213: 997963131471658071
+    second: skull_68
+  - first:
+      213: -3297751383135968298
+    second: skull_69
+  - first:
+      213: -2247230610203827713
+    second: skull_70
+  - first:
+      213: 9177473401568290346
+    second: skull_71
+  - first:
+      213: 7518507518173275443
+    second: skull_72
+  - first:
+      213: 7190266953344789709
+    second: skull_73
+  - first:
+      213: -4997692634321710321
+    second: skull_74
+  - first:
+      213: 6146097256086715666
+    second: skull_75
+  - first:
+      213: 4559066897970811351
+    second: skull_76
+  - first:
+      213: 7287956664319172353
+    second: skull_77
+  - first:
+      213: 1978859983260943840
+    second: skull_78
+  - first:
+      213: -5732791916911597653
+    second: skull_79
+  - first:
+      213: -8084452761385090590
+    second: skull_80
+  - first:
+      213: -7012164068706322112
+    second: skull_81
+  - first:
+      213: -7946642741671228037
+    second: skull_82
+  - first:
+      213: 801617135215407047
+    second: skull_83
+  - first:
+      213: -6231266443602577161
+    second: skull_84
+  - first:
+      213: -1995918692307392497
+    second: skull_85
+  - first:
+      213: 2971473575894318942
+    second: skull_86
+  - first:
+      213: 1874564257529683716
+    second: skull_87
+  - first:
+      213: 8667679690437736777
+    second: skull_88
+  - first:
+      213: 5757572609399064761
+    second: skull_89
+  - first:
+      213: -4540403080236834787
+    second: skull_90
+  - first:
+      213: 1905541818359163117
+    second: skull_91
+  - first:
+      213: -4557076267173615613
+    second: skull_92
+  - first:
+      213: 1214376680112222774
+    second: skull_93
+  - first:
+      213: 6334173317040248561
+    second: skull_94
+  - first:
+      213: -438220222354483387
+    second: skull_95
+  - first:
+      213: -5299996532574352225
+    second: skull_96
+  - first:
+      213: 5130367190098333102
+    second: skull_97
+  - first:
+      213: -5992921198991705593
+    second: skull_98
+  - first:
+      213: -253691170546360467
+    second: skull_99
+  - first:
+      213: -2010940977822362113
+    second: skull_100
+  - first:
+      213: 777656258128531453
+    second: skull_101
+  - first:
+      213: 5050803561521724898
+    second: skull_102
+  - first:
+      213: -3359996060096888368
+    second: skull_103
+  - first:
+      213: 8183414044781109610
+    second: skull_104
+  - first:
+      213: 3607255022172618445
+    second: skull_105
+  - first:
+      213: 1746871578544064314
+    second: skull_106
+  - first:
+      213: -1648754355409366197
+    second: skull_107
+  - first:
+      213: -6170254492056541818
+    second: skull_108
+  - first:
+      213: 1316444830296717735
+    second: skull_109
+  - first:
+      213: 7976945128734306465
+    second: skull_110
+  - first:
+      213: 558054190509680690
+    second: skull_111
+  - first:
+      213: 3117076555601285411
+    second: skull_112
+  - first:
+      213: 3371887388731589328
+    second: skull_113
+  - first:
+      213: -6523602453828176545
+    second: skull_114
+  - first:
+      213: -8572745921514303287
+    second: skull_115
+  - first:
+      213: -6182304711278772501
+    second: skull_116
+  - first:
+      213: -7078111379245198965
+    second: skull_117
+  - first:
+      213: 4268031958495837679
+    second: skull_118
+  - first:
+      213: -4600831474507415864
+    second: skull_119
+  - first:
+      213: -8869120847748633125
+    second: skull_120
+  - first:
+      213: 6719263782166096963
+    second: skull_121
+  - first:
+      213: -3762898737115657321
+    second: skull_122
+  - first:
+      213: 263777819088920499
+    second: skull_123
+  - first:
+      213: -4795066445506550572
+    second: skull_124
+  - first:
+      213: -4108409334325457892
+    second: skull_125
+  - first:
+      213: -2656186222264860714
+    second: skull_126
+  - first:
+      213: -6466252982859819470
+    second: skull_127
+  - first:
+      213: 2197311517071113290
+    second: skull_128
+  - first:
+      213: -2574189213911435849
+    second: skull_129
+  - first:
+      213: -6849113807829511963
+    second: skull_130
+  - first:
+      213: -2308433380312997649
+    second: skull_131
+  - first:
+      213: 5335765994946154156
+    second: skull_132
+  - first:
+      213: -4307950897502545727
+    second: skull_133
+  - first:
+      213: 6545731708026555324
+    second: skull_134
+  - first:
+      213: 6007539234968356082
+    second: skull_135
+  - first:
+      213: 6289714345005266348
+    second: skull_136
+  - first:
+      213: 4097014860191315104
+    second: skull_137
+  - first:
+      213: -9008831549765507145
+    second: skull_138
+  - first:
+      213: -2625939650389068664
+    second: skull_139
+  - first:
+      213: -7369645523528250161
+    second: skull_140
+  - first:
+      213: 1619038650118554459
+    second: skull_141
+  - first:
+      213: -2643148064153127506
+    second: skull_142
+  - first:
+      213: 7210050305583621035
+    second: skull_143
+  - first:
+      213: -863684596367681574
+    second: skull_144
+  - first:
+      213: 2374809776818249032
+    second: skull_145
+  - first:
+      213: 9164308129287048973
+    second: skull_146
+  - first:
+      213: 8873968921867395469
+    second: skull_147
+  - first:
+      213: -3196515800466303908
+    second: skull_148
+  - first:
+      213: 1570412704548144731
+    second: skull_149
+  - first:
+      213: 1927427183755458941
+    second: skull_150
+  - first:
+      213: 7658169602054439548
+    second: skull_151
+  - first:
+      213: -7911725834725389817
+    second: skull_152
+  - first:
+      213: 8369589347830010548
+    second: skull_153
+  - first:
+      213: -5975770537175184006
+    second: skull_154
+  - first:
+      213: 426721633071887871
+    second: skull_155
+  - first:
+      213: 7891130099587400422
+    second: skull_156
+  - first:
+      213: -3771890012723057163
+    second: skull_157
+  - first:
+      213: 7207042969764149205
+    second: skull_158
+  - first:
+      213: -5968221646935712684
+    second: skull_159
+  - first:
+      213: 9068326223848102297
+    second: skull_160
+  - first:
+      213: -8012127782434096338
+    second: skull_161
+  - first:
+      213: -5577905826612818945
+    second: skull_162
+  - first:
+      213: -5798339308069914483
+    second: skull_163
+  - first:
+      213: -4784200690988519516
+    second: skull_164
+  - first:
+      213: -4407417390356835951
+    second: skull_165
+  - first:
+      213: -8264702212403627369
+    second: skull_166
+  - first:
+      213: -2589930047615005896
+    second: skull_167
+  - first:
+      213: -5631594088308327478
+    second: skull_168
+  - first:
+      213: 6707460656202319680
+    second: skull_169
+  - first:
+      213: -6429109616167973127
+    second: skull_170
+  - first:
+      213: 4882494222712840747
+    second: skull_171
+  - first:
+      213: -3669847837925046956
+    second: skull_172
+  - first:
+      213: 7919516644670589848
+    second: skull_173
+  - first:
+      213: 6733628812351237879
+    second: skull_174
+  - first:
+      213: -7159351669968281802
+    second: skull_175
+  - first:
+      213: -3409379409899501298
+    second: skull_176
+  - first:
+      213: 2058590688088607572
+    second: skull_177
+  - first:
+      213: 919907035152585869
+    second: skull_178
+  - first:
+      213: 5984127618453948850
+    second: skull_179
+  - first:
+      213: 5401603330079437315
+    second: skull_180
+  - first:
+      213: 5431411405868123258
+    second: skull_181
+  - first:
+      213: 2522180075292657878
+    second: skull_182
+  - first:
+      213: 6870911656983195698
+    second: skull_183
+  - first:
+      213: -857803232342514893
+    second: skull_184
+  - first:
+      213: 285957383631732659
+    second: skull_185
+  - first:
+      213: -1301273697058965920
+    second: skull_186
+  - first:
+      213: -2485956388979925549
+    second: skull_187
+  - first:
+      213: -9184003852244842529
+    second: skull_188
+  - first:
+      213: -5726454989773190892
+    second: skull_189
+  - first:
+      213: 2504659427976101029
+    second: skull_190
+  - first:
+      213: 8485912343742658883
+    second: skull_191
+  - first:
+      213: 3926677225240297557
+    second: skull_192
+  - first:
+      213: -3112568427742818743
+    second: skull_193
+  - first:
+      213: 6560098159927526785
+    second: skull_194
+  - first:
+      213: 8782852616134971101
+    second: skull_195
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: skull_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22e0c24c42f0c4c4e99c2a5e879355a3
+      internalID: -1382512704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b99663deed80846778cb1ad675ae3146
+      internalID: -1362291371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce89ecbcf16f042edb51dfa7f9d34d8d
+      internalID: -79656979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 039db6159caf1431ba3337d1367ba879
+      internalID: 1183347605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6661a4f6b6bf42b187a1b276c665a81
+      internalID: 1142781419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 965edb156c1cc4556ada9a14ff5ce1f0
+      internalID: 1729942498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3242c14ae6ec04798947197d98d0a58b
+      internalID: 1701126816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 897f2d2940e5d42b2ad6e5684c7f0b62
+      internalID: -687955310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c02836c91a4b428ba3ee75f666f151c
+      internalID: -232048753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 702e352b28cf04757a5f8061774f20e4
+      internalID: -1297345971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79f0b8a76c83641cd89b5368be93d1fc
+      internalID: -854732065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed4fc1e59b14a446f806d63232838f45
+      internalID: 1173947119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ee9e22b4296e412fbf77e4711bc42b5
+      internalID: -905724013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df939de0b31264cd2b811024f964ad55
+      internalID: 1552390199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc8d7347718174a52bd37e7c4d41feaf
+      internalID: -1830337558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24791ecc8d15a4023a206265a872bf3a
+      internalID: 1373880559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f51f704a38d6d479d83bbbde437d9e66
+      internalID: 733520845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f34f23e0b5774d76a68fe921cbb5cf0
+      internalID: 197962692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 311e7cb6197454ca38ba1877fc6bc821
+      internalID: 1508033798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adb8cccc0be8b44c39615da93c92d586
+      internalID: -1591523370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7602b07f411c547dd8b2844184fbd62f
+      internalID: -1430648738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1b2de86861ed4a3a91ae372927876b0
+      internalID: -732119736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7402e209170f3462ba958b62ec1ff9db
+      internalID: 1286250363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 191b1f394fad0450798ffebfa1d6960c
+      internalID: -1218146304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae0a3dea0635342808b346a981216213
+      internalID: -818443446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d1db9e8905164bbe847b146d7673484
+      internalID: 2068288198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 092c16c13735e4789b4d64a1bc44b12a
+      internalID: -1710644947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b86f1794c68247899fba0d1c2b8efb8
+      internalID: -1827133890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa6e115e2da334f379f2f2eea978bb3d
+      internalID: -298055455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36e7d3aace2344852b18c4e4fcd277f0
+      internalID: -193003786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a33c6a78060247c3b89d2c2e2adab96
+      internalID: -618499267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9a14b1e719f2416e9bf0c05f730fb7b
+      internalID: -321999336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22b0a9bca50c34dd6aa80275e0e445a6
+      internalID: -1791109888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53045cfabdf7b4623add4fd57b68e24f
+      internalID: -1544799110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2c2de9200b49421d85917752e91dd9c
+      internalID: -1919624204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f65bf72b3e90a40f0bc1e3797ab3db55
+      internalID: 1311756567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79bcfede3516642c2af4f25a92ab6dff
+      internalID: -2109226149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e884967a6d4534120ac4912b6c94cc4e
+      internalID: 1914727686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf1ec6e4cfaa94e788b972b6ab1535f1
+      internalID: -198142686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4e5ca0c8d17d40bf82e0e74cc72c561
+      internalID: -1002110820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 195926e30fb3d44d1ae43d055894e8f7
+      internalID: -1431822387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4e6e542c737d46529d1346afb32c66c
+      internalID: 215075567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96c176f3f033c45249e0f095a5648185
+      internalID: -362236268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0b5cf9a114c646d1bd06caf398eaad7
+      internalID: 1847884829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ca588f66653a4bb9be71a8b4a472f98
+      internalID: 1135242131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45b58365cdb7e4d11a90de03a3b9f8e5
+      internalID: 1710821887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0a9d7f78a8204071af775a7b147673e
+      internalID: 606090300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6d93f3da6db94f5e9e0a42b27139291
+      internalID: 380679517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b75ce0ccf16fa4f7eb116d0ef490882a
+      internalID: 586188873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9217b121eb6604fa5a920b6fb04b5076
+      internalID: 394173577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c13866affce894d399fec35c8217a6e8
+      internalID: -1978835474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcd0a7124072f4dbe9e2cd11a5e106ae
+      internalID: 1498921563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88fb4478c94c940529ea40140144f4f8
+      internalID: -717371154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd89ee358aad74a149a734edbd5215ca
+      internalID: 1931718254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a1603cb9ea88440c84bb90433f9e704
+      internalID: -68135202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 245b054c8b5f14172ae2ecc1dfe90663
+      internalID: 2083738117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d999c05b833445318f732ad6b971ed2
+      internalID: 444673964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skull_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a437f2a64d0394e8a880d6970d4deca4
+      internalID: -299058092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4e7c4890d57a3492fbf020f938fa2a2a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      skull_block_0_0: 586188873
+      skull_block_1_0: 394173577
+      skull_block_2_0: -1978835474
+      skull_block_3_0: 1498921563
+      skull_die_0_0: 444673964
+      skull_die_0_1: -299058092
+      skull_hurt_0_0: -717371154
+      skull_hurt_1_0: 1931718254
+      skull_hurt_2_0: -68135202
+      skull_hurt_3_0: 2083738117
+      skull_sword_0_0: -1791109888
+      skull_sword_0_1: -1544799110
+      skull_sword_0_2: -1919624204
+      skull_sword_0_3: 1311756567
+      skull_sword_1_0: -2109226149
+      skull_sword_1_1: 1914727686
+      skull_sword_1_2: -198142686
+      skull_sword_1_3: -1002110820
+      skull_sword_2_0: -1431822387
+      skull_sword_2_1: 215075567
+      skull_sword_2_2: -362236268
+      skull_sword_2_3: 1847884829
+      skull_sword_3_0: 1135242131
+      skull_sword_3_1: 1710821887
+      skull_sword_3_2: 606090300
+      skull_sword_3_3: 380679517
+      skull_walk_0_0: -1382512704
+      skull_walk_0_1: -1362291371
+      skull_walk_0_2: -79656979
+      skull_walk_0_3: 1183347605
+      skull_walk_0_4: 1142781419
+      skull_walk_0_5: 1729942498
+      skull_walk_0_6: 1701126816
+      skull_walk_0_7: -687955310
+      skull_walk_1_0: -232048753
+      skull_walk_1_1: -1297345971
+      skull_walk_1_2: -854732065
+      skull_walk_1_3: 1173947119
+      skull_walk_1_4: -905724013
+      skull_walk_1_5: 1552390199
+      skull_walk_1_6: -1830337558
+      skull_walk_1_7: 1373880559
+      skull_walk_2_0: 733520845
+      skull_walk_2_1: 197962692
+      skull_walk_2_2: 1508033798
+      skull_walk_2_3: -1591523370
+      skull_walk_2_4: -1430648738
+      skull_walk_2_5: -732119736
+      skull_walk_2_6: 1286250363
+      skull_walk_2_7: -1218146304
+      skull_walk_3_0: -818443446
+      skull_walk_3_1: 2068288198
+      skull_walk_3_2: -1710644947
+      skull_walk_3_3: -1827133890
+      skull_walk_3_4: -298055455
+      skull_walk_3_5: -193003786
+      skull_walk_3_6: -618499267
+      skull_walk_3_7: -321999336
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

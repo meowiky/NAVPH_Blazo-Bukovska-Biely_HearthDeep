@@ -1,0 +1,2039 @@
+fileFormatVersion: 2
+guid: 33f30c15dcfe044459b89874c7eb27d6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2267047184567670442
+    second: stripe_0
+  - first:
+      213: -3162963440514571457
+    second: stripe_1
+  - first:
+      213: -5808162672334724381
+    second: stripe_2
+  - first:
+      213: 4502839382564221574
+    second: stripe_3
+  - first:
+      213: 6854443225610922302
+    second: stripe_4
+  - first:
+      213: 8450445362584413477
+    second: stripe_5
+  - first:
+      213: -6272612404193415050
+    second: stripe_6
+  - first:
+      213: 8554588830854739337
+    second: stripe_7
+  - first:
+      213: -4880804780182161360
+    second: stripe_8
+  - first:
+      213: -6336021057788471438
+    second: stripe_9
+  - first:
+      213: 7701280093957876654
+    second: stripe_10
+  - first:
+      213: 614873504600088401
+    second: stripe_11
+  - first:
+      213: 1673897975681034413
+    second: stripe_12
+  - first:
+      213: -3844582737345336031
+    second: stripe_13
+  - first:
+      213: -1096404423959570754
+    second: stripe_14
+  - first:
+      213: 651870775947883765
+    second: stripe_15
+  - first:
+      213: -2429319501552155685
+    second: stripe_16
+  - first:
+      213: -7023541094575613629
+    second: stripe_17
+  - first:
+      213: -8969281732921263878
+    second: stripe_18
+  - first:
+      213: -2909520841186761117
+    second: stripe_19
+  - first:
+      213: -458901654431933796
+    second: stripe_20
+  - first:
+      213: 8395017871065902272
+    second: stripe_21
+  - first:
+      213: -4444144920907959958
+    second: stripe_22
+  - first:
+      213: 745900851202059037
+    second: stripe_23
+  - first:
+      213: 1331754803203781644
+    second: stripe_24
+  - first:
+      213: -8266398619344576391
+    second: stripe_25
+  - first:
+      213: 7485407053513840876
+    second: stripe_26
+  - first:
+      213: -7936628064009896361
+    second: stripe_27
+  - first:
+      213: 3487020177951627001
+    second: stripe_28
+  - first:
+      213: 837609181912051468
+    second: stripe_29
+  - first:
+      213: 5067987172723867546
+    second: stripe_30
+  - first:
+      213: 1088880014313392929
+    second: stripe_31
+  - first:
+      213: -3455586963935709821
+    second: stripe_32
+  - first:
+      213: -4688993063152640705
+    second: stripe_33
+  - first:
+      213: 5502804156275588929
+    second: stripe_34
+  - first:
+      213: 6062462085537284567
+    second: stripe_35
+  - first:
+      213: -2194599013436793228
+    second: stripe_36
+  - first:
+      213: -7016605162800506332
+    second: stripe_37
+  - first:
+      213: 7501388715922245316
+    second: stripe_38
+  - first:
+      213: -5976103009974617169
+    second: stripe_39
+  - first:
+      213: 4091597700182839451
+    second: stripe_40
+  - first:
+      213: -3623281862202075309
+    second: stripe_41
+  - first:
+      213: -1214862551476768956
+    second: stripe_42
+  - first:
+      213: 4643648285417813722
+    second: stripe_43
+  - first:
+      213: 6848501102904383572
+    second: stripe_44
+  - first:
+      213: 5728741160004135898
+    second: stripe_45
+  - first:
+      213: 4818642536515826734
+    second: stripe_46
+  - first:
+      213: 4676931555114632997
+    second: stripe_47
+  - first:
+      213: -7130244221218683494
+    second: stripe_48
+  - first:
+      213: -472013143128620964
+    second: stripe_49
+  - first:
+      213: -2204718763028515086
+    second: stripe_50
+  - first:
+      213: 7220665163041606106
+    second: stripe_51
+  - first:
+      213: -7953189969100729539
+    second: stripe_52
+  - first:
+      213: 6688551006280082240
+    second: stripe_53
+  - first:
+      213: -6805081117729869272
+    second: stripe_54
+  - first:
+      213: 3018263628171190671
+    second: stripe_55
+  - first:
+      213: -6032944958053437022
+    second: stripe_56
+  - first:
+      213: -8895731799037598858
+    second: stripe_57
+  - first:
+      213: 6985311239330278755
+    second: stripe_58
+  - first:
+      213: 2473552927682923438
+    second: stripe_59
+  - first:
+      213: 2024132746228980280
+    second: stripe_60
+  - first:
+      213: 1581292371375634362
+    second: stripe_61
+  - first:
+      213: -3562968873041297700
+    second: stripe_62
+  - first:
+      213: 2132211321684201879
+    second: stripe_63
+  - first:
+      213: -8983226160703356700
+    second: stripe_64
+  - first:
+      213: -7963781187606316545
+    second: stripe_65
+  - first:
+      213: -5263048518034195013
+    second: stripe_66
+  - first:
+      213: 5983986355210579645
+    second: stripe_67
+  - first:
+      213: 1738879100867506280
+    second: stripe_68
+  - first:
+      213: -5786692881034802619
+    second: stripe_69
+  - first:
+      213: -6693723289223502145
+    second: stripe_70
+  - first:
+      213: -8282469147433366194
+    second: stripe_71
+  - first:
+      213: -6519074397701788223
+    second: stripe_72
+  - first:
+      213: -4164453587781697341
+    second: stripe_73
+  - first:
+      213: -8630332261742526385
+    second: stripe_74
+  - first:
+      213: 2792402325887848568
+    second: stripe_75
+  - first:
+      213: -8247508999667928998
+    second: stripe_76
+  - first:
+      213: -3891930106954616057
+    second: stripe_77
+  - first:
+      213: -7729064658237898347
+    second: stripe_78
+  - first:
+      213: 4939165636381465623
+    second: stripe_79
+  - first:
+      213: 2581842700497355
+    second: stripe_80
+  - first:
+      213: 1952715579742635394
+    second: stripe_81
+  - first:
+      213: -3006209192201928323
+    second: stripe_82
+  - first:
+      213: -7764923545508341944
+    second: stripe_83
+  - first:
+      213: 3584001213700704154
+    second: stripe_84
+  - first:
+      213: -1497961041549720849
+    second: stripe_85
+  - first:
+      213: 5026620416412295764
+    second: stripe_86
+  - first:
+      213: 5973758454353553815
+    second: stripe_87
+  - first:
+      213: 359926542125930933
+    second: stripe_88
+  - first:
+      213: 802954767761505499
+    second: stripe_89
+  - first:
+      213: -6977054709781044531
+    second: stripe_90
+  - first:
+      213: -8924615055058268567
+    second: stripe_91
+  - first:
+      213: -88384738219347161
+    second: stripe_92
+  - first:
+      213: -5984101754875229621
+    second: stripe_93
+  - first:
+      213: 2413312288402165709
+    second: stripe_94
+  - first:
+      213: -3805496879999695686
+    second: stripe_95
+  - first:
+      213: 2613629071086975217
+    second: stripe_96
+  - first:
+      213: 9021501578993206799
+    second: stripe_97
+  - first:
+      213: -4977274605602070021
+    second: stripe_98
+  - first:
+      213: -5752485307139040689
+    second: stripe_99
+  - first:
+      213: -7311823894251745185
+    second: stripe_100
+  - first:
+      213: 7018448821792249159
+    second: stripe_101
+  - first:
+      213: 8657926467678534094
+    second: stripe_102
+  - first:
+      213: 8015009093641955971
+    second: stripe_103
+  - first:
+      213: 5301968979792360297
+    second: stripe_104
+  - first:
+      213: -7609045840644431036
+    second: stripe_105
+  - first:
+      213: 5672518811546916579
+    second: stripe_106
+  - first:
+      213: -5572216951534058320
+    second: stripe_107
+  - first:
+      213: 8141687974224989228
+    second: stripe_108
+  - first:
+      213: -9159928852007917414
+    second: stripe_109
+  - first:
+      213: 7298547031373122367
+    second: stripe_110
+  - first:
+      213: -5831794243820212395
+    second: stripe_111
+  - first:
+      213: 3075682307111628818
+    second: stripe_112
+  - first:
+      213: 2392125203644195638
+    second: stripe_113
+  - first:
+      213: -2101000979610134642
+    second: stripe_114
+  - first:
+      213: 7175184219565019830
+    second: stripe_115
+  - first:
+      213: -8587665151804923185
+    second: stripe_116
+  - first:
+      213: 2267864574908537723
+    second: stripe_117
+  - first:
+      213: -7500772846649938959
+    second: stripe_118
+  - first:
+      213: 4957113359895910496
+    second: stripe_119
+  - first:
+      213: 2645040247475866832
+    second: stripe_120
+  - first:
+      213: 6032329232045653213
+    second: stripe_121
+  - first:
+      213: 8498526925969151568
+    second: stripe_122
+  - first:
+      213: 6519720457807125487
+    second: stripe_123
+  - first:
+      213: 4602007312959988528
+    second: stripe_124
+  - first:
+      213: -2329465806117341083
+    second: stripe_125
+  - first:
+      213: -4353685001824551884
+    second: stripe_126
+  - first:
+      213: 9127777074953954504
+    second: stripe_127
+  - first:
+      213: -2060804596483270204
+    second: stripe_128
+  - first:
+      213: 8806417213815803108
+    second: stripe_129
+  - first:
+      213: -7591515299198304998
+    second: stripe_130
+  - first:
+      213: 6205519783453249032
+    second: stripe_131
+  - first:
+      213: 893094220961330319
+    second: stripe_132
+  - first:
+      213: -3793961486553829581
+    second: stripe_133
+  - first:
+      213: -5057245710188843266
+    second: stripe_134
+  - first:
+      213: -604337329645328819
+    second: stripe_135
+  - first:
+      213: -4221895320238714141
+    second: stripe_136
+  - first:
+      213: 5428284949492660053
+    second: stripe_137
+  - first:
+      213: -6021215369817118949
+    second: stripe_138
+  - first:
+      213: -6877196065823357401
+    second: stripe_139
+  - first:
+      213: 1840107448005912603
+    second: stripe_140
+  - first:
+      213: -4621251484256553270
+    second: stripe_141
+  - first:
+      213: 2753264472475456966
+    second: stripe_142
+  - first:
+      213: -7673240248874997862
+    second: stripe_143
+  - first:
+      213: -4399443900654770769
+    second: stripe_144
+  - first:
+      213: 4770466725611155721
+    second: stripe_145
+  - first:
+      213: -5840556381455495229
+    second: stripe_146
+  - first:
+      213: 5953390980207350692
+    second: stripe_147
+  - first:
+      213: 6852947063198255066
+    second: stripe_148
+  - first:
+      213: -356793236744568922
+    second: stripe_149
+  - first:
+      213: 9109690654665147772
+    second: stripe_150
+  - first:
+      213: -2983700528637600636
+    second: stripe_151
+  - first:
+      213: -5223156740592066102
+    second: stripe_152
+  - first:
+      213: 6275209993336734739
+    second: stripe_153
+  - first:
+      213: -1132184469545820917
+    second: stripe_154
+  - first:
+      213: -4246164192482416023
+    second: stripe_155
+  - first:
+      213: -6285352054965459311
+    second: stripe_156
+  - first:
+      213: -7360912092093343255
+    second: stripe_157
+  - first:
+      213: -5797155492617381098
+    second: stripe_158
+  - first:
+      213: -119179832481619099
+    second: stripe_159
+  - first:
+      213: -3520511123707431559
+    second: stripe_160
+  - first:
+      213: 5769956104799730634
+    second: stripe_161
+  - first:
+      213: 6329567435565042941
+    second: stripe_162
+  - first:
+      213: -7609255909975957731
+    second: stripe_163
+  - first:
+      213: -7970734095839421697
+    second: stripe_164
+  - first:
+      213: -2436763924102934541
+    second: stripe_165
+  - first:
+      213: -4122260204494838552
+    second: stripe_166
+  - first:
+      213: 549701864006065385
+    second: stripe_167
+  - first:
+      213: -409296445173691274
+    second: stripe_168
+  - first:
+      213: 3999405705204938786
+    second: stripe_169
+  - first:
+      213: 8743521882339402842
+    second: stripe_170
+  - first:
+      213: 7504418901083830154
+    second: stripe_171
+  - first:
+      213: 1553420295323965703
+    second: stripe_172
+  - first:
+      213: -3470133909748713025
+    second: stripe_173
+  - first:
+      213: 8642161445989750237
+    second: stripe_174
+  - first:
+      213: 868377046866626396
+    second: stripe_175
+  - first:
+      213: -1331300940208311833
+    second: stripe_176
+  - first:
+      213: 8412413181688620723
+    second: stripe_177
+  - first:
+      213: 4205778313259845455
+    second: stripe_178
+  - first:
+      213: -7237098929981916122
+    second: stripe_179
+  - first:
+      213: -4321713572345960943
+    second: stripe_180
+  - first:
+      213: -604130556880692875
+    second: stripe_181
+  - first:
+      213: 4018301438339966636
+    second: stripe_182
+  - first:
+      213: -3358223398073807887
+    second: stripe_183
+  - first:
+      213: 5044976290406083634
+    second: stripe_184
+  - first:
+      213: 6167356576986688751
+    second: stripe_185
+  - first:
+      213: -8993969882826782399
+    second: stripe_186
+  - first:
+      213: -1951287007304642338
+    second: stripe_187
+  - first:
+      213: -6138434370005782056
+    second: stripe_188
+  - first:
+      213: -287825118664200239
+    second: stripe_189
+  - first:
+      213: -8927043840862579702
+    second: stripe_190
+  - first:
+      213: 1708036709339280961
+    second: stripe_191
+  - first:
+      213: -4410828272715013211
+    second: stripe_192
+  - first:
+      213: 342464537875637392
+    second: stripe_193
+  - first:
+      213: 2501913402273756635
+    second: stripe_194
+  - first:
+      213: -7966926319079364578
+    second: stripe_195
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: stripe_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48ffe6607a37947468b909c428eb8858
+      internalID: -730476225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ea8df962b0004818bddc669345c406f
+      internalID: 715576758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 984a3d6f58d444af08442b64a0614ae1
+      internalID: -1892369414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed59d24056b4442d48628db1f7ac3881
+      internalID: -2077899240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8169bef03f56d4f14a65b595a3e89687
+      internalID: 295962069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5248cd9ec86924edc82915b67cdfc503
+      internalID: 16150022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1ee10fa430cf43ccabeedcc32712d9d
+      internalID: -1754702003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7729ea4f94344b3889ad2378bc2b430
+      internalID: -1734524021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87c95dbc3f3024d84b4171ba66d37462
+      internalID: -1651022343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edf2150b47d1548ec9632fe3e9d6bf36
+      internalID: -2003556736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8868913992a4043dfa3847db32a0f387
+      internalID: -710042023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 152c9a0bf55404a1fb75d6be9edf9e00
+      internalID: 1176409160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ae3bb6ca064443caad0f991953d8af5
+      internalID: 568205609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed307974da0e149839c27f092c4fe765
+      internalID: 1522125070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51d13b14030994531b2a59f6c40e2910
+      internalID: 54093600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fa978010e7e74924a79073748b3aeff
+      internalID: -1743605932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad3481a10c3dd469c9c8a3535430e4a7
+      internalID: 796754427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2990c3d61d9364081803fd1d179c5727
+      internalID: -1137879273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5c444e14820444f586abcf8e7e03fd4
+      internalID: 646722221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43c7ff7bdb97641c893e19d67cc1117d
+      internalID: 133101822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8736d4c12aaa44c6ca85cbed4f668af2
+      internalID: -379935310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c640fa9bb816045e09ab34efdf3c3d12
+      internalID: 582352034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44e9a134a240f491eb16ce7002a544ec
+      internalID: -292291272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb050af80b7d54fe5ab246c97285a8fc
+      internalID: 140918834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bc78c3b701a34260a84469f59a0edb4
+      internalID: -992459454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7899b43aa8b824f2887b6235081beba1
+      internalID: 1424218257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe97b3fa739c54bddbbe4e480d170cf4
+      internalID: 582773173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92b51e8a6bddc401c952e8c3dce263a2
+      internalID: -1700772526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dd597c1f56df495f99a538c7fdfa7e6
+      internalID: 1141456738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45c292d4dafea40a0bb1990987da08b4
+      internalID: -716050087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2860b9397e1164beeb896d273880f62c
+      internalID: 939967032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0f129508ce8840e5b3a6a32781a13de
+      internalID: 935367679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5de411b08159043d48fc0d4706475f45
+      internalID: 216861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1af8cf59a75849e7a549adbb248c1c5
+      internalID: 1500798611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed50e8f6dbc174261803177383db9763
+      internalID: -2035181154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57bc59d72346d47f5b251e97f50ccf16
+      internalID: -1843376011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc2a3015152864a84be90078b11e1bda
+      internalID: -917021465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9c5a15695c71455a8e6a0e22c7c84e3
+      internalID: -1680910112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 246ac93f8419843318601ae2da0aa3cf
+      internalID: -1484040382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97b3d98259b5b4947958f1566ce60645
+      internalID: -921329923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad206fd0151bb4dae97adc036afda47d
+      internalID: -1823094525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61dcde73d973141cb92de0a34c96718d
+      internalID: -914453176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0142a101700644dec95c0b3c50eb414d
+      internalID: -1686665970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8fdfdac63ce549059c50400b881f811
+      internalID: -806697669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d98b67fb66214460c8bddef0a38b36d2
+      internalID: 1081521321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eea7b08999bd3445a9d3eee92299a925
+      internalID: -1406784729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0930a10c764e4edc929c2b72af331d1
+      internalID: -1197017234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e44e0d4ebc8174f61848fae4ef86348e
+      internalID: 68467654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b16a28b03fb043b6901230782ee95c1
+      internalID: 745987182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 778500fd2462749c4b5316cd650fa52f
+      internalID: 410391003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f16c4a1465cd04f42991b9948b126247
+      internalID: 1588039247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af87bac00ec3b41608965058259c19b5
+      internalID: 1549711344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96d7a8cc12bb74560834512dd912974a
+      internalID: -1415502071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b45515e3ab3994a2abcbce649bf2c128
+      internalID: 1091877622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a666efa16e9bf466aaae9726bf055abc
+      internalID: -574841987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7156787130455409784258fc774afe91
+      internalID: 1715430196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0da18ba9d37242929a78292e87d64e9
+      internalID: -1333288498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c925ab74959bb4588a1692ec94963728
+      internalID: -956017524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f8e77c49228eb45cca8fa9926de911ae
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      stripe_block_0_0: 745987182
+      stripe_block_1_0: 410391003
+      stripe_block_2_0: 1588039247
+      stripe_block_3_0: 1549711344
+      stripe_die_0_0: -1333288498
+      stripe_die_0_1: -956017524
+      stripe_hurt_0_0: -1415502071
+      stripe_hurt_1_0: 1091877622
+      stripe_hurt_2_0: -574841987
+      stripe_hurt_3_0: 1715430196
+      stripe_sword_0_0: 216861
+      stripe_sword_0_1: 1500798611
+      stripe_sword_0_2: -2035181154
+      stripe_sword_0_3: -1843376011
+      stripe_sword_1_0: -917021465
+      stripe_sword_1_1: -1680910112
+      stripe_sword_1_2: -1484040382
+      stripe_sword_1_3: -921329923
+      stripe_sword_2_0: -1823094525
+      stripe_sword_2_1: -914453176
+      stripe_sword_2_2: -1686665970
+      stripe_sword_2_3: -806697669
+      stripe_sword_3_0: 1081521321
+      stripe_sword_3_1: -1406784729
+      stripe_sword_3_2: -1197017234
+      stripe_sword_3_3: 68467654
+      stripe_walk_0_0: -730476225
+      stripe_walk_0_1: 715576758
+      stripe_walk_0_2: -1892369414
+      stripe_walk_0_3: -2077899240
+      stripe_walk_0_4: 295962069
+      stripe_walk_0_5: 16150022
+      stripe_walk_0_6: -1754702003
+      stripe_walk_0_7: -1734524021
+      stripe_walk_1_0: -1651022343
+      stripe_walk_1_1: -2003556736
+      stripe_walk_1_2: -710042023
+      stripe_walk_1_3: 1176409160
+      stripe_walk_1_4: 568205609
+      stripe_walk_1_5: 1522125070
+      stripe_walk_1_6: 54093600
+      stripe_walk_1_7: -1743605932
+      stripe_walk_2_0: 796754427
+      stripe_walk_2_1: -1137879273
+      stripe_walk_2_2: 646722221
+      stripe_walk_2_3: 133101822
+      stripe_walk_2_4: -379935310
+      stripe_walk_2_5: 582352034
+      stripe_walk_2_6: -292291272
+      stripe_walk_2_7: 140918834
+      stripe_walk_3_0: -992459454
+      stripe_walk_3_1: 1424218257
+      stripe_walk_3_2: 582773173
+      stripe_walk_3_3: -1700772526
+      stripe_walk_3_4: 1141456738
+      stripe_walk_3_5: -716050087
+      stripe_walk_3_6: 939967032
+      stripe_walk_3_7: 935367679
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

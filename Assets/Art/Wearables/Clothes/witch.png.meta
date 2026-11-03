@@ -1,0 +1,2084 @@
+fileFormatVersion: 2
+guid: 883d2576e64314e7c872e7ec75d3d0b2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6161070754210539384
+    second: witch_0
+  - first:
+      213: -4793536089062914485
+    second: witch_1
+  - first:
+      213: 1446085396551072795
+    second: witch_2
+  - first:
+      213: -1296917910504774718
+    second: witch_3
+  - first:
+      213: 8150378230139850462
+    second: witch_4
+  - first:
+      213: 4627851057977588833
+    second: witch_5
+  - first:
+      213: 8598073001099940306
+    second: witch_6
+  - first:
+      213: 8190057526632135862
+    second: witch_7
+  - first:
+      213: 4130314569305396639
+    second: witch_8
+  - first:
+      213: -3529584963905640801
+    second: witch_9
+  - first:
+      213: 3802989357508165382
+    second: witch_10
+  - first:
+      213: -7124819208492482280
+    second: witch_11
+  - first:
+      213: -8754525697562333123
+    second: witch_12
+  - first:
+      213: 108631366544865447
+    second: witch_13
+  - first:
+      213: -2277848822555775021
+    second: witch_14
+  - first:
+      213: -4009502831136379589
+    second: witch_15
+  - first:
+      213: 4333942755676591174
+    second: witch_16
+  - first:
+      213: 9037893645626413846
+    second: witch_17
+  - first:
+      213: 5394006930923550585
+    second: witch_18
+  - first:
+      213: 5909509537993385102
+    second: witch_19
+  - first:
+      213: 8680742438629614359
+    second: witch_20
+  - first:
+      213: 2619045481994046765
+    second: witch_21
+  - first:
+      213: 5973183398801502870
+    second: witch_22
+  - first:
+      213: 7649493352041872302
+    second: witch_23
+  - first:
+      213: 3282034538311618481
+    second: witch_24
+  - first:
+      213: 1181840253384739446
+    second: witch_25
+  - first:
+      213: 623159315357892458
+    second: witch_26
+  - first:
+      213: 4387639172768932576
+    second: witch_27
+  - first:
+      213: 8315166276967517835
+    second: witch_28
+  - first:
+      213: -2501562416943565112
+    second: witch_29
+  - first:
+      213: -788772743589692656
+    second: witch_30
+  - first:
+      213: 7179506169828439025
+    second: witch_31
+  - first:
+      213: -809094576931814430
+    second: witch_32
+  - first:
+      213: 4632711080258544019
+    second: witch_33
+  - first:
+      213: 2890237966499610179
+    second: witch_34
+  - first:
+      213: -2373341825579135828
+    second: witch_35
+  - first:
+      213: 6301267316585135818
+    second: witch_36
+  - first:
+      213: -7412475028590933472
+    second: witch_37
+  - first:
+      213: -3606991094003260679
+    second: witch_38
+  - first:
+      213: -1863228049708623840
+    second: witch_39
+  - first:
+      213: -251628173616619669
+    second: witch_40
+  - first:
+      213: 1173357684257712383
+    second: witch_41
+  - first:
+      213: -3977886749453011751
+    second: witch_42
+  - first:
+      213: -8992493493313460788
+    second: witch_43
+  - first:
+      213: 9202904808063710393
+    second: witch_44
+  - first:
+      213: -3054516075997140712
+    second: witch_45
+  - first:
+      213: 6781292526397299343
+    second: witch_46
+  - first:
+      213: 5833410450545235457
+    second: witch_47
+  - first:
+      213: -8045837153780080031
+    second: witch_48
+  - first:
+      213: 5283968933771910426
+    second: witch_49
+  - first:
+      213: -4100456727254606014
+    second: witch_50
+  - first:
+      213: 6524874559551938020
+    second: witch_51
+  - first:
+      213: -5038762674899961765
+    second: witch_52
+  - first:
+      213: -5544608656274961544
+    second: witch_53
+  - first:
+      213: 3405001499764970254
+    second: witch_54
+  - first:
+      213: 188898277235180971
+    second: witch_55
+  - first:
+      213: -5987301973938884162
+    second: witch_56
+  - first:
+      213: -545740548868139530
+    second: witch_57
+  - first:
+      213: 4180294574115298081
+    second: witch_58
+  - first:
+      213: 8297924059901775138
+    second: witch_59
+  - first:
+      213: -2124915157249202883
+    second: witch_60
+  - first:
+      213: -3702013320420935509
+    second: witch_61
+  - first:
+      213: -4956209337663823872
+    second: witch_62
+  - first:
+      213: -1348850549955845613
+    second: witch_63
+  - first:
+      213: -5954685308244269012
+    second: witch_64
+  - first:
+      213: -282191758740856026
+    second: witch_65
+  - first:
+      213: 9038483298937836311
+    second: witch_66
+  - first:
+      213: 7201747560678959307
+    second: witch_67
+  - first:
+      213: -7747524177521567210
+    second: witch_68
+  - first:
+      213: 8282314301695137560
+    second: witch_69
+  - first:
+      213: 2510883118690384867
+    second: witch_70
+  - first:
+      213: 320923802471180146
+    second: witch_71
+  - first:
+      213: 7001472230320576033
+    second: witch_72
+  - first:
+      213: 5933387041773646153
+    second: witch_73
+  - first:
+      213: 7038666897924160969
+    second: witch_74
+  - first:
+      213: -3705992903408481356
+    second: witch_75
+  - first:
+      213: 6492736548339141393
+    second: witch_76
+  - first:
+      213: 8541325603792886875
+    second: witch_77
+  - first:
+      213: -5510243852105674355
+    second: witch_78
+  - first:
+      213: -2148858387948230284
+    second: witch_79
+  - first:
+      213: -3335356327919817064
+    second: witch_80
+  - first:
+      213: 6976383648317138793
+    second: witch_81
+  - first:
+      213: -6335591333219748962
+    second: witch_82
+  - first:
+      213: -1627416509572122113
+    second: witch_83
+  - first:
+      213: 3189174786340674271
+    second: witch_84
+  - first:
+      213: 1583195053417979843
+    second: witch_85
+  - first:
+      213: 4785626183834588306
+    second: witch_86
+  - first:
+      213: 2165305340316237046
+    second: witch_87
+  - first:
+      213: -893268133065329787
+    second: witch_88
+  - first:
+      213: -1405334701990107755
+    second: witch_89
+  - first:
+      213: 2405090756411230552
+    second: witch_90
+  - first:
+      213: -4432409561230264232
+    second: witch_91
+  - first:
+      213: 6682470701553822558
+    second: witch_92
+  - first:
+      213: 582243336366160816
+    second: witch_93
+  - first:
+      213: -8867500354187099611
+    second: witch_94
+  - first:
+      213: -7781697923992982526
+    second: witch_95
+  - first:
+      213: 48011061615591516
+    second: witch_96
+  - first:
+      213: 65593970273355752
+    second: witch_97
+  - first:
+      213: 2299084660897671953
+    second: witch_98
+  - first:
+      213: 6694395481992838173
+    second: witch_99
+  - first:
+      213: 3856841910147887840
+    second: witch_100
+  - first:
+      213: 7045152117908721219
+    second: witch_101
+  - first:
+      213: 1449877641461681402
+    second: witch_102
+  - first:
+      213: 4171924117734581090
+    second: witch_103
+  - first:
+      213: 8030492664925963243
+    second: witch_104
+  - first:
+      213: -7539097154643577647
+    second: witch_105
+  - first:
+      213: 4729892965424657207
+    second: witch_106
+  - first:
+      213: 5752241534924807904
+    second: witch_107
+  - first:
+      213: 3884631348069372297
+    second: witch_108
+  - first:
+      213: 6485102332403949201
+    second: witch_109
+  - first:
+      213: 6354576119999492948
+    second: witch_110
+  - first:
+      213: -9055078610503630909
+    second: witch_111
+  - first:
+      213: 3316212142007217791
+    second: witch_112
+  - first:
+      213: 6159429744195508976
+    second: witch_113
+  - first:
+      213: -7068930594508504554
+    second: witch_114
+  - first:
+      213: -810599850348402082
+    second: witch_115
+  - first:
+      213: -3089132705347770536
+    second: witch_116
+  - first:
+      213: 2118312470694782815
+    second: witch_117
+  - first:
+      213: -781381489333932360
+    second: witch_118
+  - first:
+      213: -6243290622985260642
+    second: witch_119
+  - first:
+      213: -5938361201727175193
+    second: witch_120
+  - first:
+      213: -8200670436445042045
+    second: witch_121
+  - first:
+      213: -199561899342358713
+    second: witch_122
+  - first:
+      213: -3035588932760154841
+    second: witch_123
+  - first:
+      213: 5989372266554093714
+    second: witch_124
+  - first:
+      213: 1593850470157096341
+    second: witch_125
+  - first:
+      213: 6290517103788268551
+    second: witch_126
+  - first:
+      213: 6334204022465507364
+    second: witch_127
+  - first:
+      213: -7513128349305635636
+    second: witch_128
+  - first:
+      213: 6278775207355333989
+    second: witch_129
+  - first:
+      213: 6549455280251221121
+    second: witch_130
+  - first:
+      213: 1052212876577580172
+    second: witch_131
+  - first:
+      213: -5699743099448341535
+    second: witch_132
+  - first:
+      213: -2116817127470162562
+    second: witch_133
+  - first:
+      213: 6258670979544489858
+    second: witch_134
+  - first:
+      213: 7539220076989718181
+    second: witch_135
+  - first:
+      213: -7999571968353493999
+    second: witch_136
+  - first:
+      213: 2123465399077050650
+    second: witch_137
+  - first:
+      213: -6249101318881497096
+    second: witch_138
+  - first:
+      213: 9025415628324669392
+    second: witch_139
+  - first:
+      213: -4721535121577255690
+    second: witch_140
+  - first:
+      213: 6518165500388618774
+    second: witch_141
+  - first:
+      213: -4700949409935141178
+    second: witch_142
+  - first:
+      213: 2801986363829261306
+    second: witch_143
+  - first:
+      213: -3885104684273991447
+    second: witch_144
+  - first:
+      213: 2925865153566816767
+    second: witch_145
+  - first:
+      213: -7504727559264848935
+    second: witch_146
+  - first:
+      213: -6614568440684984086
+    second: witch_147
+  - first:
+      213: -3886024773816898380
+    second: witch_148
+  - first:
+      213: -4817666731981966678
+    second: witch_149
+  - first:
+      213: -1916549848961356502
+    second: witch_150
+  - first:
+      213: 4436846656812408191
+    second: witch_151
+  - first:
+      213: -648983638567023098
+    second: witch_152
+  - first:
+      213: -2343726294936694613
+    second: witch_153
+  - first:
+      213: -1378167907325975303
+    second: witch_154
+  - first:
+      213: 4953834120091104414
+    second: witch_155
+  - first:
+      213: 8566852232229680719
+    second: witch_156
+  - first:
+      213: 3050047781525162286
+    second: witch_157
+  - first:
+      213: -3057775424289172138
+    second: witch_158
+  - first:
+      213: 766347492967115836
+    second: witch_159
+  - first:
+      213: 5828771109960025438
+    second: witch_160
+  - first:
+      213: 7947137457824335624
+    second: witch_161
+  - first:
+      213: 6996295665050213426
+    second: witch_162
+  - first:
+      213: -1052553112266506366
+    second: witch_163
+  - first:
+      213: 1457894166922250140
+    second: witch_164
+  - first:
+      213: 1525284089884093313
+    second: witch_165
+  - first:
+      213: 5254583584727514588
+    second: witch_166
+  - first:
+      213: -4233072579688832739
+    second: witch_167
+  - first:
+      213: 208926393204140406
+    second: witch_168
+  - first:
+      213: -2573811481525004579
+    second: witch_169
+  - first:
+      213: 2608849615007928857
+    second: witch_170
+  - first:
+      213: -6524853240135125002
+    second: witch_171
+  - first:
+      213: -7177451351829046324
+    second: witch_172
+  - first:
+      213: 1230896002301284815
+    second: witch_173
+  - first:
+      213: -5673696123001999071
+    second: witch_174
+  - first:
+      213: -4020858275617977752
+    second: witch_175
+  - first:
+      213: -3496725163513118841
+    second: witch_176
+  - first:
+      213: -5487259583559572981
+    second: witch_177
+  - first:
+      213: -9015310795532653253
+    second: witch_178
+  - first:
+      213: 5661541651875568424
+    second: witch_179
+  - first:
+      213: 4298307174416877739
+    second: witch_180
+  - first:
+      213: -8078275726993578371
+    second: witch_181
+  - first:
+      213: -7168047345830407535
+    second: witch_182
+  - first:
+      213: -5039149702469755212
+    second: witch_183
+  - first:
+      213: 4525014101107999682
+    second: witch_184
+  - first:
+      213: 8499446337562877506
+    second: witch_185
+  - first:
+      213: 5409525267796364405
+    second: witch_186
+  - first:
+      213: -7066938412044259764
+    second: witch_187
+  - first:
+      213: 2955266540232168950
+    second: witch_188
+  - first:
+      213: 7437276451894925332
+    second: witch_189
+  - first:
+      213: -1284714985851335061
+    second: witch_190
+  - first:
+      213: -5838423498599465341
+    second: witch_191
+  - first:
+      213: 1148317501059303103
+    second: witch_192
+  - first:
+      213: -5927674340756575922
+    second: witch_193
+  - first:
+      213: -8524316828139355960
+    second: witch_194
+  - first:
+      213: 8128895342949389820
+    second: witch_195
+  - first:
+      213: 7887137258602639980
+    second: witch_196
+  - first:
+      213: 4512669444056668156
+    second: witch_197
+  - first:
+      213: -649260867911178168
+    second: witch_198
+  - first:
+      213: 7124605577318138167
+    second: witch_199
+  - first:
+      213: 2921993195241119871
+    second: witch_200
+  - first:
+      213: -5306236492647993220
+    second: witch_201
+  - first:
+      213: 7914088875589139665
+    second: witch_202
+  - first:
+      213: 8222419811573249698
+    second: witch_203
+  - first:
+      213: 3393939040393793754
+    second: witch_204
+  - first:
+      213: 8853088694626573844
+    second: witch_205
+  - first:
+      213: -6759397633236302021
+    second: witch_206
+  - first:
+      213: -9134426426013628209
+    second: witch_207
+  - first:
+      213: -8356264062584371866
+    second: witch_208
+  - first:
+      213: 1778797734915084164
+    second: witch_209
+  - first:
+      213: -2731333013563090698
+    second: witch_210
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: witch_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc0e5a1a77d63443eb5aba4b2e04cdeb
+      internalID: -1936110260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ae33112896cf47e4b1520bfad75f3ac
+      internalID: 1966126630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd0a3f674fcc0439bbe650320b6736b3
+      internalID: -1768900876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2899571c0d66a419f89ff789c466eab9
+      internalID: 1971271717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a26368c02aac4f43946b1d13d283e96
+      internalID: -133488808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72838d06316e0482dbe6134012a12108
+      internalID: 1665967824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dea0982f2d6bb4dddb5d6af65cd05ad3
+      internalID: 565828095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2da9cba6a32584976b21e0b56d526812
+      internalID: -1216115848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39c38fa4ae7c24e4d807e288e96480bc
+      internalID: 1743610234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc61b0b680c664cef9ab9d32fd9a1df9
+      internalID: -48963441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27e25aca629864f0585511a4baeee9c2
+      internalID: -125128178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cb4e088dc2954c02a66c1a7d4c35939
+      internalID: -770473258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a72598f1d0bc24516b1d32d49031cba2
+      internalID: -1516310328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35a96f0b058364227b3755e126b8315c
+      internalID: 1253856126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11d3d5d70e2a3434db58b9230c3a24e0
+      internalID: -281183596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b3d1774da9cd4b17a69e943d3cdcbc8
+      internalID: 764322659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1ca8a35fce004c4b8d4b0f612d76035
+      internalID: 1759699418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f52494b11a6f046279004c3a44e7747b
+      internalID: -679752963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e62754392c114a08b3b00b8103e078b
+      internalID: -110775407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5aec205e66b114784a770da4ba128968
+      internalID: 1731492568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d9ad5ea9c7574ab1941aa61501fd6bd
+      internalID: -1459677319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ad5351a5c0aa4bfbaefad0062b9f684
+      internalID: 1536834703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc4f492cb066a4fdd91691c7b16a8a5a
+      internalID: 1159313102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc7d64a23c6064a0888a156f6ea1f0f4
+      internalID: 1856577604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54d5b871dc4d04660810c2368cd21f11
+      internalID: 885584868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f16faf4afb637469da799ff9f1c6471e
+      internalID: 1360561986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ccb4b37b3b0a4aecaff5517eea9c5bb
+      internalID: -263716156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b4c7b7ec108048968844f534a0bd04d
+      internalID: 55680494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a6a3aedbf9284299a884e5f10375ccc
+      internalID: 144736835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8399a3c2ca5124176a95b2525a3ac0a8
+      internalID: -864291329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ae3f5d787357412aa78efc86eed1678
+      internalID: -1019662267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 554392ba58b974858a6e77668bdfb4c3
+      internalID: 1956431940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ba4dff7a51064371b07c3c8accc29f8
+      internalID: -1445222832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd39babf2198c4372829d0d469523e5a
+      internalID: 417624258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55b1c0970c4a5490cb32005bf3ad3342
+      internalID: 43495890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa27eec42dd16481b847973d3fccc4a0
+      internalID: -1902774132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eea59e05e36cb4659a826c00d76bea6d
+      internalID: 2143654608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe3ad5d8e31f04f66b1a547684c18066
+      internalID: 1031057227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c51388db2f9840babd6fa913f6de12d
+      internalID: 202685602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c8fb6c4200d34b7abb62a1f04a1733f
+      internalID: -161558246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8718eca5c6f8a4605b9d07ac35ed6845
+      internalID: 370723278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3151dd90c1b624150a0a9df3b9eb3bab
+      internalID: 114030104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b1a41a776e26439b87f7331a885fa77
+      internalID: 1016473682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b42a3d06c6ba47e6be492f3b7f3539e
+      internalID: -705304181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49099a936099a4d98ac250a442aaf73a
+      internalID: 1190840494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ce866626d80c4b0381df20207b8222a
+      internalID: -438463479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d8a993bcc3944db5b41bab2567a7b8d
+      internalID: 1267574585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e15c02b7f54a54a0e839d9ce61f3f2c8
+      internalID: -1234939367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18728d17cfe604279b127006ffb9859f
+      internalID: -1640267061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32108c6dc22fd4150aab3c8a71757f3d
+      internalID: 1931208084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32ffdb3f78dff4dd18e2dafc7fb3be03
+      internalID: -900698054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 633f6be0c1ecf42529d2f59d126994af
+      internalID: -946558807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85ed3f03ed4ee4449b1eade0f5ead573
+      internalID: -2017294028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31b34d77f43bc4577b9847b7c3874da2
+      internalID: -1356733409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4883066fbda9434483283647a622fa8
+      internalID: 398136734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e11ef0eb77cc740bc861c0ac67caacd9
+      internalID: -1485544053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdfee18139dfa4108acd7eaad19bce88
+      internalID: -2021156798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 177bf502d0f9940a9b9cce5c7ba5c97e
+      internalID: 8989442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b1db23b75039443dba921e175150d030
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      witch_block_0_0: -1640267061
+      witch_block_1_0: 1931208084
+      witch_block_2_0: -900698054
+      witch_block_3_0: -946558807
+      witch_die_0_0: -2021156798
+      witch_die_0_1: 8989442
+      witch_hurt_0_0: -2017294028
+      witch_hurt_1_0: -1356733409
+      witch_hurt_2_0: 398136734
+      witch_hurt_3_0: -1485544053
+      witch_sword_0_0: -1445222832
+      witch_sword_0_1: 417624258
+      witch_sword_0_2: 43495890
+      witch_sword_0_3: -1902774132
+      witch_sword_1_0: 2143654608
+      witch_sword_1_1: 1031057227
+      witch_sword_1_2: 202685602
+      witch_sword_1_3: -161558246
+      witch_sword_2_0: 370723278
+      witch_sword_2_1: 114030104
+      witch_sword_2_2: 1016473682
+      witch_sword_2_3: -705304181
+      witch_sword_3_0: 1190840494
+      witch_sword_3_1: -438463479
+      witch_sword_3_2: 1267574585
+      witch_sword_3_3: -1234939367
+      witch_walk_0_0: -1936110260
+      witch_walk_0_1: 1966126630
+      witch_walk_0_2: -1768900876
+      witch_walk_0_3: 1971271717
+      witch_walk_0_4: -133488808
+      witch_walk_0_5: 1665967824
+      witch_walk_0_6: 565828095
+      witch_walk_0_7: -1216115848
+      witch_walk_1_0: 1743610234
+      witch_walk_1_1: -48963441
+      witch_walk_1_2: -125128178
+      witch_walk_1_3: -770473258
+      witch_walk_1_4: -1516310328
+      witch_walk_1_5: 1253856126
+      witch_walk_1_6: -281183596
+      witch_walk_1_7: 764322659
+      witch_walk_2_0: 1759699418
+      witch_walk_2_1: -679752963
+      witch_walk_2_2: -110775407
+      witch_walk_2_3: 1731492568
+      witch_walk_2_4: -1459677319
+      witch_walk_2_5: 1536834703
+      witch_walk_2_6: 1159313102
+      witch_walk_2_7: 1856577604
+      witch_walk_3_0: 885584868
+      witch_walk_3_1: 1360561986
+      witch_walk_3_2: -263716156
+      witch_walk_3_3: 55680494
+      witch_walk_3_4: 144736835
+      witch_walk_3_5: -864291329
+      witch_walk_3_6: -1019662267
+      witch_walk_3_7: 1956431940
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

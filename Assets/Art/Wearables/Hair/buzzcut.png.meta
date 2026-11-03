@@ -1,0 +1,2117 @@
+fileFormatVersion: 2
+guid: aa71e879be8c04ad5ac1b01322560968
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5292407976675485661
+    second: buzzcut_0
+  - first:
+      213: 4438990917974336642
+    second: buzzcut_1
+  - first:
+      213: -4167450289967462568
+    second: buzzcut_2
+  - first:
+      213: -8370942883775312964
+    second: buzzcut_3
+  - first:
+      213: -2327368521362966719
+    second: buzzcut_4
+  - first:
+      213: 3472467410045533821
+    second: buzzcut_5
+  - first:
+      213: -7512953314770586679
+    second: buzzcut_6
+  - first:
+      213: -3820293268427916687
+    second: buzzcut_7
+  - first:
+      213: -8272918708118738606
+    second: buzzcut_8
+  - first:
+      213: -2433420891390982483
+    second: buzzcut_9
+  - first:
+      213: -3038144787653538704
+    second: buzzcut_10
+  - first:
+      213: -6828369975782480912
+    second: buzzcut_11
+  - first:
+      213: 3533654861594257943
+    second: buzzcut_12
+  - first:
+      213: 1625854832053332576
+    second: buzzcut_13
+  - first:
+      213: -1447928744403593769
+    second: buzzcut_14
+  - first:
+      213: 3162266339381844521
+    second: buzzcut_15
+  - first:
+      213: -4906317836642768108
+    second: buzzcut_16
+  - first:
+      213: 8171275443746480413
+    second: buzzcut_17
+  - first:
+      213: -8406666846627459394
+    second: buzzcut_18
+  - first:
+      213: -756796732677517801
+    second: buzzcut_19
+  - first:
+      213: 2082210694987037181
+    second: buzzcut_20
+  - first:
+      213: 4906075008797738314
+    second: buzzcut_21
+  - first:
+      213: -8774811517698621241
+    second: buzzcut_22
+  - first:
+      213: -4270856856845529769
+    second: buzzcut_23
+  - first:
+      213: -985806041778619494
+    second: buzzcut_24
+  - first:
+      213: 3022796533723864965
+    second: buzzcut_25
+  - first:
+      213: 8538938319157638712
+    second: buzzcut_26
+  - first:
+      213: 3632523703883509099
+    second: buzzcut_27
+  - first:
+      213: 1831093622267811482
+    second: buzzcut_28
+  - first:
+      213: -8765920886356024822
+    second: buzzcut_29
+  - first:
+      213: 8085664224279045091
+    second: buzzcut_30
+  - first:
+      213: 6433064331705305007
+    second: buzzcut_31
+  - first:
+      213: 9132070937449718156
+    second: buzzcut_32
+  - first:
+      213: -2310469453678289785
+    second: buzzcut_33
+  - first:
+      213: 7879746500548690625
+    second: buzzcut_34
+  - first:
+      213: 56719568800765571
+    second: buzzcut_35
+  - first:
+      213: 1962561909006927882
+    second: buzzcut_36
+  - first:
+      213: -288462344246530601
+    second: buzzcut_37
+  - first:
+      213: 8877185242650906504
+    second: buzzcut_38
+  - first:
+      213: 1816628167552633094
+    second: buzzcut_39
+  - first:
+      213: 6545365758282158876
+    second: buzzcut_40
+  - first:
+      213: -7531494153141174465
+    second: buzzcut_41
+  - first:
+      213: 3936583142931114908
+    second: buzzcut_42
+  - first:
+      213: 2401674546864893722
+    second: buzzcut_43
+  - first:
+      213: -7808162185116307813
+    second: buzzcut_44
+  - first:
+      213: -6916765531120685069
+    second: buzzcut_45
+  - first:
+      213: 1206733908437559136
+    second: buzzcut_46
+  - first:
+      213: -5528935672070086581
+    second: buzzcut_47
+  - first:
+      213: -3257242496558010909
+    second: buzzcut_48
+  - first:
+      213: 2128548962886128360
+    second: buzzcut_49
+  - first:
+      213: 1227918114242785586
+    second: buzzcut_50
+  - first:
+      213: -439977835011716338
+    second: buzzcut_51
+  - first:
+      213: -2200539176744273704
+    second: buzzcut_52
+  - first:
+      213: 5320083944494067711
+    second: buzzcut_53
+  - first:
+      213: 7273458996947915806
+    second: buzzcut_54
+  - first:
+      213: 4837796965208978951
+    second: buzzcut_55
+  - first:
+      213: 5277919178365032837
+    second: buzzcut_56
+  - first:
+      213: 388218746688939916
+    second: buzzcut_57
+  - first:
+      213: 3520004340596535585
+    second: buzzcut_58
+  - first:
+      213: 1546077398845062214
+    second: buzzcut_59
+  - first:
+      213: 5274019850881748139
+    second: buzzcut_60
+  - first:
+      213: -6845906088132381052
+    second: buzzcut_61
+  - first:
+      213: -1534488010888210349
+    second: buzzcut_62
+  - first:
+      213: -2441409435588675510
+    second: buzzcut_63
+  - first:
+      213: -1538599190961891747
+    second: buzzcut_64
+  - first:
+      213: 346862313772305112
+    second: buzzcut_65
+  - first:
+      213: 8560024723437603391
+    second: buzzcut_66
+  - first:
+      213: -3739014934861626263
+    second: buzzcut_67
+  - first:
+      213: 4476407608976879231
+    second: buzzcut_68
+  - first:
+      213: -8061355816514088293
+    second: buzzcut_69
+  - first:
+      213: 8652955995718942561
+    second: buzzcut_70
+  - first:
+      213: 2009670916618648683
+    second: buzzcut_71
+  - first:
+      213: -3465579954736753306
+    second: buzzcut_72
+  - first:
+      213: -1095934580818389353
+    second: buzzcut_73
+  - first:
+      213: 506124944031031373
+    second: buzzcut_74
+  - first:
+      213: -2870513152429106625
+    second: buzzcut_75
+  - first:
+      213: 7064680124931495140
+    second: buzzcut_76
+  - first:
+      213: -3641316168695973689
+    second: buzzcut_77
+  - first:
+      213: -1469449120895318383
+    second: buzzcut_78
+  - first:
+      213: 8722226486124773924
+    second: buzzcut_79
+  - first:
+      213: -733300651006516797
+    second: buzzcut_80
+  - first:
+      213: 6035093500125945014
+    second: buzzcut_81
+  - first:
+      213: -3445361625526383785
+    second: buzzcut_82
+  - first:
+      213: 5677982499785312033
+    second: buzzcut_83
+  - first:
+      213: 2200480074958639245
+    second: buzzcut_84
+  - first:
+      213: -999380570446721401
+    second: buzzcut_85
+  - first:
+      213: 5344739987917866900
+    second: buzzcut_86
+  - first:
+      213: -1714317538268402763
+    second: buzzcut_87
+  - first:
+      213: -2368406858897832511
+    second: buzzcut_88
+  - first:
+      213: 5759042371695008737
+    second: buzzcut_89
+  - first:
+      213: -8493430647005346599
+    second: buzzcut_90
+  - first:
+      213: -389776706260176824
+    second: buzzcut_91
+  - first:
+      213: -6546158250625177173
+    second: buzzcut_92
+  - first:
+      213: 8494951861512849814
+    second: buzzcut_93
+  - first:
+      213: 5131391377314669602
+    second: buzzcut_94
+  - first:
+      213: 4709811989695518548
+    second: buzzcut_95
+  - first:
+      213: 9121072886449030062
+    second: buzzcut_96
+  - first:
+      213: 6103720567581008365
+    second: buzzcut_97
+  - first:
+      213: 7326959715590334571
+    second: buzzcut_98
+  - first:
+      213: -7709442203516631397
+    second: buzzcut_99
+  - first:
+      213: -412499588963399268
+    second: buzzcut_100
+  - first:
+      213: -8963352085880256624
+    second: buzzcut_101
+  - first:
+      213: -7690780110592541119
+    second: buzzcut_102
+  - first:
+      213: 2830886392543604839
+    second: buzzcut_103
+  - first:
+      213: -6118729646215902446
+    second: buzzcut_104
+  - first:
+      213: -8001092383275031411
+    second: buzzcut_105
+  - first:
+      213: -2520629371214018529
+    second: buzzcut_106
+  - first:
+      213: 5331192016073119501
+    second: buzzcut_107
+  - first:
+      213: 1621187997880695770
+    second: buzzcut_108
+  - first:
+      213: -6222857666786395246
+    second: buzzcut_109
+  - first:
+      213: -32495366955046679
+    second: buzzcut_110
+  - first:
+      213: 651317185871914769
+    second: buzzcut_111
+  - first:
+      213: -9045133811539488670
+    second: buzzcut_112
+  - first:
+      213: 6071658172495252893
+    second: buzzcut_113
+  - first:
+      213: 6536853722610911563
+    second: buzzcut_114
+  - first:
+      213: 8147995687381068264
+    second: buzzcut_115
+  - first:
+      213: -5769090949326912090
+    second: buzzcut_116
+  - first:
+      213: -3438134689758782986
+    second: buzzcut_117
+  - first:
+      213: -5792302225714362071
+    second: buzzcut_118
+  - first:
+      213: -4609639350527827459
+    second: buzzcut_119
+  - first:
+      213: 8393637045560592830
+    second: buzzcut_120
+  - first:
+      213: 109695895034270935
+    second: buzzcut_121
+  - first:
+      213: 7807018302664195235
+    second: buzzcut_122
+  - first:
+      213: 638814758347340293
+    second: buzzcut_123
+  - first:
+      213: 7343448046711121403
+    second: buzzcut_124
+  - first:
+      213: -7345094378405652360
+    second: buzzcut_125
+  - first:
+      213: 7975520496221391508
+    second: buzzcut_126
+  - first:
+      213: -4829452153214365103
+    second: buzzcut_127
+  - first:
+      213: 7881104739231410502
+    second: buzzcut_128
+  - first:
+      213: -2028694588497320075
+    second: buzzcut_129
+  - first:
+      213: -8362719685261197808
+    second: buzzcut_130
+  - first:
+      213: 1907803396571385867
+    second: buzzcut_131
+  - first:
+      213: -7988630596411646471
+    second: buzzcut_132
+  - first:
+      213: 4142440662613881841
+    second: buzzcut_133
+  - first:
+      213: -6087437703062379237
+    second: buzzcut_134
+  - first:
+      213: -5804191735586070140
+    second: buzzcut_135
+  - first:
+      213: -8672235845205607044
+    second: buzzcut_136
+  - first:
+      213: 7782222818387118977
+    second: buzzcut_137
+  - first:
+      213: 659168980811361388
+    second: buzzcut_138
+  - first:
+      213: 6334348862208526631
+    second: buzzcut_139
+  - first:
+      213: 2726483063456792484
+    second: buzzcut_140
+  - first:
+      213: 7956629794853363047
+    second: buzzcut_141
+  - first:
+      213: -8654634492488897132
+    second: buzzcut_142
+  - first:
+      213: 4842178473678105368
+    second: buzzcut_143
+  - first:
+      213: -4290976540194438575
+    second: buzzcut_144
+  - first:
+      213: 2233715792540562411
+    second: buzzcut_145
+  - first:
+      213: 7477946963207669004
+    second: buzzcut_146
+  - first:
+      213: -7989369625647435181
+    second: buzzcut_147
+  - first:
+      213: 370356460460222824
+    second: buzzcut_148
+  - first:
+      213: 81804217512514135
+    second: buzzcut_149
+  - first:
+      213: 2545722703824233224
+    second: buzzcut_150
+  - first:
+      213: 1175012175440969773
+    second: buzzcut_151
+  - first:
+      213: -1107220960054544188
+    second: buzzcut_152
+  - first:
+      213: -5217209965446305834
+    second: buzzcut_153
+  - first:
+      213: -401289965439680344
+    second: buzzcut_154
+  - first:
+      213: 8446600157233359269
+    second: buzzcut_155
+  - first:
+      213: 8527371257674764399
+    second: buzzcut_156
+  - first:
+      213: 8479421675580109009
+    second: buzzcut_157
+  - first:
+      213: 3619940166782791196
+    second: buzzcut_158
+  - first:
+      213: -6185392344480846399
+    second: buzzcut_159
+  - first:
+      213: 1648153400470622261
+    second: buzzcut_160
+  - first:
+      213: 2374433216716637817
+    second: buzzcut_161
+  - first:
+      213: -2221299211879687392
+    second: buzzcut_162
+  - first:
+      213: -4011240317498792881
+    second: buzzcut_163
+  - first:
+      213: 4454648679268067212
+    second: buzzcut_164
+  - first:
+      213: 1579530195822385492
+    second: buzzcut_165
+  - first:
+      213: -6135807895556007689
+    second: buzzcut_166
+  - first:
+      213: 5156395364880870032
+    second: buzzcut_167
+  - first:
+      213: -1723123893461885932
+    second: buzzcut_168
+  - first:
+      213: 8255336370609034423
+    second: buzzcut_169
+  - first:
+      213: 3935481556049418202
+    second: buzzcut_170
+  - first:
+      213: 288989842890700757
+    second: buzzcut_171
+  - first:
+      213: 8800648643878743238
+    second: buzzcut_172
+  - first:
+      213: 905440791897827927
+    second: buzzcut_173
+  - first:
+      213: -1377352556048694007
+    second: buzzcut_174
+  - first:
+      213: -1396392053425961598
+    second: buzzcut_175
+  - first:
+      213: -115938396978713659
+    second: buzzcut_176
+  - first:
+      213: -7848305362658830539
+    second: buzzcut_177
+  - first:
+      213: -1149616260774037057
+    second: buzzcut_178
+  - first:
+      213: -5259137156692560931
+    second: buzzcut_179
+  - first:
+      213: 8438333597774873529
+    second: buzzcut_180
+  - first:
+      213: 117572390705959156
+    second: buzzcut_181
+  - first:
+      213: -6172797471958115930
+    second: buzzcut_182
+  - first:
+      213: 2511960556172275403
+    second: buzzcut_183
+  - first:
+      213: -3225491193898734454
+    second: buzzcut_184
+  - first:
+      213: -6042806362057749535
+    second: buzzcut_185
+  - first:
+      213: -2582285429680305923
+    second: buzzcut_186
+  - first:
+      213: -2506078527472244637
+    second: buzzcut_187
+  - first:
+      213: 6100187547317237696
+    second: buzzcut_188
+  - first:
+      213: 8634310202914037493
+    second: buzzcut_189
+  - first:
+      213: 2651481672221944010
+    second: buzzcut_190
+  - first:
+      213: -7334436797827091775
+    second: buzzcut_191
+  - first:
+      213: 5930974170612661766
+    second: buzzcut_192
+  - first:
+      213: 8950900002581815279
+    second: buzzcut_193
+  - first:
+      213: 7323498393098861850
+    second: buzzcut_194
+  - first:
+      213: -2053133746616957051
+    second: buzzcut_195
+  - first:
+      213: 6907413157643982207
+    second: buzzcut_196
+  - first:
+      213: 7888795083801533221
+    second: buzzcut_197
+  - first:
+      213: 7850001650068179570
+    second: buzzcut_198
+  - first:
+      213: -2252216904304087609
+    second: buzzcut_199
+  - first:
+      213: 7313111333943442824
+    second: buzzcut_200
+  - first:
+      213: 236282601396477229
+    second: buzzcut_201
+  - first:
+      213: -7460372431179918004
+    second: buzzcut_202
+  - first:
+      213: -6243312880372444330
+    second: buzzcut_203
+  - first:
+      213: -3316005555923755209
+    second: buzzcut_204
+  - first:
+      213: -2061871689512942859
+    second: buzzcut_205
+  - first:
+      213: -3481529655449753215
+    second: buzzcut_206
+  - first:
+      213: 6364072564895240991
+    second: buzzcut_207
+  - first:
+      213: -1969761503776619306
+    second: buzzcut_208
+  - first:
+      213: -540215073491459256
+    second: buzzcut_209
+  - first:
+      213: 8353416671409514784
+    second: buzzcut_210
+  - first:
+      213: -366251233200717008
+    second: buzzcut_211
+  - first:
+      213: -3802033150811793740
+    second: buzzcut_212
+  - first:
+      213: -71524374696066067
+    second: buzzcut_213
+  - first:
+      213: -2593083098096239559
+    second: buzzcut_214
+  - first:
+      213: 5280760348958753706
+    second: buzzcut_215
+  - first:
+      213: -5692685057207477537
+    second: buzzcut_216
+  - first:
+      213: -378169842151552324
+    second: buzzcut_217
+  - first:
+      213: -73227612887731816
+    second: buzzcut_218
+  - first:
+      213: 5333860401754696259
+    second: buzzcut_219
+  - first:
+      213: 8202224538489897078
+    second: buzzcut_220
+  - first:
+      213: 4498058127731874045
+    second: buzzcut_221
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: buzzcut_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2583a8265bc654b0b8755a1a1279cfef
+      internalID: 1723942937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e578afc860534048a9625f7e0803539
+      internalID: -288813362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f04f95adaa884927be48e29fa61d39c
+      internalID: 1584040490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d801e6d223e374972960e8f44399e7ef
+      internalID: -315842851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3362fcf104b1b4a8a8a5b3f7a993699a
+      internalID: 937743863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba5ef5cf291ae4f7ba0aaa53961c2c49
+      internalID: 868866403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4d070aba2ae74da18e9ce19df1b3e84
+      internalID: 1112821684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c3fac15915cb475d96d588751bc9cee
+      internalID: -1535847280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2fb5c63eefe74171a9ffc491c7b81f1
+      internalID: -1275596082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be3796fbabcb04374ba9b19ee7faba39
+      internalID: -245436065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e49a4b1b5c0304d07996a318dc57b4bb
+      internalID: -363846067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25d99615c4362422cbef175c5268c380
+      internalID: 1410338639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c04ea7d5a0c24fdfa13ea001d3b8c4c
+      internalID: -1267419011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36524875c1e014b268f750aca0399dff
+      internalID: 672427151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e02ec9840c8bc4d6d96819f2ed5d46b4
+      internalID: -1872354983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c44491355bde7465cb38fd6fc72390e9
+      internalID: -860798551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15f2634abe780454791e3938c47079d7
+      internalID: -1500220007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7facc2c011d6c47b6985866159b186a8
+      internalID: 918593633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9237d8fbdf554c63b57e4c202f82885
+      internalID: 607762850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11a45745a32064d46a51d6f6f128446c
+      internalID: -2080579866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4400fe69fc92b43538aa1f7da36bcd05
+      internalID: 1596471670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b03ffcdf2c28847d1b5261911b5961d5
+      internalID: -808161335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 151c4739dc6ab46cca5c8d5f2ae67f27
+      internalID: -516828626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05d151c00de6749e4a1f0e3f96c0232d
+      internalID: -532624259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 962d683e6fdd04ff28150d70d83a896e
+      internalID: 1203775500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d86ee90cbebe4701b1372c59b17b81f
+      internalID: 1496133136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afb81e99d60a5430da9f429d5ff918e3
+      internalID: 2024147603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63a4356b428174aac810bd09449cace4
+      internalID: -1654036862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eafe647aacd44f36b63a56fd8220f98
+      internalID: 1860888913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbae916cccbf64477bd46ce50b91a78c
+      internalID: -1052464453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b508e388b3fb74b2b9021e829455ebf0
+      internalID: -1925205302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a0f1d4aefa4d4247ab5894dcdde9ccd
+      internalID: 1014515929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b58b3b2f8876b4c39a1a42325171cab7
+      internalID: 2119384463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47d0ef8746190402e9b021a6f218ce14
+      internalID: -633568343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abf7b3ef4bd9e4492a47e956000c5531
+      internalID: -1582447684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f36583968f4514fa19dc2ef2364b1ba0
+      internalID: -1400169947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 762ceb8650cdf4248a6f045c6b3d92ee
+      internalID: -1651048192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88654dc6700b34ed1930211c615f6704
+      internalID: 188415900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df7cf31d785a34362942dcdc3df33ba8
+      internalID: -2129044201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e50c19160b5eb4be99932fdc1fc40d11
+      internalID: -868357558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5641fde88f66949c49cd81c189e07ee4
+      internalID: -999597499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42ea961a3dc464b99b7ceaa483d6bf56
+      internalID: -931984702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f28dfbff337054de98ebff973dd31697
+      internalID: -181399530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2385116a13be94458b5b627631174268
+      internalID: -1010616056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c782c804567949098dc2964ce321a2a
+      internalID: -2065346593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f3213fc9991a4f7e9a32d5b4dbd6e90
+      internalID: -982168770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fbc02182fb18417b90436070466002e
+      internalID: -1103472767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cb4c83d8958d402ab89beb5fea4ded7
+      internalID: 1141641261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b78413376d474d1e945d2e0df4ce50c
+      internalID: -470941507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1573c4170f15549bb9d0bd6d1ff9bf19
+      internalID: -518424933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dac540a074b046cea36d2b5c6ecf0ed
+      internalID: 887216959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff88971e51a6e4047a130afc07ecdac4
+      internalID: -1417400315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52bb5e437dda44666872b7a869542e54
+      internalID: -1987445554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18a31b234bb024f78882a04b5fcfebc4
+      internalID: 735231228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3476f1dff16f244c390ae2db07c7f1d2
+      internalID: 1424611711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29a66373557ef4a7da5d82b4badf6dd2
+      internalID: -919373267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfeca393188294336b71355385f4de5d
+      internalID: 1767609736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buzzcut_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18e8a657804e3404793d43199a1c791e
+      internalID: 831538935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4dd564e2c3a674225b32caa27cf037ba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      buzzcut_block_0_0: -470941507
+      buzzcut_block_1_0: -518424933
+      buzzcut_block_2_0: 887216959
+      buzzcut_block_3_0: -1417400315
+      buzzcut_die_0_0: 1767609736
+      buzzcut_die_0_1: 831538935
+      buzzcut_hurt_0_0: -1987445554
+      buzzcut_hurt_1_0: 735231228
+      buzzcut_hurt_2_0: 1424611711
+      buzzcut_hurt_3_0: -919373267
+      buzzcut_sword_0_0: 2119384463
+      buzzcut_sword_0_1: -633568343
+      buzzcut_sword_0_2: -1582447684
+      buzzcut_sword_0_3: -1400169947
+      buzzcut_sword_1_0: -1651048192
+      buzzcut_sword_1_1: 188415900
+      buzzcut_sword_1_2: -2129044201
+      buzzcut_sword_1_3: -868357558
+      buzzcut_sword_2_0: -999597499
+      buzzcut_sword_2_1: -931984702
+      buzzcut_sword_2_2: -181399530
+      buzzcut_sword_2_3: -1010616056
+      buzzcut_sword_3_0: -2065346593
+      buzzcut_sword_3_1: -982168770
+      buzzcut_sword_3_2: -1103472767
+      buzzcut_sword_3_3: 1141641261
+      buzzcut_walk_0_0: 1723942937
+      buzzcut_walk_0_1: -288813362
+      buzzcut_walk_0_2: 1584040490
+      buzzcut_walk_0_3: -315842851
+      buzzcut_walk_0_4: 937743863
+      buzzcut_walk_0_5: 868866403
+      buzzcut_walk_0_6: 1112821684
+      buzzcut_walk_0_7: -1535847280
+      buzzcut_walk_1_0: -1275596082
+      buzzcut_walk_1_1: -245436065
+      buzzcut_walk_1_2: -363846067
+      buzzcut_walk_1_3: 1410338639
+      buzzcut_walk_1_4: -1267419011
+      buzzcut_walk_1_5: 672427151
+      buzzcut_walk_1_6: -1872354983
+      buzzcut_walk_1_7: -860798551
+      buzzcut_walk_2_0: -1500220007
+      buzzcut_walk_2_1: 918593633
+      buzzcut_walk_2_2: 607762850
+      buzzcut_walk_2_3: -2080579866
+      buzzcut_walk_2_4: 1596471670
+      buzzcut_walk_2_5: -808161335
+      buzzcut_walk_2_6: -516828626
+      buzzcut_walk_2_7: -532624259
+      buzzcut_walk_3_0: 1203775500
+      buzzcut_walk_3_1: 1496133136
+      buzzcut_walk_3_2: 2024147603
+      buzzcut_walk_3_3: -1654036862
+      buzzcut_walk_3_4: 1860888913
+      buzzcut_walk_3_5: -1052464453
+      buzzcut_walk_3_6: -1925205302
+      buzzcut_walk_3_7: 1014515929
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

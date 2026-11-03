@@ -1,0 +1,2153 @@
+fileFormatVersion: 2
+guid: da3f3222ea67c4c8eba45689a1cbb54f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5100158333541468425
+    second: braids_0
+  - first:
+      213: 5956022954108728209
+    second: braids_1
+  - first:
+      213: -6639056448948907093
+    second: braids_2
+  - first:
+      213: 3896652398333139000
+    second: braids_3
+  - first:
+      213: 9108377854356371042
+    second: braids_4
+  - first:
+      213: 60851845946848335
+    second: braids_5
+  - first:
+      213: -1584055059923296528
+    second: braids_6
+  - first:
+      213: -87982813175592796
+    second: braids_7
+  - first:
+      213: -449665028382514034
+    second: braids_8
+  - first:
+      213: -2977634707030636459
+    second: braids_9
+  - first:
+      213: -672141435011871957
+    second: braids_10
+  - first:
+      213: 3179263474243079482
+    second: braids_11
+  - first:
+      213: -4846192809914405213
+    second: braids_12
+  - first:
+      213: 4963427670235016745
+    second: braids_13
+  - first:
+      213: 7416311839713505873
+    second: braids_14
+  - first:
+      213: 4278855537326977743
+    second: braids_15
+  - first:
+      213: -5314592285834426301
+    second: braids_16
+  - first:
+      213: -1604625525216606748
+    second: braids_17
+  - first:
+      213: 8003577842366725773
+    second: braids_18
+  - first:
+      213: 5626690316459334576
+    second: braids_19
+  - first:
+      213: -1143031094405739464
+    second: braids_20
+  - first:
+      213: 6445682856454216971
+    second: braids_21
+  - first:
+      213: 4084257406267071020
+    second: braids_22
+  - first:
+      213: 3739161188720209347
+    second: braids_23
+  - first:
+      213: -6724578465526035433
+    second: braids_24
+  - first:
+      213: 6489790411952323121
+    second: braids_25
+  - first:
+      213: -9187190119036700612
+    second: braids_26
+  - first:
+      213: 8966756561018489954
+    second: braids_27
+  - first:
+      213: 9105125130876411319
+    second: braids_28
+  - first:
+      213: 3484871279186385201
+    second: braids_29
+  - first:
+      213: 4120908658462283588
+    second: braids_30
+  - first:
+      213: -7880452541786360137
+    second: braids_31
+  - first:
+      213: -7444308198118693098
+    second: braids_32
+  - first:
+      213: -3936873064079365967
+    second: braids_33
+  - first:
+      213: -27524089723218603
+    second: braids_34
+  - first:
+      213: 1238247007392958360
+    second: braids_35
+  - first:
+      213: 4961737404220794196
+    second: braids_36
+  - first:
+      213: -8196232117289750853
+    second: braids_37
+  - first:
+      213: 2536889299351222310
+    second: braids_38
+  - first:
+      213: 6163856259748137662
+    second: braids_39
+  - first:
+      213: 6494018016137115384
+    second: braids_40
+  - first:
+      213: 7973074589323905746
+    second: braids_41
+  - first:
+      213: -1377089295078656833
+    second: braids_42
+  - first:
+      213: 6086065061294538107
+    second: braids_43
+  - first:
+      213: -839948695523196458
+    second: braids_44
+  - first:
+      213: 6091813199138658397
+    second: braids_45
+  - first:
+      213: -3756195210378176505
+    second: braids_46
+  - first:
+      213: -9053746314024736315
+    second: braids_47
+  - first:
+      213: 8981940265495071915
+    second: braids_48
+  - first:
+      213: 6323370336734264043
+    second: braids_49
+  - first:
+      213: 6286049665302939388
+    second: braids_50
+  - first:
+      213: -8920065853829035710
+    second: braids_51
+  - first:
+      213: 916257182796305830
+    second: braids_52
+  - first:
+      213: 233785161843042327
+    second: braids_53
+  - first:
+      213: -3782453682536362692
+    second: braids_54
+  - first:
+      213: -1202446440370285691
+    second: braids_55
+  - first:
+      213: -5417281713240235896
+    second: braids_56
+  - first:
+      213: 1430236699844659223
+    second: braids_57
+  - first:
+      213: -5982822670410010065
+    second: braids_58
+  - first:
+      213: 1033073251550237152
+    second: braids_59
+  - first:
+      213: -2274032361203935299
+    second: braids_60
+  - first:
+      213: -939989119552989805
+    second: braids_61
+  - first:
+      213: 2341249817472405639
+    second: braids_62
+  - first:
+      213: -1324972671917057695
+    second: braids_63
+  - first:
+      213: 1255455081398269169
+    second: braids_64
+  - first:
+      213: 5627563294600578777
+    second: braids_65
+  - first:
+      213: -4087183045773349502
+    second: braids_66
+  - first:
+      213: 4385557334508993122
+    second: braids_67
+  - first:
+      213: -6187142059784067506
+    second: braids_68
+  - first:
+      213: -5485776895386461667
+    second: braids_69
+  - first:
+      213: -908545658143185078
+    second: braids_70
+  - first:
+      213: -9015232192742703375
+    second: braids_71
+  - first:
+      213: 4868795275151185271
+    second: braids_72
+  - first:
+      213: -865600578720235546
+    second: braids_73
+  - first:
+      213: 2311962658315333869
+    second: braids_74
+  - first:
+      213: 1936177988556856090
+    second: braids_75
+  - first:
+      213: 1562868410919483897
+    second: braids_76
+  - first:
+      213: -6017886634320300722
+    second: braids_77
+  - first:
+      213: -2937306105870201280
+    second: braids_78
+  - first:
+      213: -1830510435300946146
+    second: braids_79
+  - first:
+      213: -562821008344862832
+    second: braids_80
+  - first:
+      213: 528702263171685705
+    second: braids_81
+  - first:
+      213: -7878707930760280837
+    second: braids_82
+  - first:
+      213: -8860597004002924528
+    second: braids_83
+  - first:
+      213: -4730306873148890696
+    second: braids_84
+  - first:
+      213: 4090140778287677946
+    second: braids_85
+  - first:
+      213: 5195634608288260364
+    second: braids_86
+  - first:
+      213: 4443783444193293213
+    second: braids_87
+  - first:
+      213: 8537054698452114073
+    second: braids_88
+  - first:
+      213: -1294908186277871330
+    second: braids_89
+  - first:
+      213: -4467629500802094448
+    second: braids_90
+  - first:
+      213: 3964576607067064267
+    second: braids_91
+  - first:
+      213: 8804438596844447601
+    second: braids_92
+  - first:
+      213: -87813962550116900
+    second: braids_93
+  - first:
+      213: 4955932378658279550
+    second: braids_94
+  - first:
+      213: -1260876743736016442
+    second: braids_95
+  - first:
+      213: -580751572549359773
+    second: braids_96
+  - first:
+      213: 993574101145392701
+    second: braids_97
+  - first:
+      213: 8555232495591238436
+    second: braids_98
+  - first:
+      213: -2917069174575422484
+    second: braids_99
+  - first:
+      213: -9185810425869198111
+    second: braids_100
+  - first:
+      213: 1675916027839397374
+    second: braids_101
+  - first:
+      213: 3357677300254741600
+    second: braids_102
+  - first:
+      213: 7281026829958569561
+    second: braids_103
+  - first:
+      213: -1894706764351127655
+    second: braids_104
+  - first:
+      213: 1744587024637863321
+    second: braids_105
+  - first:
+      213: -5793746815109224132
+    second: braids_106
+  - first:
+      213: 1068051523303648159
+    second: braids_107
+  - first:
+      213: 1086463368098022666
+    second: braids_108
+  - first:
+      213: 8909114184516223282
+    second: braids_109
+  - first:
+      213: -2782726286244306861
+    second: braids_110
+  - first:
+      213: 3365739197536887404
+    second: braids_111
+  - first:
+      213: -1086973977703039910
+    second: braids_112
+  - first:
+      213: 939164716649469246
+    second: braids_113
+  - first:
+      213: -7399274940831830471
+    second: braids_114
+  - first:
+      213: 8826396910525347354
+    second: braids_115
+  - first:
+      213: -7836144667968033915
+    second: braids_116
+  - first:
+      213: -4693380637597723888
+    second: braids_117
+  - first:
+      213: -455503765462032204
+    second: braids_118
+  - first:
+      213: 3740939612816655389
+    second: braids_119
+  - first:
+      213: 5669790049592878086
+    second: braids_120
+  - first:
+      213: 2744398544315344989
+    second: braids_121
+  - first:
+      213: 7712462805028693765
+    second: braids_122
+  - first:
+      213: 1625144033022796425
+    second: braids_123
+  - first:
+      213: -6968489098291730343
+    second: braids_124
+  - first:
+      213: 1879188009961280377
+    second: braids_125
+  - first:
+      213: 8589128802547853774
+    second: braids_126
+  - first:
+      213: 5895218000863419998
+    second: braids_127
+  - first:
+      213: -7627272959443756289
+    second: braids_128
+  - first:
+      213: -9163172923536319347
+    second: braids_129
+  - first:
+      213: -4222901527522958385
+    second: braids_130
+  - first:
+      213: -8847440517122295388
+    second: braids_131
+  - first:
+      213: 7321772402212143850
+    second: braids_132
+  - first:
+      213: 7737637735132101576
+    second: braids_133
+  - first:
+      213: -1785874859937725133
+    second: braids_134
+  - first:
+      213: -2165077630815210502
+    second: braids_135
+  - first:
+      213: -8720466001442242917
+    second: braids_136
+  - first:
+      213: 3870296376302732306
+    second: braids_137
+  - first:
+      213: -5965185346604066463
+    second: braids_138
+  - first:
+      213: 5831429574026505574
+    second: braids_139
+  - first:
+      213: 5333027267917340454
+    second: braids_140
+  - first:
+      213: 2500805363715176254
+    second: braids_141
+  - first:
+      213: 7710568901828488833
+    second: braids_142
+  - first:
+      213: 6811599424514992735
+    second: braids_143
+  - first:
+      213: -7205410326430129246
+    second: braids_144
+  - first:
+      213: -3955657300390640418
+    second: braids_145
+  - first:
+      213: 5694135722474504813
+    second: braids_146
+  - first:
+      213: -8005709234233118014
+    second: braids_147
+  - first:
+      213: -2566115409881312762
+    second: braids_148
+  - first:
+      213: 8133301159334578074
+    second: braids_149
+  - first:
+      213: -5846509277822134373
+    second: braids_150
+  - first:
+      213: -7814017720412241255
+    second: braids_151
+  - first:
+      213: -2409386658933957871
+    second: braids_152
+  - first:
+      213: 4535304131199528953
+    second: braids_153
+  - first:
+      213: 5609994399788557700
+    second: braids_154
+  - first:
+      213: -2983955993703562438
+    second: braids_155
+  - first:
+      213: 6046284056233366454
+    second: braids_156
+  - first:
+      213: -3687107388163981229
+    second: braids_157
+  - first:
+      213: 5641486908473018086
+    second: braids_158
+  - first:
+      213: -688964499871682636
+    second: braids_159
+  - first:
+      213: -6204626194718794721
+    second: braids_160
+  - first:
+      213: -8389389204101842726
+    second: braids_161
+  - first:
+      213: 1904194560622357943
+    second: braids_162
+  - first:
+      213: 5718004177495924072
+    second: braids_163
+  - first:
+      213: 1623609277396120882
+    second: braids_164
+  - first:
+      213: 8956962940749351735
+    second: braids_165
+  - first:
+      213: -7816077936926871339
+    second: braids_166
+  - first:
+      213: -5398350813977193839
+    second: braids_167
+  - first:
+      213: -2884563013618643041
+    second: braids_168
+  - first:
+      213: -903087040442544393
+    second: braids_169
+  - first:
+      213: 8144390061205964406
+    second: braids_170
+  - first:
+      213: -1284598600277049589
+    second: braids_171
+  - first:
+      213: -3045346506228610750
+    second: braids_172
+  - first:
+      213: 5353018575749487414
+    second: braids_173
+  - first:
+      213: 2823184641797540686
+    second: braids_174
+  - first:
+      213: 7035830096784272618
+    second: braids_175
+  - first:
+      213: 5621287907744479679
+    second: braids_176
+  - first:
+      213: 8100235184673017699
+    second: braids_177
+  - first:
+      213: -7270334767547028360
+    second: braids_178
+  - first:
+      213: 8813047885075437011
+    second: braids_179
+  - first:
+      213: -975928397962501959
+    second: braids_180
+  - first:
+      213: -3449744532791013498
+    second: braids_181
+  - first:
+      213: 1337606223636441152
+    second: braids_182
+  - first:
+      213: 7576811221904143215
+    second: braids_183
+  - first:
+      213: -5921016408071324986
+    second: braids_184
+  - first:
+      213: 8946661903741664614
+    second: braids_185
+  - first:
+      213: -7473343211398661866
+    second: braids_186
+  - first:
+      213: -1272455410167390429
+    second: braids_187
+  - first:
+      213: 6086926641398489525
+    second: braids_188
+  - first:
+      213: -4231244761201240607
+    second: braids_189
+  - first:
+      213: -4622178026642345772
+    second: braids_190
+  - first:
+      213: 3283789385437244250
+    second: braids_191
+  - first:
+      213: -6297164623946786093
+    second: braids_192
+  - first:
+      213: -3163804366293687373
+    second: braids_193
+  - first:
+      213: -4340303578985471893
+    second: braids_194
+  - first:
+      213: 6423272959805928459
+    second: braids_195
+  - first:
+      213: 8879713858098954493
+    second: braids_196
+  - first:
+      213: 891271305962679373
+    second: braids_197
+  - first:
+      213: 4718246486956425292
+    second: braids_198
+  - first:
+      213: 8278407428428867252
+    second: braids_199
+  - first:
+      213: 4639623519009850515
+    second: braids_200
+  - first:
+      213: 9006188102182689264
+    second: braids_201
+  - first:
+      213: -8022165406323781869
+    second: braids_202
+  - first:
+      213: -9060929079911404616
+    second: braids_203
+  - first:
+      213: -5640538924763244950
+    second: braids_204
+  - first:
+      213: -6916579968903864692
+    second: braids_205
+  - first:
+      213: -1229770026843630319
+    second: braids_206
+  - first:
+      213: -4424730849450600483
+    second: braids_207
+  - first:
+      213: 4185417138007765491
+    second: braids_208
+  - first:
+      213: -5029492142407732206
+    second: braids_209
+  - first:
+      213: 445786895899886014
+    second: braids_210
+  - first:
+      213: 6398519571910025789
+    second: braids_211
+  - first:
+      213: 2590552032450262669
+    second: braids_212
+  - first:
+      213: -8513408050382102855
+    second: braids_213
+  - first:
+      213: -3779916743055303625
+    second: braids_214
+  - first:
+      213: -303725716983293891
+    second: braids_215
+  - first:
+      213: 8510741721834573423
+    second: braids_216
+  - first:
+      213: 3839427998708369359
+    second: braids_217
+  - first:
+      213: -7166231291422917694
+    second: braids_218
+  - first:
+      213: 1639908413749923894
+    second: braids_219
+  - first:
+      213: -3783813531332785237
+    second: braids_220
+  - first:
+      213: -6124925234316972958
+    second: braids_221
+  - first:
+      213: 4304150892181840454
+    second: braids_222
+  - first:
+      213: -2599033432542192556
+    second: braids_223
+  - first:
+      213: 4407574121792940161
+    second: braids_224
+  - first:
+      213: 3112683268344432228
+    second: braids_225
+  - first:
+      213: -1514837195017446259
+    second: braids_226
+  - first:
+      213: -1036365606262439332
+    second: braids_227
+  - first:
+      213: 5718677646076884900
+    second: braids_228
+  - first:
+      213: 4093332557878401372
+    second: braids_229
+  - first:
+      213: 5454216049977882317
+    second: braids_230
+  - first:
+      213: -6472352409912425319
+    second: braids_231
+  - first:
+      213: -2097692174874622992
+    second: braids_232
+  - first:
+      213: -3846150683687319793
+    second: braids_233
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: braids_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c1dd2e723250447ba3a71ba99cfa2e4
+      internalID: -139895620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cb9976a645684e20abeba915cce104b
+      internalID: 369790630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ebb4d27a5a284818be16fb67a5c59fd
+      internalID: -1743026704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bd5e0ef74ec04f9288351596862799f
+      internalID: -870266240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf7551b2cec3b4ac5b8d584bfe80a3e5
+      internalID: -2074083211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 591fbc1ed131649978a81480a19521fe
+      internalID: -876851771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2aea963bf19147bf9bc02495ce2b7ed
+      internalID: -1848300649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 956aca1b2537c4216b69cea85da174ee
+      internalID: 2016914924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ced818f02fb884eb7acfb73b856f60cc
+      internalID: 1078530565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af7b2c5ad7ac14f75a561587d9e3ddc7
+      internalID: 1353674739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6500f66073ea74211be44770325b05ea
+      internalID: -467199177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55702e73ddac04384bf5cb8b05839bce
+      internalID: -1544500392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61f9731c81a36492f864280278407ee1
+      internalID: 1026435530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1fdc852a18ff4b0e8865e47b4d26edb
+      internalID: -41220869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 076503181aac04185a51f10e1122e548
+      internalID: -118593399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5241a029b80ce41549b482fe458efa70
+      internalID: -106400086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e074606df24014f69b31eb16e5b72b73
+      internalID: 1266506642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e4f458fb3c2a4660aed3aadbcf0917d
+      internalID: 1995558464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f8c809721bc542acab38faeffaed9d6
+      internalID: -23692689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8568d68a991f84d8aa5bd059493d813b
+      internalID: -1270727793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1cab950b0978400d8101d7dd6d1f5c9
+      internalID: 1384823507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c3615ee7c2434f54990fe36b79ba658
+      internalID: -673314056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bed22afa0646d4fe398e42bc89790066
+      internalID: 887650568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be18400e420c54aa790f4adce23984ae
+      internalID: -109645610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d612a39b8dbe54738a85816bf5d543b9
+      internalID: 394134766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f5227c3f153d4a7882f447f7ef91b23
+      internalID: 1010509767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 604b8e0859f094d60ab1dd101c957016
+      internalID: 1997547122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdfa7625dd693457d8677a247fb16015
+      internalID: -926816612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59e5778a867054a77b4b60094e439ecc
+      internalID: 1172194318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53825c4cf68334ccfbeaa838430e0891
+      internalID: -573506415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7866acb5eb0942818f75c44a35b3a7e
+      internalID: -1394277416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39e24673bd9fa41cd9bebb2c512c97af
+      internalID: -600613192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba047648db47644afa752eb403211bdd
+      internalID: 1352826801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 146f09f288e6b40719471bd0e22cd59f
+      internalID: 2093642878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca0f2540f7e684426afd9db2cc7bedfa
+      internalID: 998687617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06ef68ac620e443a2aaa921bf721a8a9
+      internalID: 1695252419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e426bf8ed76a40b981486b2d5b64f85
+      internalID: 106134035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6af0d76d3df3b4f24b58936199f30775
+      internalID: -1332787504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7bdc846cc14e4cac9a4e00f075cdf21
+      internalID: 1346392406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6522f32d3d9ab4207bfd7267bf694a97
+      internalID: -427114627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 327dbd261251040b1a248dd481dbc8ba
+      internalID: 911925467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9a78a2af30764e5f8bb0301203dc35a
+      internalID: -190566836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e29030d3080004e0d95fa5710b5a92b3
+      internalID: 245695575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01028a1fd29da4d2fa0b433c462cc4bd
+      internalID: 313703450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d83faad77cf249f0bf397e43cd83e3d
+      internalID: 1645693289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44b27c2d903c14213a1772b0e45316f1
+      internalID: -1095094404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b971371a06de44e8ebd54eddc358c267
+      internalID: 1612032789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73006445ce2f2496b924526b0bba11af
+      internalID: 1481337936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f719d4d0b52ea4bc295fd54bc6b36f88
+      internalID: -1196845762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24b5720b8f534428180770fd53134bd4
+      internalID: -194530870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 670c12bf579be44a0b535fa2a453cc2f
+      internalID: -1383714311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 957309a59a2bb4ad383d96b787286d4f
+      internalID: 203685323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0b2079982a33438689dfd884d2ef574
+      internalID: -1737084531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb8692a6d934548199281f23d098f3f2
+      internalID: -1781507165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7a67c02197364bf3aabda349a16a00d
+      internalID: 1322066109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b64a04c52b2e46d7a2691c4d0fc6db4
+      internalID: -2039216674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5ac046b796174f7480ae8afafdfb52c
+      internalID: 570380166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: braids_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f4c19c923aa74e33b0e7266ea5c7548
+      internalID: 1808671088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 32761c0f3927a48e3bacc2c1ac78187c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      braids_block_0_0: -1196845762
+      braids_block_1_0: -194530870
+      braids_block_2_0: -1383714311
+      braids_block_3_0: 203685323
+      braids_die_0_0: 570380166
+      braids_die_0_1: 1808671088
+      braids_hurt_0_0: -1737084531
+      braids_hurt_1_0: -1781507165
+      braids_hurt_2_0: 1322066109
+      braids_hurt_3_0: -2039216674
+      braids_sword_0_0: 1352826801
+      braids_sword_0_1: 2093642878
+      braids_sword_0_2: 998687617
+      braids_sword_0_3: 1695252419
+      braids_sword_1_0: 106134035
+      braids_sword_1_1: -1332787504
+      braids_sword_1_2: 1346392406
+      braids_sword_1_3: -427114627
+      braids_sword_2_0: 911925467
+      braids_sword_2_1: -190566836
+      braids_sword_2_2: 245695575
+      braids_sword_2_3: 313703450
+      braids_sword_3_0: 1645693289
+      braids_sword_3_1: -1095094404
+      braids_sword_3_2: 1612032789
+      braids_sword_3_3: 1481337936
+      braids_walk_0_0: -139895620
+      braids_walk_0_1: 369790630
+      braids_walk_0_2: -1743026704
+      braids_walk_0_3: -870266240
+      braids_walk_0_4: -2074083211
+      braids_walk_0_5: -876851771
+      braids_walk_0_6: -1848300649
+      braids_walk_0_7: 2016914924
+      braids_walk_1_0: 1078530565
+      braids_walk_1_1: 1353674739
+      braids_walk_1_2: -467199177
+      braids_walk_1_3: -1544500392
+      braids_walk_1_4: 1026435530
+      braids_walk_1_5: -41220869
+      braids_walk_1_6: -118593399
+      braids_walk_1_7: -106400086
+      braids_walk_2_0: 1266506642
+      braids_walk_2_1: 1995558464
+      braids_walk_2_2: -23692689
+      braids_walk_2_3: -1270727793
+      braids_walk_2_4: 1384823507
+      braids_walk_2_5: -673314056
+      braids_walk_2_6: 887650568
+      braids_walk_2_7: -109645610
+      braids_walk_3_0: 394134766
+      braids_walk_3_1: 1010509767
+      braids_walk_3_2: 1997547122
+      braids_walk_3_3: -926816612
+      braids_walk_3_4: 1172194318
+      braids_walk_3_5: -573506415
+      braids_walk_3_6: -1394277416
+      braids_walk_3_7: -600613192
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

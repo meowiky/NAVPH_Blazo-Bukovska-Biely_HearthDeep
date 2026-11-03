@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9af035e5a638a4799b0c7eea6829df6c, type: 3}
+  m_Name: glasses_sun
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterPart
+  slot: 130
+  walk:
+    down:
+    - {fileID: -1046630873, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: 636605858, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: 55065929, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: 803693923, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: -2122788606, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: -622881898, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: 1045495960, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: -694116653, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    up:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    right:
+    - {fileID: 1555016851, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: 761101761, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: -294610033, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: 649820816, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: 1952685348, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: 1852213695, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: -349231019, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: 694649386, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    left:
+    - {fileID: -821558041, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: -356345921, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: -443959691, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: 450977711, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: 1556829138, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: -1239402435, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: -1024316602, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}
+    - {fileID: -1623700407, guid: e50c7ef554f434b52ae3eebf0fdbd75c, type: 3}

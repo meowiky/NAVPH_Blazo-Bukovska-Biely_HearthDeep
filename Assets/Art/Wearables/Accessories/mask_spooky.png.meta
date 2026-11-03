@@ -1,0 +1,2168 @@
+fileFormatVersion: 2
+guid: 95796e859d41142e8b2ee0e761286cac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3332124443084090445
+    second: mask_spooky_0
+  - first:
+      213: 3597712912905937580
+    second: mask_spooky_1
+  - first:
+      213: 136673503649993157
+    second: mask_spooky_2
+  - first:
+      213: 5034571591133322053
+    second: mask_spooky_3
+  - first:
+      213: -2328867771051794072
+    second: mask_spooky_4
+  - first:
+      213: -1832415778300624360
+    second: mask_spooky_5
+  - first:
+      213: 1495221429856042415
+    second: mask_spooky_6
+  - first:
+      213: -1722014904805077722
+    second: mask_spooky_7
+  - first:
+      213: 3062269779473824574
+    second: mask_spooky_8
+  - first:
+      213: 526495862303450323
+    second: mask_spooky_9
+  - first:
+      213: -896377580880515203
+    second: mask_spooky_10
+  - first:
+      213: -8596435374244009034
+    second: mask_spooky_11
+  - first:
+      213: -4675809269617466545
+    second: mask_spooky_12
+  - first:
+      213: -5814158020760149378
+    second: mask_spooky_13
+  - first:
+      213: 7949919980304818264
+    second: mask_spooky_14
+  - first:
+      213: -5394895789104438093
+    second: mask_spooky_15
+  - first:
+      213: -1577815793223691365
+    second: mask_spooky_16
+  - first:
+      213: 7872009669950948474
+    second: mask_spooky_17
+  - first:
+      213: 1133429263711075350
+    second: mask_spooky_18
+  - first:
+      213: 4263599120930259043
+    second: mask_spooky_19
+  - first:
+      213: -1432588654226015727
+    second: mask_spooky_20
+  - first:
+      213: 8026329647133749639
+    second: mask_spooky_21
+  - first:
+      213: 4498056271190054887
+    second: mask_spooky_22
+  - first:
+      213: -6884454035888583352
+    second: mask_spooky_23
+  - first:
+      213: 4360741088160034
+    second: mask_spooky_24
+  - first:
+      213: -5515635598783117192
+    second: mask_spooky_25
+  - first:
+      213: 3904912535803082437
+    second: mask_spooky_26
+  - first:
+      213: 8520754589178124083
+    second: mask_spooky_27
+  - first:
+      213: -9007546788000416425
+    second: mask_spooky_28
+  - first:
+      213: 9065835879214393016
+    second: mask_spooky_29
+  - first:
+      213: 8906221628039989179
+    second: mask_spooky_30
+  - first:
+      213: 1183243105535568884
+    second: mask_spooky_31
+  - first:
+      213: 6469082169201670785
+    second: mask_spooky_32
+  - first:
+      213: -2928902845287284666
+    second: mask_spooky_33
+  - first:
+      213: -4903088516298614795
+    second: mask_spooky_34
+  - first:
+      213: -3265404285044686900
+    second: mask_spooky_35
+  - first:
+      213: 6239888105310213147
+    second: mask_spooky_36
+  - first:
+      213: 2376202147636366643
+    second: mask_spooky_37
+  - first:
+      213: 160731750635912589
+    second: mask_spooky_38
+  - first:
+      213: 2628000844659284307
+    second: mask_spooky_39
+  - first:
+      213: -3666616679676347664
+    second: mask_spooky_40
+  - first:
+      213: -3026798187091921064
+    second: mask_spooky_41
+  - first:
+      213: -5073999051666940973
+    second: mask_spooky_42
+  - first:
+      213: 7154863924715356516
+    second: mask_spooky_43
+  - first:
+      213: 5776087798332919587
+    second: mask_spooky_44
+  - first:
+      213: -6567843547310212802
+    second: mask_spooky_45
+  - first:
+      213: 4625968535884766279
+    second: mask_spooky_46
+  - first:
+      213: 5921586492658222935
+    second: mask_spooky_47
+  - first:
+      213: 8004073075699910563
+    second: mask_spooky_48
+  - first:
+      213: -4628183626685376810
+    second: mask_spooky_49
+  - first:
+      213: -1958113799487475668
+    second: mask_spooky_50
+  - first:
+      213: 8224107156984722964
+    second: mask_spooky_51
+  - first:
+      213: 2424395614808381811
+    second: mask_spooky_52
+  - first:
+      213: 5339213667576180116
+    second: mask_spooky_53
+  - first:
+      213: -7354804661922448805
+    second: mask_spooky_54
+  - first:
+      213: 7156467956065376223
+    second: mask_spooky_55
+  - first:
+      213: -3954607530431437560
+    second: mask_spooky_56
+  - first:
+      213: 4653270696793301697
+    second: mask_spooky_57
+  - first:
+      213: -3274619575322580480
+    second: mask_spooky_58
+  - first:
+      213: 5933825887004841682
+    second: mask_spooky_59
+  - first:
+      213: -5870603683574765051
+    second: mask_spooky_60
+  - first:
+      213: -273427413804180091
+    second: mask_spooky_61
+  - first:
+      213: 981016678736206290
+    second: mask_spooky_62
+  - first:
+      213: 2078099513042329269
+    second: mask_spooky_63
+  - first:
+      213: -1436390178680954524
+    second: mask_spooky_64
+  - first:
+      213: -7051363919503788519
+    second: mask_spooky_65
+  - first:
+      213: -1286204064423680885
+    second: mask_spooky_66
+  - first:
+      213: 1465820284997594411
+    second: mask_spooky_67
+  - first:
+      213: 6786694567367270975
+    second: mask_spooky_68
+  - first:
+      213: 5202380430947113982
+    second: mask_spooky_69
+  - first:
+      213: 6723082676206103843
+    second: mask_spooky_70
+  - first:
+      213: 521485196611193682
+    second: mask_spooky_71
+  - first:
+      213: 7083364335589053406
+    second: mask_spooky_72
+  - first:
+      213: -8623997918206230075
+    second: mask_spooky_73
+  - first:
+      213: -2133711693038875929
+    second: mask_spooky_74
+  - first:
+      213: 8994940235401392928
+    second: mask_spooky_75
+  - first:
+      213: 282205916311891478
+    second: mask_spooky_76
+  - first:
+      213: -5900645594729842359
+    second: mask_spooky_77
+  - first:
+      213: 8847095113282657330
+    second: mask_spooky_78
+  - first:
+      213: -7784430245453200989
+    second: mask_spooky_79
+  - first:
+      213: -4212075236246129941
+    second: mask_spooky_80
+  - first:
+      213: -8393722462576447910
+    second: mask_spooky_81
+  - first:
+      213: 2449916859547276815
+    second: mask_spooky_82
+  - first:
+      213: 9090647486641908112
+    second: mask_spooky_83
+  - first:
+      213: 7915177000672608955
+    second: mask_spooky_84
+  - first:
+      213: 5830877833243727566
+    second: mask_spooky_85
+  - first:
+      213: -2130712496672515819
+    second: mask_spooky_86
+  - first:
+      213: 8687903150650120402
+    second: mask_spooky_87
+  - first:
+      213: -3396634237677775012
+    second: mask_spooky_88
+  - first:
+      213: -8284367196469443440
+    second: mask_spooky_89
+  - first:
+      213: -292394203988978583
+    second: mask_spooky_90
+  - first:
+      213: 8594995100915566906
+    second: mask_spooky_91
+  - first:
+      213: 2812642686029150952
+    second: mask_spooky_92
+  - first:
+      213: 2424171264872869707
+    second: mask_spooky_93
+  - first:
+      213: 4095729182988546701
+    second: mask_spooky_94
+  - first:
+      213: 8696272570363946000
+    second: mask_spooky_95
+  - first:
+      213: -2428555153869953920
+    second: mask_spooky_96
+  - first:
+      213: -1831491344659812758
+    second: mask_spooky_97
+  - first:
+      213: 8329451555611252986
+    second: mask_spooky_98
+  - first:
+      213: -6614712289907573317
+    second: mask_spooky_99
+  - first:
+      213: 7230080982022599343
+    second: mask_spooky_100
+  - first:
+      213: 3799990420786973296
+    second: mask_spooky_101
+  - first:
+      213: -1502456153755844948
+    second: mask_spooky_102
+  - first:
+      213: 8273675141416522391
+    second: mask_spooky_103
+  - first:
+      213: -4704440757887880102
+    second: mask_spooky_104
+  - first:
+      213: -2553883213888427851
+    second: mask_spooky_105
+  - first:
+      213: -766667915368408557
+    second: mask_spooky_106
+  - first:
+      213: -2239145961693615511
+    second: mask_spooky_107
+  - first:
+      213: 2721602903394556873
+    second: mask_spooky_108
+  - first:
+      213: 2902510750621646658
+    second: mask_spooky_109
+  - first:
+      213: -4492927111119602732
+    second: mask_spooky_110
+  - first:
+      213: -7687766302751017352
+    second: mask_spooky_111
+  - first:
+      213: -3552804376353600135
+    second: mask_spooky_112
+  - first:
+      213: -4672450774752900474
+    second: mask_spooky_113
+  - first:
+      213: -3213051917078925712
+    second: mask_spooky_114
+  - first:
+      213: 6723987409573122304
+    second: mask_spooky_115
+  - first:
+      213: -6271285433296044029
+    second: mask_spooky_116
+  - first:
+      213: -3645841231513262742
+    second: mask_spooky_117
+  - first:
+      213: 7470385896133802439
+    second: mask_spooky_118
+  - first:
+      213: 1581940651733665959
+    second: mask_spooky_119
+  - first:
+      213: -1227769690569872133
+    second: mask_spooky_120
+  - first:
+      213: 128936598169334480
+    second: mask_spooky_121
+  - first:
+      213: 8226524198355867657
+    second: mask_spooky_122
+  - first:
+      213: -7026326569278192677
+    second: mask_spooky_123
+  - first:
+      213: -5491062400648122486
+    second: mask_spooky_124
+  - first:
+      213: 7885400475231666902
+    second: mask_spooky_125
+  - first:
+      213: 5046073133886441873
+    second: mask_spooky_126
+  - first:
+      213: -2420612809043341533
+    second: mask_spooky_127
+  - first:
+      213: -5231324750725246025
+    second: mask_spooky_128
+  - first:
+      213: -2862361838850179934
+    second: mask_spooky_129
+  - first:
+      213: 2857786282771221306
+    second: mask_spooky_130
+  - first:
+      213: 7434040621820719236
+    second: mask_spooky_131
+  - first:
+      213: 6366288587437545488
+    second: mask_spooky_132
+  - first:
+      213: -8395694206711329641
+    second: mask_spooky_133
+  - first:
+      213: -3367495492361534502
+    second: mask_spooky_134
+  - first:
+      213: 5502531493407597978
+    second: mask_spooky_135
+  - first:
+      213: 315194053246037800
+    second: mask_spooky_136
+  - first:
+      213: -2901654874069396542
+    second: mask_spooky_137
+  - first:
+      213: 2070571856490159515
+    second: mask_spooky_138
+  - first:
+      213: 2658283274847239974
+    second: mask_spooky_139
+  - first:
+      213: 4046160010590656665
+    second: mask_spooky_140
+  - first:
+      213: -2245946901151296038
+    second: mask_spooky_141
+  - first:
+      213: -319844350034338497
+    second: mask_spooky_142
+  - first:
+      213: 8853966304871361494
+    second: mask_spooky_143
+  - first:
+      213: -7013636759503375892
+    second: mask_spooky_144
+  - first:
+      213: -1841194287843103518
+    second: mask_spooky_145
+  - first:
+      213: 4832337478180738399
+    second: mask_spooky_146
+  - first:
+      213: 5007617360735534909
+    second: mask_spooky_147
+  - first:
+      213: -7207742172686468379
+    second: mask_spooky_148
+  - first:
+      213: -1725121958522308549
+    second: mask_spooky_149
+  - first:
+      213: 6889513552906003394
+    second: mask_spooky_150
+  - first:
+      213: -5940577118914394315
+    second: mask_spooky_151
+  - first:
+      213: 8889658344956949803
+    second: mask_spooky_152
+  - first:
+      213: -7219618298621432305
+    second: mask_spooky_153
+  - first:
+      213: 1243753504547141014
+    second: mask_spooky_154
+  - first:
+      213: 3776111700223829820
+    second: mask_spooky_155
+  - first:
+      213: -8599813062133045928
+    second: mask_spooky_156
+  - first:
+      213: -7942796788399396046
+    second: mask_spooky_157
+  - first:
+      213: -8720225874417771011
+    second: mask_spooky_158
+  - first:
+      213: -5145776053234171203
+    second: mask_spooky_159
+  - first:
+      213: -3918480106169449590
+    second: mask_spooky_160
+  - first:
+      213: -3844984370383835812
+    second: mask_spooky_161
+  - first:
+      213: 9038032094970741875
+    second: mask_spooky_162
+  - first:
+      213: -6772402095693738650
+    second: mask_spooky_163
+  - first:
+      213: -8741000009569127989
+    second: mask_spooky_164
+  - first:
+      213: 9048194132420320610
+    second: mask_spooky_165
+  - first:
+      213: -945657644068391978
+    second: mask_spooky_166
+  - first:
+      213: -3404178633688858431
+    second: mask_spooky_167
+  - first:
+      213: 8002765783910387869
+    second: mask_spooky_168
+  - first:
+      213: -3036630926482486205
+    second: mask_spooky_169
+  - first:
+      213: 552105838295728930
+    second: mask_spooky_170
+  - first:
+      213: 8451082220679724923
+    second: mask_spooky_171
+  - first:
+      213: 8778378346482189140
+    second: mask_spooky_172
+  - first:
+      213: -4540449074513527734
+    second: mask_spooky_173
+  - first:
+      213: -7129511636608499953
+    second: mask_spooky_174
+  - first:
+      213: 605372812438905527
+    second: mask_spooky_175
+  - first:
+      213: 2816735175515687597
+    second: mask_spooky_176
+  - first:
+      213: -5740242215551988617
+    second: mask_spooky_177
+  - first:
+      213: -8617235784684762734
+    second: mask_spooky_178
+  - first:
+      213: -7771989098585498872
+    second: mask_spooky_179
+  - first:
+      213: -918918833839144700
+    second: mask_spooky_180
+  - first:
+      213: 8377929508529078632
+    second: mask_spooky_181
+  - first:
+      213: -7394552766913869866
+    second: mask_spooky_182
+  - first:
+      213: 6112261962098389065
+    second: mask_spooky_183
+  - first:
+      213: -1591038159042788679
+    second: mask_spooky_184
+  - first:
+      213: 4625824958045318491
+    second: mask_spooky_185
+  - first:
+      213: -7758361540459863891
+    second: mask_spooky_186
+  - first:
+      213: 3791421347282787286
+    second: mask_spooky_187
+  - first:
+      213: 1372661321631401622
+    second: mask_spooky_188
+  - first:
+      213: 219553052025352620
+    second: mask_spooky_189
+  - first:
+      213: 5814076236892129214
+    second: mask_spooky_190
+  - first:
+      213: 5297251041003572734
+    second: mask_spooky_191
+  - first:
+      213: -4996223535501853839
+    second: mask_spooky_192
+  - first:
+      213: -2200845482420680424
+    second: mask_spooky_193
+  - first:
+      213: 5028746838767649703
+    second: mask_spooky_194
+  - first:
+      213: -3776644559452498243
+    second: mask_spooky_195
+  - first:
+      213: -8334018199866315474
+    second: mask_spooky_196
+  - first:
+      213: 5065111756015567969
+    second: mask_spooky_197
+  - first:
+      213: -1469296287996878765
+    second: mask_spooky_198
+  - first:
+      213: -4572662946777600592
+    second: mask_spooky_199
+  - first:
+      213: 117165258746810124
+    second: mask_spooky_200
+  - first:
+      213: 4408338642913066675
+    second: mask_spooky_201
+  - first:
+      213: 7848618150622868848
+    second: mask_spooky_202
+  - first:
+      213: -1495799767527238725
+    second: mask_spooky_203
+  - first:
+      213: 5783700674172322331
+    second: mask_spooky_204
+  - first:
+      213: 1753542665133578568
+    second: mask_spooky_205
+  - first:
+      213: -2868515650596296225
+    second: mask_spooky_206
+  - first:
+      213: 7154905272939142513
+    second: mask_spooky_207
+  - first:
+      213: -2734962023324445393
+    second: mask_spooky_208
+  - first:
+      213: -5084986870825058976
+    second: mask_spooky_209
+  - first:
+      213: 6198670317891460103
+    second: mask_spooky_210
+  - first:
+      213: 2236025313565680383
+    second: mask_spooky_211
+  - first:
+      213: 8510205323308525358
+    second: mask_spooky_212
+  - first:
+      213: 8982606588367909689
+    second: mask_spooky_213
+  - first:
+      213: -3520801298192030067
+    second: mask_spooky_214
+  - first:
+      213: 1959293812975236380
+    second: mask_spooky_215
+  - first:
+      213: -3665138629866093610
+    second: mask_spooky_216
+  - first:
+      213: -5747861742037080115
+    second: mask_spooky_217
+  - first:
+      213: -6154837379127696727
+    second: mask_spooky_218
+  - first:
+      213: 674129254400346589
+    second: mask_spooky_219
+  - first:
+      213: -6917084805380726817
+    second: mask_spooky_220
+  - first:
+      213: 6506838587953176821
+    second: mask_spooky_221
+  - first:
+      213: -2904237709095827726
+    second: mask_spooky_222
+  - first:
+      213: -8676625517262976232
+    second: mask_spooky_223
+  - first:
+      213: -986008514437081284
+    second: mask_spooky_224
+  - first:
+      213: 1499440600842097888
+    second: mask_spooky_225
+  - first:
+      213: -7590289215167268397
+    second: mask_spooky_226
+  - first:
+      213: 7619392455961104684
+    second: mask_spooky_227
+  - first:
+      213: 9181996988052425478
+    second: mask_spooky_228
+  - first:
+      213: 7890042707441981737
+    second: mask_spooky_229
+  - first:
+      213: 6152858418716193111
+    second: mask_spooky_230
+  - first:
+      213: -6536647582409768310
+    second: mask_spooky_231
+  - first:
+      213: 7268146949915251716
+    second: mask_spooky_232
+  - first:
+      213: 8281642883129345546
+    second: mask_spooky_233
+  - first:
+      213: 567473383146705686
+    second: mask_spooky_234
+  - first:
+      213: 3799196383190320282
+    second: mask_spooky_235
+  - first:
+      213: -1658973417481653313
+    second: mask_spooky_236
+  - first:
+      213: -1559392048194517054
+    second: mask_spooky_237
+  - first:
+      213: 2598691794706701673
+    second: mask_spooky_238
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mask_spooky_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b70aab6326ba4300894c0e8d85e8416
+      internalID: -392872558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 666f87a5c8ad1443e858d0e3276a3b95
+      internalID: -1778936490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 968d9f34ffa2c4082b6b35a96b3d98e7
+      internalID: -1764890138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82b3ca3d103404a96879d4ad85497af4
+      internalID: -1532538353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 299fb27927d9743889e21c00e839e3ba
+      internalID: -1419120978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f588df8973884fc5960ef034a3b3e1f
+      internalID: -1384877352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf49bb466b9db4675bf987d3026c6050
+      internalID: 493356667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d948c76e330c484ba8942e8dbdfb731
+      internalID: 1587178340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2bfb5f7fc79f4cb588d085d4e97a352
+      internalID: -1908701371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 325d3e7abb1284cacb4544f697155a28
+      internalID: 649764041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4999c74ae2b0e448faebe0139c48ba4e
+      internalID: -1503685920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1643946a46947482a8f736d22c1b9bb5
+      internalID: -1968238031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7d0db8f6ffeb4da69e48620023882f8
+      internalID: -1889699110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ede9a2f8597394f2da7acbcf3c88c31b
+      internalID: -2075695855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcfdaed771bac473dbf1f16bca843d4a
+      internalID: -1116090551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3681dc1144cde472e985501ad9aeb26f
+      internalID: -2080165960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dba34540f81b841d6b17356e7dafa77e
+      internalID: -468171809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40425bf1c0cb8431196cdc2de9673ec6
+      internalID: -1604403797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb238de067fbf44719692d0240224528
+      internalID: -1057563820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 541a2b45f89924d01bb108e79bd479a6
+      internalID: 985749218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9b92c859223545ca8d54ce5946c38af
+      internalID: 584162221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4e6168bd4fc6432996b531f6d4a8dd2
+      internalID: 1791612607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7ba1942e14f0411582fb8d82b5ada40
+      internalID: 1995833547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ede04be34bc446088e66c0428b79c33
+      internalID: 481462088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6dee84bdd6bb45da846bde20a5aeed4
+      internalID: 1653722844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79ced4fc0c1e240a094d4ff2f7cfe20c
+      internalID: -1089176052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7243328cb4cad42f19eca13d07a211ac
+      internalID: 1455558301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a6950507310740afbcc493764ba4a87
+      internalID: -1568306342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe3b520f6e28b4cb3ba271ecf82a0641
+      internalID: -1643641211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfd9d35f1747e4f31950dbca76e88889
+      internalID: -1128791774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9beaa13ad42af495aa736778fa6c4eaa
+      internalID: 527680277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73d4cb0bbe06346dab18ed44c205df4c
+      internalID: 1706652158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e7c510ab26a94ddb895ffc757629212
+      internalID: 2002089344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78b074ce5fc2b4d42a757aaf85035e2e
+      internalID: 1649863100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0c2777bb0aa341b49edaa26d0c0e860
+      internalID: -1972271315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ecb68857c5914183894875bb99f38bd
+      internalID: 117390427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48eb9dbc2d17f47039babda659c74000
+      internalID: -874952820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d20eb0c863b424bf39e5967c0461cd46
+      internalID: 1860163616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7452c2a9dfc154394a086eb3dc1d9fe3
+      internalID: 1645625167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88a084d22865f47ee9d2c1ac6e592454
+      internalID: -1852970966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 908c7acc92a4c4cfc8aad05df7215eb4
+      internalID: -382967713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe91ebd95a3c7413cb55fbbc8cb477ea
+      internalID: -232848254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ace48b2bcc93a4e63b04e6f0b1481f49
+      internalID: 1874117722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de600f71f97ef419aafd7503e2cf40de
+      internalID: 1171454474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c595a39d36c284625b145b625adaa3fe
+      internalID: 626124443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6db34314e9434652a8d64321ba72294
+      internalID: -1240053218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29e8b4c22a00d47a9b8689edd9465e46
+      internalID: 402410048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13879ab9496184405ae713c105695c58
+      internalID: -57925408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37c1751aefd4145ce97d9ed59bac9f18
+      internalID: -426052810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 931b6fcda840c4847bd10fdd9a6b6a50
+      internalID: -196526163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80cab3e1644144efeb2faaabfe803993
+      internalID: 2061401127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a0148298356045dc97c26c3605cbe20
+      internalID: -1672303494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e033abb7f689b4028800104fc26c8ad8
+      internalID: 1564098053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d85fd0df4c6cf4149ac8d3f97cdfbbfe
+      internalID: 182076391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f9baa3986a664a5785fc130086bdab0
+      internalID: 2042745183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f402f1c18f27b4715884774bcae471fc
+      internalID: 1766523230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f7480404535847f6b5599a17b8ba9ae
+      internalID: 1643308217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_spooky_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b276c98ea822b47c6aaec61f5463e766
+      internalID: -820128546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 20d3cf04d73df4ce1964980b4819c197
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mask_spooky_block_0_0: -426052810
+      mask_spooky_block_1_0: -196526163
+      mask_spooky_block_2_0: 2061401127
+      mask_spooky_block_3_0: -1672303494
+      mask_spooky_die_0_0: 1643308217
+      mask_spooky_die_0_1: -820128546
+      mask_spooky_hurt_0_0: 1564098053
+      mask_spooky_hurt_1_0: 182076391
+      mask_spooky_hurt_2_0: 2042745183
+      mask_spooky_hurt_3_0: 1766523230
+      mask_spooky_sword_0_0: 2002089344
+      mask_spooky_sword_0_1: 1649863100
+      mask_spooky_sword_0_2: -1972271315
+      mask_spooky_sword_0_3: 117390427
+      mask_spooky_sword_1_0: -874952820
+      mask_spooky_sword_1_1: 1860163616
+      mask_spooky_sword_1_2: 1645625167
+      mask_spooky_sword_1_3: -1852970966
+      mask_spooky_sword_2_0: -382967713
+      mask_spooky_sword_2_1: -232848254
+      mask_spooky_sword_2_2: 1874117722
+      mask_spooky_sword_2_3: 1171454474
+      mask_spooky_sword_3_0: 626124443
+      mask_spooky_sword_3_1: -1240053218
+      mask_spooky_sword_3_2: 402410048
+      mask_spooky_sword_3_3: -57925408
+      mask_spooky_walk_0_0: -392872558
+      mask_spooky_walk_0_1: -1778936490
+      mask_spooky_walk_0_2: -1764890138
+      mask_spooky_walk_0_3: -1532538353
+      mask_spooky_walk_0_4: -1419120978
+      mask_spooky_walk_0_5: -1384877352
+      mask_spooky_walk_0_6: 493356667
+      mask_spooky_walk_0_7: 1587178340
+      mask_spooky_walk_1_0: -1908701371
+      mask_spooky_walk_1_1: 649764041
+      mask_spooky_walk_1_2: -1503685920
+      mask_spooky_walk_1_3: -1968238031
+      mask_spooky_walk_1_4: -1889699110
+      mask_spooky_walk_1_5: -2075695855
+      mask_spooky_walk_1_6: -1116090551
+      mask_spooky_walk_1_7: -2080165960
+      mask_spooky_walk_2_0: -468171809
+      mask_spooky_walk_2_1: -1604403797
+      mask_spooky_walk_2_2: -1057563820
+      mask_spooky_walk_2_3: 985749218
+      mask_spooky_walk_2_4: 584162221
+      mask_spooky_walk_2_5: 1791612607
+      mask_spooky_walk_2_6: 1995833547
+      mask_spooky_walk_2_7: 481462088
+      mask_spooky_walk_3_0: 1653722844
+      mask_spooky_walk_3_1: -1089176052
+      mask_spooky_walk_3_2: 1455558301
+      mask_spooky_walk_3_3: -1568306342
+      mask_spooky_walk_3_4: -1643641211
+      mask_spooky_walk_3_5: -1128791774
+      mask_spooky_walk_3_6: 527680277
+      mask_spooky_walk_3_7: 1706652158
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

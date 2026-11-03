@@ -1,0 +1,2141 @@
+fileFormatVersion: 2
+guid: d204b807bd1024be38e11ac1228399f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1635970450445997672
+    second: frenchcurl_0
+  - first:
+      213: -4000511132847434539
+    second: frenchcurl_1
+  - first:
+      213: 4291371974969397824
+    second: frenchcurl_2
+  - first:
+      213: 997326862146091579
+    second: frenchcurl_3
+  - first:
+      213: -2436989943194332088
+    second: frenchcurl_4
+  - first:
+      213: -4591381767281973408
+    second: frenchcurl_5
+  - first:
+      213: -7609894314362501712
+    second: frenchcurl_6
+  - first:
+      213: 5688909808159275984
+    second: frenchcurl_7
+  - first:
+      213: -4995776823762758589
+    second: frenchcurl_8
+  - first:
+      213: -6173404801904030476
+    second: frenchcurl_9
+  - first:
+      213: -952975227860296891
+    second: frenchcurl_10
+  - first:
+      213: -7391446948607537181
+    second: frenchcurl_11
+  - first:
+      213: -163144878257839813
+    second: frenchcurl_12
+  - first:
+      213: 7260783703641735223
+    second: frenchcurl_13
+  - first:
+      213: 5653141099610831107
+    second: frenchcurl_14
+  - first:
+      213: 5907044117775829769
+    second: frenchcurl_15
+  - first:
+      213: -4554567920651284185
+    second: frenchcurl_16
+  - first:
+      213: -7066171093985384274
+    second: frenchcurl_17
+  - first:
+      213: 816499024602331913
+    second: frenchcurl_18
+  - first:
+      213: -1673532933949540384
+    second: frenchcurl_19
+  - first:
+      213: -2880313194564620446
+    second: frenchcurl_20
+  - first:
+      213: 7179429157140107278
+    second: frenchcurl_21
+  - first:
+      213: 4354115374782064953
+    second: frenchcurl_22
+  - first:
+      213: 2319172782283827293
+    second: frenchcurl_23
+  - first:
+      213: -4757031777121427240
+    second: frenchcurl_24
+  - first:
+      213: -1997374444833635589
+    second: frenchcurl_25
+  - first:
+      213: -260318074394033491
+    second: frenchcurl_26
+  - first:
+      213: -8691470061552602491
+    second: frenchcurl_27
+  - first:
+      213: -7286181560724982143
+    second: frenchcurl_28
+  - first:
+      213: 2277846092749748
+    second: frenchcurl_29
+  - first:
+      213: -5049223796443750638
+    second: frenchcurl_30
+  - first:
+      213: 5120446331395987714
+    second: frenchcurl_31
+  - first:
+      213: 7837870401607185098
+    second: frenchcurl_32
+  - first:
+      213: -5258835494125142172
+    second: frenchcurl_33
+  - first:
+      213: -4541520964999983032
+    second: frenchcurl_34
+  - first:
+      213: 9058254853711260530
+    second: frenchcurl_35
+  - first:
+      213: -6131997548000875398
+    second: frenchcurl_36
+  - first:
+      213: -996718064493224332
+    second: frenchcurl_37
+  - first:
+      213: -4914813757786883805
+    second: frenchcurl_38
+  - first:
+      213: -2060816136358668290
+    second: frenchcurl_39
+  - first:
+      213: -2150437780365118396
+    second: frenchcurl_40
+  - first:
+      213: -8625868961241141287
+    second: frenchcurl_41
+  - first:
+      213: -1210556360294158385
+    second: frenchcurl_42
+  - first:
+      213: 237893929888244453
+    second: frenchcurl_43
+  - first:
+      213: 3828428908675854212
+    second: frenchcurl_44
+  - first:
+      213: -8035439886334414658
+    second: frenchcurl_45
+  - first:
+      213: 5446485868513662171
+    second: frenchcurl_46
+  - first:
+      213: 7805174620475666218
+    second: frenchcurl_47
+  - first:
+      213: 38829629172672438
+    second: frenchcurl_48
+  - first:
+      213: 5858841685801042466
+    second: frenchcurl_49
+  - first:
+      213: -9022123788573501626
+    second: frenchcurl_50
+  - first:
+      213: 9009415966641007505
+    second: frenchcurl_51
+  - first:
+      213: 6512965584650925190
+    second: frenchcurl_52
+  - first:
+      213: 944115310160035659
+    second: frenchcurl_53
+  - first:
+      213: 1814770466370998914
+    second: frenchcurl_54
+  - first:
+      213: 6007665855586783857
+    second: frenchcurl_55
+  - first:
+      213: 660274617463851262
+    second: frenchcurl_56
+  - first:
+      213: -175239716942357463
+    second: frenchcurl_57
+  - first:
+      213: -8799505523923461643
+    second: frenchcurl_58
+  - first:
+      213: -6563165061479344606
+    second: frenchcurl_59
+  - first:
+      213: -4329726674181438849
+    second: frenchcurl_60
+  - first:
+      213: 8171261520202021761
+    second: frenchcurl_61
+  - first:
+      213: -1846220443203905184
+    second: frenchcurl_62
+  - first:
+      213: 1342481580022746238
+    second: frenchcurl_63
+  - first:
+      213: 170244860991445775
+    second: frenchcurl_64
+  - first:
+      213: 7242419033884280435
+    second: frenchcurl_65
+  - first:
+      213: -5018082719188297238
+    second: frenchcurl_66
+  - first:
+      213: -6057749335765336155
+    second: frenchcurl_67
+  - first:
+      213: -3326126522704589275
+    second: frenchcurl_68
+  - first:
+      213: 6115525095261642357
+    second: frenchcurl_69
+  - first:
+      213: 1304182842879424615
+    second: frenchcurl_70
+  - first:
+      213: -1416407701600767883
+    second: frenchcurl_71
+  - first:
+      213: 5079056914230897653
+    second: frenchcurl_72
+  - first:
+      213: 6948898920948597956
+    second: frenchcurl_73
+  - first:
+      213: 5781735195964915584
+    second: frenchcurl_74
+  - first:
+      213: 7414628025815990818
+    second: frenchcurl_75
+  - first:
+      213: 7245912592540187115
+    second: frenchcurl_76
+  - first:
+      213: 7956829829201302794
+    second: frenchcurl_77
+  - first:
+      213: -4897710577021507316
+    second: frenchcurl_78
+  - first:
+      213: -778705898801273891
+    second: frenchcurl_79
+  - first:
+      213: 2795679217194899672
+    second: frenchcurl_80
+  - first:
+      213: 2986456908083056214
+    second: frenchcurl_81
+  - first:
+      213: -4647859371035505919
+    second: frenchcurl_82
+  - first:
+      213: -7583009495391481882
+    second: frenchcurl_83
+  - first:
+      213: 8671470215958901351
+    second: frenchcurl_84
+  - first:
+      213: 578827070461648959
+    second: frenchcurl_85
+  - first:
+      213: 5024885641744749926
+    second: frenchcurl_86
+  - first:
+      213: 4923678960304056313
+    second: frenchcurl_87
+  - first:
+      213: -8863411427301489298
+    second: frenchcurl_88
+  - first:
+      213: -2919115015316508771
+    second: frenchcurl_89
+  - first:
+      213: 2839211205694644881
+    second: frenchcurl_90
+  - first:
+      213: -3983670862946548092
+    second: frenchcurl_91
+  - first:
+      213: -5143472349713625818
+    second: frenchcurl_92
+  - first:
+      213: 7265890840381170462
+    second: frenchcurl_93
+  - first:
+      213: -1063181232703086221
+    second: frenchcurl_94
+  - first:
+      213: -6391129282707115623
+    second: frenchcurl_95
+  - first:
+      213: -7434964259281297087
+    second: frenchcurl_96
+  - first:
+      213: 7178768187067921293
+    second: frenchcurl_97
+  - first:
+      213: 692535327811757236
+    second: frenchcurl_98
+  - first:
+      213: 8050061236434197872
+    second: frenchcurl_99
+  - first:
+      213: 8831565190294687660
+    second: frenchcurl_100
+  - first:
+      213: -4192443750366774658
+    second: frenchcurl_101
+  - first:
+      213: -1156776182306076441
+    second: frenchcurl_102
+  - first:
+      213: -2958725863653557324
+    second: frenchcurl_103
+  - first:
+      213: 6064309900870726087
+    second: frenchcurl_104
+  - first:
+      213: 740794563763047963
+    second: frenchcurl_105
+  - first:
+      213: -567198499901184394
+    second: frenchcurl_106
+  - first:
+      213: -2011941633787785574
+    second: frenchcurl_107
+  - first:
+      213: -2930937169269535050
+    second: frenchcurl_108
+  - first:
+      213: -5392770083887798269
+    second: frenchcurl_109
+  - first:
+      213: -6296163719370682706
+    second: frenchcurl_110
+  - first:
+      213: -1442035043346916269
+    second: frenchcurl_111
+  - first:
+      213: 7073843759218332171
+    second: frenchcurl_112
+  - first:
+      213: 6412936633641613392
+    second: frenchcurl_113
+  - first:
+      213: 4716895540945755320
+    second: frenchcurl_114
+  - first:
+      213: -8511904512808633418
+    second: frenchcurl_115
+  - first:
+      213: -2646257770279098906
+    second: frenchcurl_116
+  - first:
+      213: 1510102397994665198
+    second: frenchcurl_117
+  - first:
+      213: -4739198844274368246
+    second: frenchcurl_118
+  - first:
+      213: -5012693028098105897
+    second: frenchcurl_119
+  - first:
+      213: -5068473257552416541
+    second: frenchcurl_120
+  - first:
+      213: -6485138989664449543
+    second: frenchcurl_121
+  - first:
+      213: -42313753600596214
+    second: frenchcurl_122
+  - first:
+      213: 7565119265255266753
+    second: frenchcurl_123
+  - first:
+      213: -1643124974568347874
+    second: frenchcurl_124
+  - first:
+      213: 2341502718114420597
+    second: frenchcurl_125
+  - first:
+      213: -414953501442693662
+    second: frenchcurl_126
+  - first:
+      213: 2452473894752674680
+    second: frenchcurl_127
+  - first:
+      213: -1325500576820628420
+    second: frenchcurl_128
+  - first:
+      213: 7501675438877926245
+    second: frenchcurl_129
+  - first:
+      213: 4081775714203716418
+    second: frenchcurl_130
+  - first:
+      213: 5573969993861326939
+    second: frenchcurl_131
+  - first:
+      213: -7634818908048297262
+    second: frenchcurl_132
+  - first:
+      213: 3584760167324499102
+    second: frenchcurl_133
+  - first:
+      213: 3168228262036420709
+    second: frenchcurl_134
+  - first:
+      213: -6964269716017083852
+    second: frenchcurl_135
+  - first:
+      213: -2261953807174145067
+    second: frenchcurl_136
+  - first:
+      213: -1245764813092662339
+    second: frenchcurl_137
+  - first:
+      213: 5003091811254709524
+    second: frenchcurl_138
+  - first:
+      213: -7018485163673701378
+    second: frenchcurl_139
+  - first:
+      213: 1237527787157701933
+    second: frenchcurl_140
+  - first:
+      213: -186967827427361411
+    second: frenchcurl_141
+  - first:
+      213: 7505430881300029244
+    second: frenchcurl_142
+  - first:
+      213: -8677554489093999851
+    second: frenchcurl_143
+  - first:
+      213: -6802417778287453952
+    second: frenchcurl_144
+  - first:
+      213: 9152517164507579546
+    second: frenchcurl_145
+  - first:
+      213: 838451038343984282
+    second: frenchcurl_146
+  - first:
+      213: -2786854573143723037
+    second: frenchcurl_147
+  - first:
+      213: -2730400967285741009
+    second: frenchcurl_148
+  - first:
+      213: -2859789509402138698
+    second: frenchcurl_149
+  - first:
+      213: -5570073543218703745
+    second: frenchcurl_150
+  - first:
+      213: -8284002796024363825
+    second: frenchcurl_151
+  - first:
+      213: -4682580151460786503
+    second: frenchcurl_152
+  - first:
+      213: -4920185451046837674
+    second: frenchcurl_153
+  - first:
+      213: -5673715691368460822
+    second: frenchcurl_154
+  - first:
+      213: -6830643212647770245
+    second: frenchcurl_155
+  - first:
+      213: 2217584102126884267
+    second: frenchcurl_156
+  - first:
+      213: -8615813414145236996
+    second: frenchcurl_157
+  - first:
+      213: -3230568994409566879
+    second: frenchcurl_158
+  - first:
+      213: 4838442617472487118
+    second: frenchcurl_159
+  - first:
+      213: 8323846692423492654
+    second: frenchcurl_160
+  - first:
+      213: 1668059732100153497
+    second: frenchcurl_161
+  - first:
+      213: 6529378492342427278
+    second: frenchcurl_162
+  - first:
+      213: 729703072959010616
+    second: frenchcurl_163
+  - first:
+      213: 107860710697832184
+    second: frenchcurl_164
+  - first:
+      213: 3663236572033778554
+    second: frenchcurl_165
+  - first:
+      213: 7664813745484917998
+    second: frenchcurl_166
+  - first:
+      213: -3747272810065414856
+    second: frenchcurl_167
+  - first:
+      213: 3647661950181593397
+    second: frenchcurl_168
+  - first:
+      213: -3665812073708506546
+    second: frenchcurl_169
+  - first:
+      213: 4630882598734171240
+    second: frenchcurl_170
+  - first:
+      213: -7634725891489114436
+    second: frenchcurl_171
+  - first:
+      213: 8642235588239302030
+    second: frenchcurl_172
+  - first:
+      213: -4959367872411627278
+    second: frenchcurl_173
+  - first:
+      213: 925285591264942703
+    second: frenchcurl_174
+  - first:
+      213: -5880912894212294021
+    second: frenchcurl_175
+  - first:
+      213: 8034118487801381767
+    second: frenchcurl_176
+  - first:
+      213: 1304578764571287824
+    second: frenchcurl_177
+  - first:
+      213: 3033224209460195508
+    second: frenchcurl_178
+  - first:
+      213: 5794347862255944765
+    second: frenchcurl_179
+  - first:
+      213: 3843285223527841804
+    second: frenchcurl_180
+  - first:
+      213: -8461876944995696348
+    second: frenchcurl_181
+  - first:
+      213: -3212357368588692486
+    second: frenchcurl_182
+  - first:
+      213: -8418585351389943123
+    second: frenchcurl_183
+  - first:
+      213: 8355650841583646221
+    second: frenchcurl_184
+  - first:
+      213: -8457214716377634236
+    second: frenchcurl_185
+  - first:
+      213: 7087595590908841268
+    second: frenchcurl_186
+  - first:
+      213: 8190831057286437807
+    second: frenchcurl_187
+  - first:
+      213: -8015728018490399086
+    second: frenchcurl_188
+  - first:
+      213: -4599163557802363565
+    second: frenchcurl_189
+  - first:
+      213: -6900413450702041155
+    second: frenchcurl_190
+  - first:
+      213: -334475956531088090
+    second: frenchcurl_191
+  - first:
+      213: -6977142051187995686
+    second: frenchcurl_192
+  - first:
+      213: -6723484850246793632
+    second: frenchcurl_193
+  - first:
+      213: -7121129574825041570
+    second: frenchcurl_194
+  - first:
+      213: -3495161602248845772
+    second: frenchcurl_195
+  - first:
+      213: -6826098133107680003
+    second: frenchcurl_196
+  - first:
+      213: 2227727056956737810
+    second: frenchcurl_197
+  - first:
+      213: -2679254373450664406
+    second: frenchcurl_198
+  - first:
+      213: 4607574063362898648
+    second: frenchcurl_199
+  - first:
+      213: -2041525778429393040
+    second: frenchcurl_200
+  - first:
+      213: -9131809251964114537
+    second: frenchcurl_201
+  - first:
+      213: 8351957005401865604
+    second: frenchcurl_202
+  - first:
+      213: -1805467693448686428
+    second: frenchcurl_203
+  - first:
+      213: 644797367009206139
+    second: frenchcurl_204
+  - first:
+      213: 1226216073994372661
+    second: frenchcurl_205
+  - first:
+      213: -5107913823519129645
+    second: frenchcurl_206
+  - first:
+      213: -8630596472227844068
+    second: frenchcurl_207
+  - first:
+      213: -1992157097493381474
+    second: frenchcurl_208
+  - first:
+      213: -5733482697429890910
+    second: frenchcurl_209
+  - first:
+      213: -6146594670811629793
+    second: frenchcurl_210
+  - first:
+      213: -5771572291859491496
+    second: frenchcurl_211
+  - first:
+      213: 1490192383076511589
+    second: frenchcurl_212
+  - first:
+      213: -9046408292655332207
+    second: frenchcurl_213
+  - first:
+      213: -876161784144187472
+    second: frenchcurl_214
+  - first:
+      213: 3223655733346457224
+    second: frenchcurl_215
+  - first:
+      213: -6988532383234251708
+    second: frenchcurl_216
+  - first:
+      213: 3525790555754791492
+    second: frenchcurl_217
+  - first:
+      213: 8677644533390973082
+    second: frenchcurl_218
+  - first:
+      213: -415638753912176418
+    second: frenchcurl_219
+  - first:
+      213: 8034304429505365603
+    second: frenchcurl_220
+  - first:
+      213: 3815466208785681699
+    second: frenchcurl_221
+  - first:
+      213: -378842684030577793
+    second: frenchcurl_222
+  - first:
+      213: 9078058799937240087
+    second: frenchcurl_223
+  - first:
+      213: 4235714711395522807
+    second: frenchcurl_224
+  - first:
+      213: -9102550467272236124
+    second: frenchcurl_225
+  - first:
+      213: 3428492923143268347
+    second: frenchcurl_226
+  - first:
+      213: -3843359010305488883
+    second: frenchcurl_227
+  - first:
+      213: 7966228446914933080
+    second: frenchcurl_228
+  - first:
+      213: 5726958724920443959
+    second: frenchcurl_229
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: frenchcurl_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d1d238719496447baf0db9082afc7cb
+      internalID: 20779719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dab433bcc17ef41f290efedd4ce42110
+      internalID: -560643037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1852e90f4e0414657a42b45f20267e1b
+      internalID: -927159480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0684fdc9fa6554c82bfe1c1e91ca1d20
+      internalID: -206057756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f81cd698f4684e83a9c4a6175df9890
+      internalID: 1128136664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49a59d87087e74dc3a679f3b123f8611
+      internalID: 340687114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 478ce1b24dcba44fb9767c83f9ef62f8
+      internalID: -2043111184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c49d1d461d5c24928a6ba60a9a24f058
+      internalID: -938915932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99498356fd9694b6890e113d3f79917a
+      internalID: -1261824207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59b218c8e569c461aa29a1073ca4cf49
+      internalID: -308654762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a60855f4283bd4504b90852b6d282dc6
+      internalID: 1780582674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45b0b91cb7c14443e92059aa53035beb
+      internalID: -665084420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 271c5f13872934871a4e0d4631eff841
+      internalID: -1856520644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f51c097565d6d4ccfaf838526d47ef2b
+      internalID: 515844416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f8efc57a3b9a486cad068fccb1e92cb
+      internalID: -1451525598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa8240bbc7c6b4e0d939944f88ff5ab1
+      internalID: -550381634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdb0c75b5877e4696817ccd34d9c0b54
+      internalID: 1467378220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad57340303cc44293bb369089e7c6172
+      internalID: 1591815708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7452d0ada501844799f9e02fb7b93cb7
+      internalID: -871591617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72b3d0d37d78a4ede9512687470c1af5
+      internalID: 1877154766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d604d98dd99ea4cc7b6d338cc77b218e
+      internalID: -745877141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dd7ab3f06c9f4f23a4b83ccb9388422
+      internalID: -287351245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c12a16f1a360426f98a0041260cc40c
+      internalID: 2015472066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fb2f101431744cb48848e0313065f09
+      internalID: -1561050758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc8a03375661f4ab6a8782ef438c3f00
+      internalID: 578660435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1f67ace4492a436eb01ba84607635f6
+      internalID: -1077802952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9492790486b1f472b89eafdb0c541b7a
+      internalID: 375763402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e2b85a87726243f38e505e297e08e6a
+      internalID: 1468257741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db4c0e278fc2e413e8423b7e382d1a8c
+      internalID: -1430881276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 869b11b915abb4140ab903c9f5a82182
+      internalID: -1129563138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1d83d41d59cf4f688478224f8da7796
+      internalID: 1262152293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a52f25d3652d424593392faa20cb59a
+      internalID: 1424968807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea4df563feb914d168c32e165304f7b3
+      internalID: 97324594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b3f097f43d86443d95127d0cc8a4b70
+      internalID: -847478946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0273846ee5a7848bdbeb93ac2a0041f2
+      internalID: -836148547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9a931502107a4bd192ba491f2a5d3f4
+      internalID: 1119814974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d901ecb15db94a16bee950a44a8d330
+      internalID: -1707710724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0f1296158b2d4009b87ce35a40dbca4
+      internalID: 416256924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 614ad7dc0c13e4dec956367bf17a8e69
+      internalID: 1063704333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56a6b01d4a0c74b7386be16788e9c308
+      internalID: 1816026066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8243fe37fbe994d45846bae9adf249bf
+      internalID: -1054265300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bb373aeac36e4bd8a6cf44c4b4567ab
+      internalID: -1954356449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e2bb35f68e9d4e7bbf3bcc93035ba42
+      internalID: -440894407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bc5c9c91dadb49f98fd5e314a1978ff
+      internalID: 2068945768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70c1e826817684cf699317b645216f27
+      internalID: -594252311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ed224baf5eca4d7bbbde34cdf335ec4
+      internalID: 1859522799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9890d63ed4f0848798561540ef344ea1
+      internalID: -1081521821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2a9ee02fde8845dc9a4816d65e047a6
+      internalID: -1874289460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddad34eb5b01a403b82b3af64a2d8f75
+      internalID: -1185412849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2b3c8ec0e7d241fc9914eb3d0288c00
+      internalID: 1870263032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a462cc23e145a4631a1971d2a2c2c2ab
+      internalID: 1974931075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f08659dff674b45e692e2dc74ef1e481
+      internalID: -404745658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24a7a46c1598044f2aac810b8c690969
+      internalID: -742328703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dc6970c993c947b9ad83ab2dbab9a9a
+      internalID: 2049396151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47535b43dd22b491d9f4d15d6940f602
+      internalID: -1340075762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 169593bf8612f4181a9342982a875aca
+      internalID: 231910466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79238defc8b784e08967389479c19f7d
+      internalID: -415126512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frenchcurl_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5104836ab9b7c44a0a45be5b9744f242
+      internalID: -1067654461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d0c17e2f54271424ba76ca80e5c92aac
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      frenchcurl_block_0_0: -1185412849
+      frenchcurl_block_1_0: 1870263032
+      frenchcurl_block_2_0: 1974931075
+      frenchcurl_block_3_0: -404745658
+      frenchcurl_die_0_0: -415126512
+      frenchcurl_die_0_1: -1067654461
+      frenchcurl_hurt_0_0: -742328703
+      frenchcurl_hurt_1_0: 2049396151
+      frenchcurl_hurt_2_0: -1340075762
+      frenchcurl_hurt_3_0: 231910466
+      frenchcurl_sword_0_0: 97324594
+      frenchcurl_sword_0_1: -847478946
+      frenchcurl_sword_0_2: -836148547
+      frenchcurl_sword_0_3: 1119814974
+      frenchcurl_sword_1_0: -1707710724
+      frenchcurl_sword_1_1: 416256924
+      frenchcurl_sword_1_2: 1063704333
+      frenchcurl_sword_1_3: 1816026066
+      frenchcurl_sword_2_0: -1054265300
+      frenchcurl_sword_2_1: -1954356449
+      frenchcurl_sword_2_2: -440894407
+      frenchcurl_sword_2_3: 2068945768
+      frenchcurl_sword_3_0: -594252311
+      frenchcurl_sword_3_1: 1859522799
+      frenchcurl_sword_3_2: -1081521821
+      frenchcurl_sword_3_3: -1874289460
+      frenchcurl_walk_0_0: 20779719
+      frenchcurl_walk_0_1: -560643037
+      frenchcurl_walk_0_2: -927159480
+      frenchcurl_walk_0_3: -206057756
+      frenchcurl_walk_0_4: 1128136664
+      frenchcurl_walk_0_5: 340687114
+      frenchcurl_walk_0_6: -2043111184
+      frenchcurl_walk_0_7: -938915932
+      frenchcurl_walk_1_0: -1261824207
+      frenchcurl_walk_1_1: -308654762
+      frenchcurl_walk_1_2: 1780582674
+      frenchcurl_walk_1_3: -665084420
+      frenchcurl_walk_1_4: -1856520644
+      frenchcurl_walk_1_5: 515844416
+      frenchcurl_walk_1_6: -1451525598
+      frenchcurl_walk_1_7: -550381634
+      frenchcurl_walk_2_0: 1467378220
+      frenchcurl_walk_2_1: 1591815708
+      frenchcurl_walk_2_2: -871591617
+      frenchcurl_walk_2_3: 1877154766
+      frenchcurl_walk_2_4: -745877141
+      frenchcurl_walk_2_5: -287351245
+      frenchcurl_walk_2_6: 2015472066
+      frenchcurl_walk_2_7: -1561050758
+      frenchcurl_walk_3_0: 578660435
+      frenchcurl_walk_3_1: -1077802952
+      frenchcurl_walk_3_2: 375763402
+      frenchcurl_walk_3_3: 1468257741
+      frenchcurl_walk_3_4: -1430881276
+      frenchcurl_walk_3_5: -1129563138
+      frenchcurl_walk_3_6: 1262152293
+      frenchcurl_walk_3_7: 1424968807
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2039 @@
+fileFormatVersion: 2
+guid: ea06d560e906f4274a69f3ec674b99c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2446781441096529546
+    second: floral_0
+  - first:
+      213: 3668070434986731582
+    second: floral_1
+  - first:
+      213: 8110316353950529050
+    second: floral_2
+  - first:
+      213: 2300284271893979532
+    second: floral_3
+  - first:
+      213: -3915795843880172400
+    second: floral_4
+  - first:
+      213: 8001117154001238228
+    second: floral_5
+  - first:
+      213: -6309406638859403496
+    second: floral_6
+  - first:
+      213: -2393982283674672568
+    second: floral_7
+  - first:
+      213: -7673848803915947011
+    second: floral_8
+  - first:
+      213: -2306141941398819943
+    second: floral_9
+  - first:
+      213: 4339049867909750719
+    second: floral_10
+  - first:
+      213: 126726907073046269
+    second: floral_11
+  - first:
+      213: 578185826409449020
+    second: floral_12
+  - first:
+      213: -3184490193264780169
+    second: floral_13
+  - first:
+      213: 8774674719568887688
+    second: floral_14
+  - first:
+      213: -9179889114335700461
+    second: floral_15
+  - first:
+      213: 8621251998422044866
+    second: floral_16
+  - first:
+      213: -5717218939837248961
+    second: floral_17
+  - first:
+      213: -8848552627088259709
+    second: floral_18
+  - first:
+      213: 2442173497780213654
+    second: floral_19
+  - first:
+      213: 1445549513975648116
+    second: floral_20
+  - first:
+      213: -123124434351620475
+    second: floral_21
+  - first:
+      213: 3423689303123366498
+    second: floral_22
+  - first:
+      213: -6737173830662556259
+    second: floral_23
+  - first:
+      213: 8810584454198363922
+    second: floral_24
+  - first:
+      213: -2764717364098528416
+    second: floral_25
+  - first:
+      213: -7686441579721366510
+    second: floral_26
+  - first:
+      213: -7407584874314883677
+    second: floral_27
+  - first:
+      213: 7136343915765902246
+    second: floral_28
+  - first:
+      213: -7532319569799980022
+    second: floral_29
+  - first:
+      213: 2777834423735188202
+    second: floral_30
+  - first:
+      213: 4130068807884560954
+    second: floral_31
+  - first:
+      213: 3483907226686995370
+    second: floral_32
+  - first:
+      213: 4445887186378366712
+    second: floral_33
+  - first:
+      213: -7174250974130761334
+    second: floral_34
+  - first:
+      213: -600238697878724274
+    second: floral_35
+  - first:
+      213: 2502879236735956404
+    second: floral_36
+  - first:
+      213: -4830125739228892339
+    second: floral_37
+  - first:
+      213: 6245676497165438605
+    second: floral_38
+  - first:
+      213: -6229696136661859726
+    second: floral_39
+  - first:
+      213: 9181083458317820345
+    second: floral_40
+  - first:
+      213: 2714299334144419468
+    second: floral_41
+  - first:
+      213: -4361056139412976834
+    second: floral_42
+  - first:
+      213: 6992529340719144188
+    second: floral_43
+  - first:
+      213: 548615897479590513
+    second: floral_44
+  - first:
+      213: 7679081653223272094
+    second: floral_45
+  - first:
+      213: -3558554436497194405
+    second: floral_46
+  - first:
+      213: 186306161366065223
+    second: floral_47
+  - first:
+      213: 8599962893026258331
+    second: floral_48
+  - first:
+      213: 6694994262560708033
+    second: floral_49
+  - first:
+      213: -7301542013110851719
+    second: floral_50
+  - first:
+      213: 2919919143215289919
+    second: floral_51
+  - first:
+      213: -3723888767565352198
+    second: floral_52
+  - first:
+      213: 6521197617709379894
+    second: floral_53
+  - first:
+      213: 2581313934117282307
+    second: floral_54
+  - first:
+      213: -5688615532590608747
+    second: floral_55
+  - first:
+      213: 3468309624884564292
+    second: floral_56
+  - first:
+      213: 4431200872061468637
+    second: floral_57
+  - first:
+      213: -1492845577159596773
+    second: floral_58
+  - first:
+      213: -3802326056003539143
+    second: floral_59
+  - first:
+      213: 9129553525132602744
+    second: floral_60
+  - first:
+      213: 7666762411884570114
+    second: floral_61
+  - first:
+      213: 2028472244748295513
+    second: floral_62
+  - first:
+      213: -975699431732707783
+    second: floral_63
+  - first:
+      213: 1084999989556430865
+    second: floral_64
+  - first:
+      213: 4925957338983912139
+    second: floral_65
+  - first:
+      213: 7351054530861222708
+    second: floral_66
+  - first:
+      213: -1235523513945990074
+    second: floral_67
+  - first:
+      213: -8039701322611122944
+    second: floral_68
+  - first:
+      213: -1304518365499594070
+    second: floral_69
+  - first:
+      213: 37124679889108769
+    second: floral_70
+  - first:
+      213: 7639822244171192493
+    second: floral_71
+  - first:
+      213: -538212598546651499
+    second: floral_72
+  - first:
+      213: 8459749120765526795
+    second: floral_73
+  - first:
+      213: 880396702259365132
+    second: floral_74
+  - first:
+      213: 4060098667614121395
+    second: floral_75
+  - first:
+      213: -1545059617761431028
+    second: floral_76
+  - first:
+      213: -8632107886145507518
+    second: floral_77
+  - first:
+      213: -8605851293849765201
+    second: floral_78
+  - first:
+      213: -2289442895785834029
+    second: floral_79
+  - first:
+      213: -6032787685380660518
+    second: floral_80
+  - first:
+      213: 2529614807837584056
+    second: floral_81
+  - first:
+      213: 6664291532828146086
+    second: floral_82
+  - first:
+      213: -7515943542722957411
+    second: floral_83
+  - first:
+      213: -2108800846173323057
+    second: floral_84
+  - first:
+      213: -6516505741526501071
+    second: floral_85
+  - first:
+      213: -8980099430239977431
+    second: floral_86
+  - first:
+      213: -3200845526351807301
+    second: floral_87
+  - first:
+      213: 7701274388824744725
+    second: floral_88
+  - first:
+      213: 7739753382225924205
+    second: floral_89
+  - first:
+      213: 494650616134305255
+    second: floral_90
+  - first:
+      213: 485347110884919909
+    second: floral_91
+  - first:
+      213: -8214197495704157275
+    second: floral_92
+  - first:
+      213: 7084071555780347694
+    second: floral_93
+  - first:
+      213: 6649604265525317784
+    second: floral_94
+  - first:
+      213: -2484969468885524123
+    second: floral_95
+  - first:
+      213: 617500889605911593
+    second: floral_96
+  - first:
+      213: 4619986132316083598
+    second: floral_97
+  - first:
+      213: 1454336569369232247
+    second: floral_98
+  - first:
+      213: -7927218641911617301
+    second: floral_99
+  - first:
+      213: 8608114668654957779
+    second: floral_100
+  - first:
+      213: -2916596369298969041
+    second: floral_101
+  - first:
+      213: -2496097731504167244
+    second: floral_102
+  - first:
+      213: -1320056310118324912
+    second: floral_103
+  - first:
+      213: 5372172510638333409
+    second: floral_104
+  - first:
+      213: 187425994442449737
+    second: floral_105
+  - first:
+      213: -601525366186698176
+    second: floral_106
+  - first:
+      213: 3384804958968465582
+    second: floral_107
+  - first:
+      213: 7711594660900036311
+    second: floral_108
+  - first:
+      213: 7459873939936982710
+    second: floral_109
+  - first:
+      213: 2020091551205853556
+    second: floral_110
+  - first:
+      213: 2094286308874851963
+    second: floral_111
+  - first:
+      213: -789808718666471537
+    second: floral_112
+  - first:
+      213: 7034051661648047313
+    second: floral_113
+  - first:
+      213: -4351260531103239126
+    second: floral_114
+  - first:
+      213: -1884254238746345308
+    second: floral_115
+  - first:
+      213: 6830073445908777021
+    second: floral_116
+  - first:
+      213: -8299183307808749236
+    second: floral_117
+  - first:
+      213: 5639542949171627529
+    second: floral_118
+  - first:
+      213: -3674891879894480082
+    second: floral_119
+  - first:
+      213: -3649166266456975894
+    second: floral_120
+  - first:
+      213: 7099390645665145474
+    second: floral_121
+  - first:
+      213: -8353551428428141546
+    second: floral_122
+  - first:
+      213: 2128567336402965056
+    second: floral_123
+  - first:
+      213: -53539500055236219
+    second: floral_124
+  - first:
+      213: 7715636007231352012
+    second: floral_125
+  - first:
+      213: 5290936023724811086
+    second: floral_126
+  - first:
+      213: 6097931619537732120
+    second: floral_127
+  - first:
+      213: -8233971820716710675
+    second: floral_128
+  - first:
+      213: -8980072885378202834
+    second: floral_129
+  - first:
+      213: 2459305768125993240
+    second: floral_130
+  - first:
+      213: 2656834718624962918
+    second: floral_131
+  - first:
+      213: -6935921637645428903
+    second: floral_132
+  - first:
+      213: 5445526309944475054
+    second: floral_133
+  - first:
+      213: 3588762753067230778
+    second: floral_134
+  - first:
+      213: -8184485476326472478
+    second: floral_135
+  - first:
+      213: 3492066583477132353
+    second: floral_136
+  - first:
+      213: 5795994670485377616
+    second: floral_137
+  - first:
+      213: 429385773021185969
+    second: floral_138
+  - first:
+      213: -469824771973397235
+    second: floral_139
+  - first:
+      213: -8782272495155751306
+    second: floral_140
+  - first:
+      213: -6515249433782001751
+    second: floral_141
+  - first:
+      213: 8123315848152595747
+    second: floral_142
+  - first:
+      213: -4623931730957032311
+    second: floral_143
+  - first:
+      213: 3687167477887800186
+    second: floral_144
+  - first:
+      213: -4062143859922119639
+    second: floral_145
+  - first:
+      213: 2854014662000396593
+    second: floral_146
+  - first:
+      213: -2464081304320176222
+    second: floral_147
+  - first:
+      213: 5821968560411934324
+    second: floral_148
+  - first:
+      213: -5025335982533257871
+    second: floral_149
+  - first:
+      213: 4006554639778934257
+    second: floral_150
+  - first:
+      213: 5161490570035731075
+    second: floral_151
+  - first:
+      213: 7268573921202436001
+    second: floral_152
+  - first:
+      213: -1170542229881545960
+    second: floral_153
+  - first:
+      213: 5500982790709898671
+    second: floral_154
+  - first:
+      213: -1425267349068111482
+    second: floral_155
+  - first:
+      213: -4343332358093828133
+    second: floral_156
+  - first:
+      213: 5487788254555829876
+    second: floral_157
+  - first:
+      213: -125005943140081219
+    second: floral_158
+  - first:
+      213: -5995437266693913260
+    second: floral_159
+  - first:
+      213: 510832639942322417
+    second: floral_160
+  - first:
+      213: -6388812112102570728
+    second: floral_161
+  - first:
+      213: -3939787238937149411
+    second: floral_162
+  - first:
+      213: 1150955771289802995
+    second: floral_163
+  - first:
+      213: -4674251788515710741
+    second: floral_164
+  - first:
+      213: 2411901986535337809
+    second: floral_165
+  - first:
+      213: 6855119490174955318
+    second: floral_166
+  - first:
+      213: 2167177481815856293
+    second: floral_167
+  - first:
+      213: -4515970988781156695
+    second: floral_168
+  - first:
+      213: 4712959019386068671
+    second: floral_169
+  - first:
+      213: -3434086729751058204
+    second: floral_170
+  - first:
+      213: 4537962526140071916
+    second: floral_171
+  - first:
+      213: 6135234607147552245
+    second: floral_172
+  - first:
+      213: 3410650056340039921
+    second: floral_173
+  - first:
+      213: -8090435039428989750
+    second: floral_174
+  - first:
+      213: 6576122770631100722
+    second: floral_175
+  - first:
+      213: -4806599378956633816
+    second: floral_176
+  - first:
+      213: -8659458439829163483
+    second: floral_177
+  - first:
+      213: -3601410211808658255
+    second: floral_178
+  - first:
+      213: 2461537898505367745
+    second: floral_179
+  - first:
+      213: -1898385507098338238
+    second: floral_180
+  - first:
+      213: -1467942427403741216
+    second: floral_181
+  - first:
+      213: 8543769317233844655
+    second: floral_182
+  - first:
+      213: 1375933078358311045
+    second: floral_183
+  - first:
+      213: -4637677571192341749
+    second: floral_184
+  - first:
+      213: 7389271569995180813
+    second: floral_185
+  - first:
+      213: -3843480499269510021
+    second: floral_186
+  - first:
+      213: -8481356786148754745
+    second: floral_187
+  - first:
+      213: -1664926290223335557
+    second: floral_188
+  - first:
+      213: -8460397633417585737
+    second: floral_189
+  - first:
+      213: 1361863434114561007
+    second: floral_190
+  - first:
+      213: -4796788895670114386
+    second: floral_191
+  - first:
+      213: 5970130629731028649
+    second: floral_192
+  - first:
+      213: -1800720273560061621
+    second: floral_193
+  - first:
+      213: -1089764307135526449
+    second: floral_194
+  - first:
+      213: -6713996797996300480
+    second: floral_195
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: floral_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0770dbba5bac47f18d277b99a2e584a
+      internalID: 1673748921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7e042f3a90184c9eb62a365aafe5279
+      internalID: 1383294560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edd7ac6ceeae34a2fa29c9d121586dff
+      internalID: 174373993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e32fcc4ea68eb47e59628c442a3df357
+      internalID: 376968599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2758a5de5a3e0422fad2f2a752e23760
+      internalID: 896202297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 144194ab0579b49aa930dc460a91d7de
+      internalID: 1203050663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ea574d04c8ba4464af79473a307b265
+      internalID: 1230157255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 208ea326c22e64355bcd332d774ad5f7
+      internalID: 769659256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16092b1c7f9fe4d1e857c342e44bdc94
+      internalID: 1095354082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f21a6698567440a182c8ac5e3e9094d
+      internalID: 1301640222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cbcb28538e8c4a698f9f1d5b7cef47d
+      internalID: -1019352357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bbed7cc2769941c992a5aa6dccb5251
+      internalID: -1612275150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acf13fd68ad7f4f3ba6c89c47653042e
+      internalID: -1502991534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed5837ef076b547a39f1b6de196e82c0
+      internalID: 1075199064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14706f3bb3be64c1d8eef9f5a3cc4288
+      internalID: -1080158227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a746a1f6a29e44c9cbe73f90465121bb
+      internalID: -1080957232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42ace061654c849108f72d0b957ea705
+      internalID: 21448203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e16d3f5a45acd40968597555270350c1
+      internalID: -878091698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d23e348fba8f417abb65b2d32ba5cc7
+      internalID: -1706091105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceabf823eb8a7410aaab2b58db02e14b
+      internalID: -1656691827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30e2ae512e563468095c7e064411b471
+      internalID: 1657826969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d1934c034fbe4d68b2d295fad01ebd6
+      internalID: 475130305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 843ab9cc2b01e4bf19b55db2a3b81241
+      internalID: -1517740963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85f4e1edf522b4594996a62398fa718d
+      internalID: 1276798250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c58222e1198843428afb0ac97b9f2f2
+      internalID: 1440475370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5896510f98bc74bf4b7558c62ef8ee6b
+      internalID: 778176782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4c7daca03be8487c9973e6abb768c89
+      internalID: 2075293019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5bcb2d62ce4c4ae68538dc6f231ae52
+      internalID: 234916529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d43ed4f3aea5345d0ad23de3fde6d266
+      internalID: 1648670084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dcb733b8275f465981397b62f7c5b36
+      internalID: -148894670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af83815fb9f5c41a9a9e503be4efa3e5
+      internalID: 318820674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11a55eef73d4c438aa4b70e244e76679
+      internalID: -2016745108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b646125f527b49349d131d23f202056
+      internalID: -398450339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c4bbadd6aaba4b3b965da47b44771c7
+      internalID: -1159115439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddd5c70ca1d6a4eadb1578e01fd9514a
+      internalID: 863217091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cfd3919baef846d2a83003d7f9c642d
+      internalID: -104321610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17de457c7ddc4449c8a393ae45bbfe42
+      internalID: 2079632578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afb581c406a284af2ac93e67afabaee5
+      internalID: -1836239982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da259a20d126f4d3cbd53ea57019d143
+      internalID: 576802463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56b63915c26584aee8eafb7588718c03
+      internalID: 499237619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d2055a8388ff48488d3cd41200db7d6
+      internalID: -371693953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad61c332605a54a0fa29ff58424b3539
+      internalID: -79350005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4f2bc2bcd9f44cf0824af52eecca55b
+      internalID: -1353980711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f276272656c548828d4e9e8af6b2e77
+      internalID: -99583649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de1d5efde6f824c238125e115543c9f1
+      internalID: 593784077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b6aa1a1110044dc6a25e93065788410
+      internalID: -1801607284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f092a60134f843f99dba9e037227906
+      internalID: -1338663118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cab508a9f220944738c3e8e5b75f7f57
+      internalID: 761887903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 882af15b9d469432d86a16279dabac65
+      internalID: -142449559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2546598c1d3994c6f81c05429bba9e9b
+      internalID: -1629671607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0c9edd4ebddf48c8894a4b3d9602525
+      internalID: 1470224474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af1fbc1f71c7b46d4a2915a3fa389d5c
+      internalID: -267242578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c223d31a42c040f982cdc5e40b8b7f7
+      internalID: -1739163417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9474c998fa554ce78bb4855cf275d88
+      internalID: 877619966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a47052da9c9f342b8a7ca5d3c23b6889
+      internalID: 891224023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ec0b61ef1e54419d954b0a232aa2c5d
+      internalID: -375357885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a00fe14760fd14b259a24104d28c5bd8
+      internalID: -197572352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floral_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4de049d1c193b4d0eaa03746236224f3
+      internalID: 1406118508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6b1586540e57e49a489b55b0717b6be0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      floral_block_0_0: -142449559
+      floral_block_1_0: -1629671607
+      floral_block_2_0: 1470224474
+      floral_block_3_0: -267242578
+      floral_die_0_0: -197572352
+      floral_die_0_1: 1406118508
+      floral_hurt_0_0: -1739163417
+      floral_hurt_1_0: 877619966
+      floral_hurt_2_0: 891224023
+      floral_hurt_3_0: -375357885
+      floral_sword_0_0: -398450339
+      floral_sword_0_1: -1159115439
+      floral_sword_0_2: 863217091
+      floral_sword_0_3: -104321610
+      floral_sword_1_0: 2079632578
+      floral_sword_1_1: -1836239982
+      floral_sword_1_2: 576802463
+      floral_sword_1_3: 499237619
+      floral_sword_2_0: -371693953
+      floral_sword_2_1: -79350005
+      floral_sword_2_2: -1353980711
+      floral_sword_2_3: -99583649
+      floral_sword_3_0: 593784077
+      floral_sword_3_1: -1801607284
+      floral_sword_3_2: -1338663118
+      floral_sword_3_3: 761887903
+      floral_walk_0_0: 1673748921
+      floral_walk_0_1: 1383294560
+      floral_walk_0_2: 174373993
+      floral_walk_0_3: 376968599
+      floral_walk_0_4: 896202297
+      floral_walk_0_5: 1203050663
+      floral_walk_0_6: 1230157255
+      floral_walk_0_7: 769659256
+      floral_walk_1_0: 1095354082
+      floral_walk_1_1: 1301640222
+      floral_walk_1_2: -1019352357
+      floral_walk_1_3: -1612275150
+      floral_walk_1_4: -1502991534
+      floral_walk_1_5: 1075199064
+      floral_walk_1_6: -1080158227
+      floral_walk_1_7: -1080957232
+      floral_walk_2_0: 21448203
+      floral_walk_2_1: -878091698
+      floral_walk_2_2: -1706091105
+      floral_walk_2_3: -1656691827
+      floral_walk_2_4: 1657826969
+      floral_walk_2_5: 475130305
+      floral_walk_2_6: -1517740963
+      floral_walk_2_7: 1276798250
+      floral_walk_3_0: 1440475370
+      floral_walk_3_1: 778176782
+      floral_walk_3_2: 2075293019
+      floral_walk_3_3: 234916529
+      floral_walk_3_4: 1648670084
+      floral_walk_3_5: -148894670
+      floral_walk_3_6: 318820674
+      floral_walk_3_7: -2016745108
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

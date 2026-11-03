@@ -1,0 +1,2141 @@
+fileFormatVersion: 2
+guid: 27d79da11c6404962900a91a1c65dd73
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5899847947390980637
+    second: bob_0
+  - first:
+      213: 4058500632094824262
+    second: bob_1
+  - first:
+      213: 6661852246698698781
+    second: bob_2
+  - first:
+      213: 7666422293913663921
+    second: bob_3
+  - first:
+      213: 4697740505883481099
+    second: bob_4
+  - first:
+      213: -6219196203134961139
+    second: bob_5
+  - first:
+      213: -4160352514087004348
+    second: bob_6
+  - first:
+      213: -2016465152443831564
+    second: bob_7
+  - first:
+      213: -736981969859612796
+    second: bob_8
+  - first:
+      213: -3543911073192291009
+    second: bob_9
+  - first:
+      213: -6956430656172530312
+    second: bob_10
+  - first:
+      213: -7008742826565468012
+    second: bob_11
+  - first:
+      213: -7846899497353150321
+    second: bob_12
+  - first:
+      213: -3328282471351649002
+    second: bob_13
+  - first:
+      213: 1085410578225639109
+    second: bob_14
+  - first:
+      213: 8178079720682986458
+    second: bob_15
+  - first:
+      213: 3362239200062549476
+    second: bob_16
+  - first:
+      213: 5920284245104887394
+    second: bob_17
+  - first:
+      213: 2480956384372083255
+    second: bob_18
+  - first:
+      213: -6787320404832303958
+    second: bob_19
+  - first:
+      213: -5832986368160891190
+    second: bob_20
+  - first:
+      213: -3259247395200405359
+    second: bob_21
+  - first:
+      213: 607974467628828395
+    second: bob_22
+  - first:
+      213: -7286664104768428450
+    second: bob_23
+  - first:
+      213: -5928524110952165900
+    second: bob_24
+  - first:
+      213: 4799936694247112362
+    second: bob_25
+  - first:
+      213: -5666021509308333150
+    second: bob_26
+  - first:
+      213: 8452336899890529858
+    second: bob_27
+  - first:
+      213: 6424399007232262063
+    second: bob_28
+  - first:
+      213: 1066781270260225314
+    second: bob_29
+  - first:
+      213: 9111604482758834320
+    second: bob_30
+  - first:
+      213: -2468187487949763111
+    second: bob_31
+  - first:
+      213: 326667945455272004
+    second: bob_32
+  - first:
+      213: -8428336712921753772
+    second: bob_33
+  - first:
+      213: -6321267322829552345
+    second: bob_34
+  - first:
+      213: 1984823424920090547
+    second: bob_35
+  - first:
+      213: -2224762049351040504
+    second: bob_36
+  - first:
+      213: -8050015671054392866
+    second: bob_37
+  - first:
+      213: -8759861154029402870
+    second: bob_38
+  - first:
+      213: 3051312498936190797
+    second: bob_39
+  - first:
+      213: 601188530427973205
+    second: bob_40
+  - first:
+      213: -6138169315998437998
+    second: bob_41
+  - first:
+      213: -5747998538141217084
+    second: bob_42
+  - first:
+      213: -2813534408740230767
+    second: bob_43
+  - first:
+      213: 1606932896358492934
+    second: bob_44
+  - first:
+      213: -8184659801709844545
+    second: bob_45
+  - first:
+      213: -86374088697096567
+    second: bob_46
+  - first:
+      213: 5183379769717222199
+    second: bob_47
+  - first:
+      213: -4369617336495139693
+    second: bob_48
+  - first:
+      213: 4785091909464024188
+    second: bob_49
+  - first:
+      213: -7962121597977775043
+    second: bob_50
+  - first:
+      213: 7473747022946167253
+    second: bob_51
+  - first:
+      213: 7497547336781470331
+    second: bob_52
+  - first:
+      213: 3810024624823753830
+    second: bob_53
+  - first:
+      213: -2197876345647995911
+    second: bob_54
+  - first:
+      213: -7265156494171160213
+    second: bob_55
+  - first:
+      213: -361885351683246374
+    second: bob_56
+  - first:
+      213: 5290863777448089491
+    second: bob_57
+  - first:
+      213: 8322562192316636431
+    second: bob_58
+  - first:
+      213: 5844973921476213694
+    second: bob_59
+  - first:
+      213: -131440297936256884
+    second: bob_60
+  - first:
+      213: -7997737372718281474
+    second: bob_61
+  - first:
+      213: -1732625725057534445
+    second: bob_62
+  - first:
+      213: 3109524281531693584
+    second: bob_63
+  - first:
+      213: 8949230918319657990
+    second: bob_64
+  - first:
+      213: -7689760693910592972
+    second: bob_65
+  - first:
+      213: -9122244187764905289
+    second: bob_66
+  - first:
+      213: -7972083504066218577
+    second: bob_67
+  - first:
+      213: -5826473683547073347
+    second: bob_68
+  - first:
+      213: -5151831393880896460
+    second: bob_69
+  - first:
+      213: 4978993246574033228
+    second: bob_70
+  - first:
+      213: 8926255821993241175
+    second: bob_71
+  - first:
+      213: 5264275988061085446
+    second: bob_72
+  - first:
+      213: -5020544795993671169
+    second: bob_73
+  - first:
+      213: 2077528718762228227
+    second: bob_74
+  - first:
+      213: 6442276174316902663
+    second: bob_75
+  - first:
+      213: 5007335499398490455
+    second: bob_76
+  - first:
+      213: 1515511199039867788
+    second: bob_77
+  - first:
+      213: -6275172992500856494
+    second: bob_78
+  - first:
+      213: 9200038712487140990
+    second: bob_79
+  - first:
+      213: 8570604321344549089
+    second: bob_80
+  - first:
+      213: 6616940427953188445
+    second: bob_81
+  - first:
+      213: 6599959072889723858
+    second: bob_82
+  - first:
+      213: -1906146720520627900
+    second: bob_83
+  - first:
+      213: 1002639913786594953
+    second: bob_84
+  - first:
+      213: -8208509280265304278
+    second: bob_85
+  - first:
+      213: -6475408502390045606
+    second: bob_86
+  - first:
+      213: -4536765922047375174
+    second: bob_87
+  - first:
+      213: -6953280652376749553
+    second: bob_88
+  - first:
+      213: -634642662842692030
+    second: bob_89
+  - first:
+      213: -7991155644225697110
+    second: bob_90
+  - first:
+      213: 5821082263739664145
+    second: bob_91
+  - first:
+      213: 452112900968905063
+    second: bob_92
+  - first:
+      213: -2562338286152072653
+    second: bob_93
+  - first:
+      213: 6789804914518133961
+    second: bob_94
+  - first:
+      213: -7510170828825015418
+    second: bob_95
+  - first:
+      213: -8345637158693875527
+    second: bob_96
+  - first:
+      213: -8212135978496870187
+    second: bob_97
+  - first:
+      213: -5725001354256882068
+    second: bob_98
+  - first:
+      213: 8551639975528575763
+    second: bob_99
+  - first:
+      213: 8817600576290115832
+    second: bob_100
+  - first:
+      213: 2227572940944321655
+    second: bob_101
+  - first:
+      213: 4014259989853959313
+    second: bob_102
+  - first:
+      213: -6265672324466222967
+    second: bob_103
+  - first:
+      213: -2284416153334133254
+    second: bob_104
+  - first:
+      213: -3425066263203561475
+    second: bob_105
+  - first:
+      213: -9164942781689666291
+    second: bob_106
+  - first:
+      213: -466728202346413723
+    second: bob_107
+  - first:
+      213: 6055106633369560994
+    second: bob_108
+  - first:
+      213: -7615267798908722551
+    second: bob_109
+  - first:
+      213: -332386783716237227
+    second: bob_110
+  - first:
+      213: 7863360239498436017
+    second: bob_111
+  - first:
+      213: -5083853591401268080
+    second: bob_112
+  - first:
+      213: -7154085552284754654
+    second: bob_113
+  - first:
+      213: 86998155596834373
+    second: bob_114
+  - first:
+      213: 7261700528865176775
+    second: bob_115
+  - first:
+      213: 6524848006635017265
+    second: bob_116
+  - first:
+      213: 7808217401737269381
+    second: bob_117
+  - first:
+      213: -1306453484562618949
+    second: bob_118
+  - first:
+      213: 4987534154030396624
+    second: bob_119
+  - first:
+      213: -4067355950484339647
+    second: bob_120
+  - first:
+      213: 8028302176947156524
+    second: bob_121
+  - first:
+      213: -6140464561333442789
+    second: bob_122
+  - first:
+      213: -5246496920670573010
+    second: bob_123
+  - first:
+      213: -6607139260495108846
+    second: bob_124
+  - first:
+      213: -162919078722532987
+    second: bob_125
+  - first:
+      213: 6006615791017358964
+    second: bob_126
+  - first:
+      213: -1603080243640054922
+    second: bob_127
+  - first:
+      213: -2077177269672650335
+    second: bob_128
+  - first:
+      213: -1852193844032215662
+    second: bob_129
+  - first:
+      213: 2947538777864205630
+    second: bob_130
+  - first:
+      213: -6227132313105801777
+    second: bob_131
+  - first:
+      213: -5037467787816430827
+    second: bob_132
+  - first:
+      213: 3828525570764044559
+    second: bob_133
+  - first:
+      213: -1891392847638279346
+    second: bob_134
+  - first:
+      213: -6189039165857553738
+    second: bob_135
+  - first:
+      213: -3301794351175616148
+    second: bob_136
+  - first:
+      213: 101264013155716531
+    second: bob_137
+  - first:
+      213: -4381183123755934901
+    second: bob_138
+  - first:
+      213: 3921693472097168160
+    second: bob_139
+  - first:
+      213: 6839248320903495400
+    second: bob_140
+  - first:
+      213: 7900731810254836131
+    second: bob_141
+  - first:
+      213: 6703855276539013097
+    second: bob_142
+  - first:
+      213: -882871902767736992
+    second: bob_143
+  - first:
+      213: -2596344693651981863
+    second: bob_144
+  - first:
+      213: 5022226533311660089
+    second: bob_145
+  - first:
+      213: -3289700874282563774
+    second: bob_146
+  - first:
+      213: -8492452052486123600
+    second: bob_147
+  - first:
+      213: 7399812406735878500
+    second: bob_148
+  - first:
+      213: 8562839309969738346
+    second: bob_149
+  - first:
+      213: -8676116260521508763
+    second: bob_150
+  - first:
+      213: -2787910885508487793
+    second: bob_151
+  - first:
+      213: 8115174356039570783
+    second: bob_152
+  - first:
+      213: 6188646881386083433
+    second: bob_153
+  - first:
+      213: -8031291764158915644
+    second: bob_154
+  - first:
+      213: 7555175621155783514
+    second: bob_155
+  - first:
+      213: -5396473157895517561
+    second: bob_156
+  - first:
+      213: -6896645118637589410
+    second: bob_157
+  - first:
+      213: 6265929094324204420
+    second: bob_158
+  - first:
+      213: -8260812565388390809
+    second: bob_159
+  - first:
+      213: 8894827801082816362
+    second: bob_160
+  - first:
+      213: -837671774312402606
+    second: bob_161
+  - first:
+      213: -7910861889757370538
+    second: bob_162
+  - first:
+      213: 2476881813909388686
+    second: bob_163
+  - first:
+      213: -8780403247874417111
+    second: bob_164
+  - first:
+      213: 7571453930680943581
+    second: bob_165
+  - first:
+      213: 2534265410726534539
+    second: bob_166
+  - first:
+      213: 8359464091044136589
+    second: bob_167
+  - first:
+      213: -5800811015023160008
+    second: bob_168
+  - first:
+      213: -784262731101213759
+    second: bob_169
+  - first:
+      213: 7472701706308569883
+    second: bob_170
+  - first:
+      213: -3910438248561348317
+    second: bob_171
+  - first:
+      213: 6822459320818379761
+    second: bob_172
+  - first:
+      213: -6300768237250661917
+    second: bob_173
+  - first:
+      213: -5316800543256059229
+    second: bob_174
+  - first:
+      213: -3912627732385276659
+    second: bob_175
+  - first:
+      213: 6168120445143786969
+    second: bob_176
+  - first:
+      213: -6997231986260778567
+    second: bob_177
+  - first:
+      213: 119735293836675821
+    second: bob_178
+  - first:
+      213: 395829336957437244
+    second: bob_179
+  - first:
+      213: -1244127925826231122
+    second: bob_180
+  - first:
+      213: 8031247051958682762
+    second: bob_181
+  - first:
+      213: 8506167632996333328
+    second: bob_182
+  - first:
+      213: -3860269585794001621
+    second: bob_183
+  - first:
+      213: -3226585265646471270
+    second: bob_184
+  - first:
+      213: -3018763977672161488
+    second: bob_185
+  - first:
+      213: 7163746448556937418
+    second: bob_186
+  - first:
+      213: 72793124838686051
+    second: bob_187
+  - first:
+      213: 2963913375079806770
+    second: bob_188
+  - first:
+      213: 3865837070549735177
+    second: bob_189
+  - first:
+      213: 7438252856154446515
+    second: bob_190
+  - first:
+      213: -1364874321597602929
+    second: bob_191
+  - first:
+      213: 4883181136552630789
+    second: bob_192
+  - first:
+      213: 4335039843486978220
+    second: bob_193
+  - first:
+      213: -8495367510062129613
+    second: bob_194
+  - first:
+      213: 33082825110427194
+    second: bob_195
+  - first:
+      213: 9018361076995435032
+    second: bob_196
+  - first:
+      213: 302472458411445667
+    second: bob_197
+  - first:
+      213: -6949061431781018545
+    second: bob_198
+  - first:
+      213: 1155390587319996550
+    second: bob_199
+  - first:
+      213: 470692038196954728
+    second: bob_200
+  - first:
+      213: 740387913136295882
+    second: bob_201
+  - first:
+      213: -1458616044094159976
+    second: bob_202
+  - first:
+      213: -8935039322321376990
+    second: bob_203
+  - first:
+      213: 6992616730867498700
+    second: bob_204
+  - first:
+      213: -6512891035230395743
+    second: bob_205
+  - first:
+      213: -5381018014195713619
+    second: bob_206
+  - first:
+      213: -3279160388713427999
+    second: bob_207
+  - first:
+      213: -1372167820411120993
+    second: bob_208
+  - first:
+      213: -8231356296373153692
+    second: bob_209
+  - first:
+      213: 225692342345991003
+    second: bob_210
+  - first:
+      213: 1748004198236557474
+    second: bob_211
+  - first:
+      213: 2152308889292739792
+    second: bob_212
+  - first:
+      213: -2090423404804444090
+    second: bob_213
+  - first:
+      213: 858657635919252548
+    second: bob_214
+  - first:
+      213: 6837416893930773413
+    second: bob_215
+  - first:
+      213: 6256110745801658806
+    second: bob_216
+  - first:
+      213: 5222933072332567277
+    second: bob_217
+  - first:
+      213: 3972967282617374839
+    second: bob_218
+  - first:
+      213: -8525643157200045175
+    second: bob_219
+  - first:
+      213: -7009687237681680273
+    second: bob_220
+  - first:
+      213: 8233356961846986689
+    second: bob_221
+  - first:
+      213: 9034681423339926107
+    second: bob_222
+  - first:
+      213: 8274958053180522897
+    second: bob_223
+  - first:
+      213: -7398157480919578412
+    second: bob_224
+  - first:
+      213: -1603403009758076630
+    second: bob_225
+  - first:
+      213: 1318570199777445211
+    second: bob_226
+  - first:
+      213: -7526724311650852946
+    second: bob_227
+  - first:
+      213: 8863282914655982124
+    second: bob_228
+  - first:
+      213: -8119921998485238615
+    second: bob_229
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bob_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b9b1b27d907c4e45b95e1ce1c32ee82
+      internalID: -1335239030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 709131a22cb664c31b2c349936c951b2
+      internalID: 2020710279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 389fc2eaac52e465a89bb109f0521ce4
+      internalID: -983921496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbe9a2e8422754737bc5fa4250d5e5ec
+      internalID: 594706281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1280f6dbe028f40c990937b5233fdb29
+      internalID: 1302705268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b30a667f969de4ba985a1d9721c7af58
+      internalID: -1005096135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a5eaa084fe4e4728b8ad5574b00edf3
+      internalID: 227854437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 714a63dd8ff884fa9a5cb8c515b6bad6
+      internalID: 1833405655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afc4f5ab68a1d4cf797df5841d9f3c8b
+      internalID: 752280774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fb5231d2c0984ebc8870aaf31eb293f
+      internalID: -1615860246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09c94f1e521f843d189155c76687a498
+      internalID: 1066623574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c612954a99b8b44cbb6adb5d2d40f0ab
+      internalID: 410565120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a7e18fb1a1c249178f062672712f2cc
+      internalID: 1755092405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c6110d58ec774e85aa97767e8e9cd75
+      internalID: -968780294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62c9e25ea352940d081e1f74ee848ca5
+      internalID: 475355034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c17ad16532a94ef799bd8019769329a
+      internalID: -1253095238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45c4323eaf4624c13ac52ceb3de1ec64
+      internalID: 667641106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 002d5a275e088458596688eb7a75630c
+      internalID: -1018738301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c1b9d128ec114593aa12b230a0c7d59
+      internalID: 360105609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eff4929bea3a48278022ff4b3a384c6
+      internalID: 73908880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52f19eb6022674377a34cd8d13119585
+      internalID: -444409773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3ee9c6eddce44a7eb53d7c656b0e023
+      internalID: -2123006558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9366f645ce0741419830676d0fc3fa4
+      internalID: 962203892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19f88f3e3a22944ac8de703281bfbea7
+      internalID: -1555564294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57f5a6f06f8d24289858d8b5d3bafef0
+      internalID: -374639977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8addf352e00d04aba8c8c5f2836b19f0
+      internalID: -597943476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcdaed8d94d3f48b8bc3c85b3fda762d
+      internalID: 2018633665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52a68a379db424de794a2dec902592c4
+      internalID: -214473718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 950b0ca5cd1f7435b810d7fc5951be6d
+      internalID: 797724195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad2a7f363e0bf49fa8bbcf553437ab8a
+      internalID: -2085211128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d57d99a6167c148c2aa8d4933514178b
+      internalID: -423257791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7588e911d60149baa4d9b350f9c4a49
+      internalID: 466286076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac3f913e54b0b4eaeb1ea87e52c9af3e
+      internalID: 1553111172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01a34776a2f294b3fb05e7c8c0677877
+      internalID: -1533981147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58c04a01e6d594b6da3368571680d616
+      internalID: 514625687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d55dca591294e484cbe4a35b682f5d77
+      internalID: 975905074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8913fd8745874e0ba6e6f94738f31f8
+      internalID: 1029065365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8f97b8ae1caf45fc86bb10979d66de5
+      internalID: -1544185846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f3aeaf0d66cd4e01acf2e494c2c2e94
+      internalID: 879640881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43a68616ddc6745afabd805e9b8cdef2
+      internalID: -599791301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58957d17844b24f1fa87b1e1c96cdd3d
+      internalID: 345226510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 219b8de80d1704e2e92b85d77ee2da80
+      internalID: -4237925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44690f5bea43d42b1b8000099bff92be
+      internalID: 1865586302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9263f39c4a8d647c9bb0da51f01ebcac
+      internalID: 1024230779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4025267c5ab2a4c6e8e9b69503b74388
+      internalID: 140629639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6a9c8dd678d34c6b9252ce1271fca24
+      internalID: -1249497267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cad1d53915bc44d00944fe4fb140b398
+      internalID: 1109350878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 012a0455f0fc5440cb564754a8712f7a
+      internalID: 1535140009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2d48168e6ae14a3cab296efe7b8e493
+      internalID: 370774426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1892698b67a7b413286697f3f938403c
+      internalID: -136695290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a43e17c647c9d4dfcb98ba8cd48b0f74
+      internalID: 1536650199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65fa6711ae95e45f3b2a9c2bd2ad316e
+      internalID: 1735946758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85417cc02a2ce49c3afd228a80a91593
+      internalID: -1947818123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a59dabb05ed2e4bdfb17025e304db5a0
+      internalID: -1419631449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b777e5d5f7f784b2ca71510518740cf5
+      internalID: -1481207555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a8d7259c583a49bb8688cfe9d5a7c2e
+      internalID: -1385418979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f253cb4acff104d85aa6d7ef2246fe6a
+      internalID: -214312420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bob_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab5c27fca92de4bdca2dc0e203af5bbf
+      internalID: 596700452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c2f5cf54233784394a6dc1465c4346af
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bob_block_0_0: 370774426
+      bob_block_1_0: -136695290
+      bob_block_2_0: 1536650199
+      bob_block_3_0: 1735946758
+      bob_die_0_0: -214312420
+      bob_die_0_1: 596700452
+      bob_hurt_0_0: -1947818123
+      bob_hurt_1_0: -1419631449
+      bob_hurt_2_0: -1481207555
+      bob_hurt_3_0: -1385418979
+      bob_sword_0_0: 1553111172
+      bob_sword_0_1: -1533981147
+      bob_sword_0_2: 514625687
+      bob_sword_0_3: 975905074
+      bob_sword_1_0: 1029065365
+      bob_sword_1_1: -1544185846
+      bob_sword_1_2: 879640881
+      bob_sword_1_3: -599791301
+      bob_sword_2_0: 345226510
+      bob_sword_2_1: -4237925
+      bob_sword_2_2: 1865586302
+      bob_sword_2_3: 1024230779
+      bob_sword_3_0: 140629639
+      bob_sword_3_1: -1249497267
+      bob_sword_3_2: 1109350878
+      bob_sword_3_3: 1535140009
+      bob_walk_0_0: -1335239030
+      bob_walk_0_1: 2020710279
+      bob_walk_0_2: -983921496
+      bob_walk_0_3: 594706281
+      bob_walk_0_4: 1302705268
+      bob_walk_0_5: -1005096135
+      bob_walk_0_6: 227854437
+      bob_walk_0_7: 1833405655
+      bob_walk_1_0: 752280774
+      bob_walk_1_1: -1615860246
+      bob_walk_1_2: 1066623574
+      bob_walk_1_3: 410565120
+      bob_walk_1_4: 1755092405
+      bob_walk_1_5: -968780294
+      bob_walk_1_6: 475355034
+      bob_walk_1_7: -1253095238
+      bob_walk_2_0: 667641106
+      bob_walk_2_1: -1018738301
+      bob_walk_2_2: 360105609
+      bob_walk_2_3: 73908880
+      bob_walk_2_4: -444409773
+      bob_walk_2_5: -2123006558
+      bob_walk_2_6: 962203892
+      bob_walk_2_7: -1555564294
+      bob_walk_3_0: -374639977
+      bob_walk_3_1: -597943476
+      bob_walk_3_2: 2018633665
+      bob_walk_3_3: -214473718
+      bob_walk_3_4: 797724195
+      bob_walk_3_5: -2085211128
+      bob_walk_3_6: -423257791
+      bob_walk_3_7: 466286076
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

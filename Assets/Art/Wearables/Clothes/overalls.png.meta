@@ -1,0 +1,2039 @@
+fileFormatVersion: 2
+guid: 147b9f2b6519542c6b12b2601c5470ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6082869375946024660
+    second: overalls_0
+  - first:
+      213: 2518581713013712155
+    second: overalls_1
+  - first:
+      213: 5464336426956360444
+    second: overalls_2
+  - first:
+      213: 5653275835439282249
+    second: overalls_3
+  - first:
+      213: -5340153136999405656
+    second: overalls_4
+  - first:
+      213: -747625282906021520
+    second: overalls_5
+  - first:
+      213: -4305755229622131873
+    second: overalls_6
+  - first:
+      213: -4064776133933597378
+    second: overalls_7
+  - first:
+      213: -1185412611110263309
+    second: overalls_8
+  - first:
+      213: -7980956473886763216
+    second: overalls_9
+  - first:
+      213: -8440449075236373597
+    second: overalls_10
+  - first:
+      213: 7794197698012427805
+    second: overalls_11
+  - first:
+      213: 8415668492243950799
+    second: overalls_12
+  - first:
+      213: 6558680744490380895
+    second: overalls_13
+  - first:
+      213: 2350560915412207762
+    second: overalls_14
+  - first:
+      213: -598862933167551696
+    second: overalls_15
+  - first:
+      213: -8958858477180130069
+    second: overalls_16
+  - first:
+      213: 8904697311677232191
+    second: overalls_17
+  - first:
+      213: -8591905383603929319
+    second: overalls_18
+  - first:
+      213: 5953618985558440273
+    second: overalls_19
+  - first:
+      213: -7999530924537350603
+    second: overalls_20
+  - first:
+      213: -1754598774044471058
+    second: overalls_21
+  - first:
+      213: 8397679896738917840
+    second: overalls_22
+  - first:
+      213: 7498746719065532943
+    second: overalls_23
+  - first:
+      213: 1663528980234932877
+    second: overalls_24
+  - first:
+      213: -6881039400261316943
+    second: overalls_25
+  - first:
+      213: 7101652062854055358
+    second: overalls_26
+  - first:
+      213: 20611603036108097
+    second: overalls_27
+  - first:
+      213: -3854178337291512500
+    second: overalls_28
+  - first:
+      213: -7957710484907170747
+    second: overalls_29
+  - first:
+      213: 3127374795956587700
+    second: overalls_30
+  - first:
+      213: -2294080696640518124
+    second: overalls_31
+  - first:
+      213: -5176078429391222063
+    second: overalls_32
+  - first:
+      213: -4552582169934576115
+    second: overalls_33
+  - first:
+      213: 5467178330939814708
+    second: overalls_34
+  - first:
+      213: -4470011943582752282
+    second: overalls_35
+  - first:
+      213: -9049260457686838233
+    second: overalls_36
+  - first:
+      213: -1359329042125992841
+    second: overalls_37
+  - first:
+      213: 5179356282582936456
+    second: overalls_38
+  - first:
+      213: 8972178868261000935
+    second: overalls_39
+  - first:
+      213: 1294462588122226169
+    second: overalls_40
+  - first:
+      213: -1283106456342080723
+    second: overalls_41
+  - first:
+      213: 1341761600898348413
+    second: overalls_42
+  - first:
+      213: 7991487242612557045
+    second: overalls_43
+  - first:
+      213: -2881986455938370677
+    second: overalls_44
+  - first:
+      213: -6604774392413720489
+    second: overalls_45
+  - first:
+      213: -2134451254949184260
+    second: overalls_46
+  - first:
+      213: 4292177764099071435
+    second: overalls_47
+  - first:
+      213: -8604388484347597154
+    second: overalls_48
+  - first:
+      213: -1637895618115415369
+    second: overalls_49
+  - first:
+      213: 6874151971041490325
+    second: overalls_50
+  - first:
+      213: 2593936498590270478
+    second: overalls_51
+  - first:
+      213: -444733509900218035
+    second: overalls_52
+  - first:
+      213: -461010718273632366
+    second: overalls_53
+  - first:
+      213: 9004809192518197901
+    second: overalls_54
+  - first:
+      213: 6677592659929942574
+    second: overalls_55
+  - first:
+      213: -840688600898950552
+    second: overalls_56
+  - first:
+      213: 8287098615546344434
+    second: overalls_57
+  - first:
+      213: -3872055461200451528
+    second: overalls_58
+  - first:
+      213: -93334369958238403
+    second: overalls_59
+  - first:
+      213: -3617961395261149736
+    second: overalls_60
+  - first:
+      213: -3184394052298146734
+    second: overalls_61
+  - first:
+      213: 6580866378216471742
+    second: overalls_62
+  - first:
+      213: -4126516912828238245
+    second: overalls_63
+  - first:
+      213: -1692347094171676364
+    second: overalls_64
+  - first:
+      213: -5340344303806160071
+    second: overalls_65
+  - first:
+      213: 8047899843145811295
+    second: overalls_66
+  - first:
+      213: 5593423500387780377
+    second: overalls_67
+  - first:
+      213: -7882129138113908584
+    second: overalls_68
+  - first:
+      213: 4566815807967015002
+    second: overalls_69
+  - first:
+      213: 3442329182723384295
+    second: overalls_70
+  - first:
+      213: -9203546352605060819
+    second: overalls_71
+  - first:
+      213: -2051544054576713462
+    second: overalls_72
+  - first:
+      213: 1539417834232887882
+    second: overalls_73
+  - first:
+      213: -8954035893680019237
+    second: overalls_74
+  - first:
+      213: -2122582792109137906
+    second: overalls_75
+  - first:
+      213: 266358410037551627
+    second: overalls_76
+  - first:
+      213: -1542451153292582939
+    second: overalls_77
+  - first:
+      213: -2682208571447109593
+    second: overalls_78
+  - first:
+      213: 8545778585137113434
+    second: overalls_79
+  - first:
+      213: 2323356746366294432
+    second: overalls_80
+  - first:
+      213: -7796321191278515678
+    second: overalls_81
+  - first:
+      213: 7280482077215344302
+    second: overalls_82
+  - first:
+      213: 2249899342847228648
+    second: overalls_83
+  - first:
+      213: 4115767277102738605
+    second: overalls_84
+  - first:
+      213: 9122966998016944530
+    second: overalls_85
+  - first:
+      213: -6396226415426404631
+    second: overalls_86
+  - first:
+      213: -4075058355616320285
+    second: overalls_87
+  - first:
+      213: 8536970933482649297
+    second: overalls_88
+  - first:
+      213: 3143573118353085661
+    second: overalls_89
+  - first:
+      213: 195494615046166069
+    second: overalls_90
+  - first:
+      213: 6954787159720513134
+    second: overalls_91
+  - first:
+      213: 6316152774389426358
+    second: overalls_92
+  - first:
+      213: 2599500250527257533
+    second: overalls_93
+  - first:
+      213: -4824157881440320392
+    second: overalls_94
+  - first:
+      213: -5632970878650021733
+    second: overalls_95
+  - first:
+      213: 1891715226676232315
+    second: overalls_96
+  - first:
+      213: 8521839350482144271
+    second: overalls_97
+  - first:
+      213: 8510661254235457015
+    second: overalls_98
+  - first:
+      213: 7478505799501574296
+    second: overalls_99
+  - first:
+      213: -251867148210713955
+    second: overalls_100
+  - first:
+      213: 4671175544875271450
+    second: overalls_101
+  - first:
+      213: -4958187352457543837
+    second: overalls_102
+  - first:
+      213: 878918594118407324
+    second: overalls_103
+  - first:
+      213: 7954216819418573011
+    second: overalls_104
+  - first:
+      213: -2228897124668327183
+    second: overalls_105
+  - first:
+      213: 29985528907009377
+    second: overalls_106
+  - first:
+      213: -2216681344837512948
+    second: overalls_107
+  - first:
+      213: -4594797200990047285
+    second: overalls_108
+  - first:
+      213: 2345943261757610633
+    second: overalls_109
+  - first:
+      213: 1837877575453014445
+    second: overalls_110
+  - first:
+      213: -5204446578960569227
+    second: overalls_111
+  - first:
+      213: -6121958936864481777
+    second: overalls_112
+  - first:
+      213: 7636378284921957980
+    second: overalls_113
+  - first:
+      213: 633929748974654903
+    second: overalls_114
+  - first:
+      213: -7822741184434489129
+    second: overalls_115
+  - first:
+      213: -6445635506683880087
+    second: overalls_116
+  - first:
+      213: -3311473585109091853
+    second: overalls_117
+  - first:
+      213: 4131043454178708684
+    second: overalls_118
+  - first:
+      213: 2779706397666448483
+    second: overalls_119
+  - first:
+      213: 5098818620547652452
+    second: overalls_120
+  - first:
+      213: 3479958494112396411
+    second: overalls_121
+  - first:
+      213: -5090915689061030962
+    second: overalls_122
+  - first:
+      213: 1598890541335756676
+    second: overalls_123
+  - first:
+      213: 4857084049792002455
+    second: overalls_124
+  - first:
+      213: 2747746724041594794
+    second: overalls_125
+  - first:
+      213: -7294104006866372623
+    second: overalls_126
+  - first:
+      213: 7354965637236844492
+    second: overalls_127
+  - first:
+      213: -4054823931757116303
+    second: overalls_128
+  - first:
+      213: -2811707806777297040
+    second: overalls_129
+  - first:
+      213: 2722760766890311366
+    second: overalls_130
+  - first:
+      213: 4817555634685926853
+    second: overalls_131
+  - first:
+      213: -7890385174807174818
+    second: overalls_132
+  - first:
+      213: 2463694650034606610
+    second: overalls_133
+  - first:
+      213: -1375899490530524984
+    second: overalls_134
+  - first:
+      213: -2837337017281521180
+    second: overalls_135
+  - first:
+      213: -2356851646771658527
+    second: overalls_136
+  - first:
+      213: 1716720679662516769
+    second: overalls_137
+  - first:
+      213: -1328048036417222952
+    second: overalls_138
+  - first:
+      213: 6529456381674790546
+    second: overalls_139
+  - first:
+      213: -2308197079013078503
+    second: overalls_140
+  - first:
+      213: 2422821686565489491
+    second: overalls_141
+  - first:
+      213: 1477209339405573452
+    second: overalls_142
+  - first:
+      213: -4052225193076974352
+    second: overalls_143
+  - first:
+      213: -896374345017803239
+    second: overalls_144
+  - first:
+      213: -3054367845359959829
+    second: overalls_145
+  - first:
+      213: 1886687563882540294
+    second: overalls_146
+  - first:
+      213: 7602215999759621053
+    second: overalls_147
+  - first:
+      213: 6727066103897490445
+    second: overalls_148
+  - first:
+      213: -681329535114523525
+    second: overalls_149
+  - first:
+      213: -957370712657151255
+    second: overalls_150
+  - first:
+      213: 7066295762936286454
+    second: overalls_151
+  - first:
+      213: 8343916058848750901
+    second: overalls_152
+  - first:
+      213: -2309036979053527687
+    second: overalls_153
+  - first:
+      213: -2756487162390498170
+    second: overalls_154
+  - first:
+      213: 2185531730421561072
+    second: overalls_155
+  - first:
+      213: 3365214218673200424
+    second: overalls_156
+  - first:
+      213: 6703195326102254334
+    second: overalls_157
+  - first:
+      213: -4130813468128208845
+    second: overalls_158
+  - first:
+      213: -1991883997947621404
+    second: overalls_159
+  - first:
+      213: -1581185185697238845
+    second: overalls_160
+  - first:
+      213: 5302896431253960000
+    second: overalls_161
+  - first:
+      213: 1804043428470747451
+    second: overalls_162
+  - first:
+      213: -8401429177056573579
+    second: overalls_163
+  - first:
+      213: -7907037183511014094
+    second: overalls_164
+  - first:
+      213: -4639216083228151111
+    second: overalls_165
+  - first:
+      213: -5095890507138732053
+    second: overalls_166
+  - first:
+      213: -5322596831543574424
+    second: overalls_167
+  - first:
+      213: -2611970440580407586
+    second: overalls_168
+  - first:
+      213: -7716499379318544726
+    second: overalls_169
+  - first:
+      213: -31654015468735977
+    second: overalls_170
+  - first:
+      213: -8951340909800318870
+    second: overalls_171
+  - first:
+      213: 114951014536081564
+    second: overalls_172
+  - first:
+      213: 2828675525758345533
+    second: overalls_173
+  - first:
+      213: -1432004313191292597
+    second: overalls_174
+  - first:
+      213: 9051991478182971081
+    second: overalls_175
+  - first:
+      213: 5368666924366679122
+    second: overalls_176
+  - first:
+      213: -3288540446280102773
+    second: overalls_177
+  - first:
+      213: 2542252108217996720
+    second: overalls_178
+  - first:
+      213: -8731847123456299233
+    second: overalls_179
+  - first:
+      213: -8284185007935745337
+    second: overalls_180
+  - first:
+      213: 1356879827158166893
+    second: overalls_181
+  - first:
+      213: 767341843232883958
+    second: overalls_182
+  - first:
+      213: 6428588754269356121
+    second: overalls_183
+  - first:
+      213: 4866043443985134003
+    second: overalls_184
+  - first:
+      213: 8901795722081334411
+    second: overalls_185
+  - first:
+      213: 3863604728049721079
+    second: overalls_186
+  - first:
+      213: -1873926155619979337
+    second: overalls_187
+  - first:
+      213: 3937596294761780873
+    second: overalls_188
+  - first:
+      213: 4613252440865544044
+    second: overalls_189
+  - first:
+      213: -3327173709436207204
+    second: overalls_190
+  - first:
+      213: -5168758080300642139
+    second: overalls_191
+  - first:
+      213: -5019441508600157621
+    second: overalls_192
+  - first:
+      213: 1469069458531576916
+    second: overalls_193
+  - first:
+      213: 2714267441662919184
+    second: overalls_194
+  - first:
+      213: 249456911490742910
+    second: overalls_195
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: overalls_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ea84eeb2e0894aaebf4beb26d7d0898
+      internalID: 712046338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e70b8f461b4fd4fed8803f643a7b1d99
+      internalID: -2028473587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac57de4239f5e431d9c1567e06b9e267
+      internalID: -801259296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54780e42fa1dd456e92ebf887d842836
+      internalID: -23508609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd8bd690a52e84d93aafdd1bf21ab0e6
+      internalID: -1709287914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6a464389cf144838b11685f39fe4682
+      internalID: -587675253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66d27319f25a64a6ebc8a96011a1ad82
+      internalID: -60153850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e49333ecebb2e4c0a86815fa6872a9a8
+      internalID: -1719729092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4eb45c7a7354457591e2dd316be6324
+      internalID: -515608556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e9bceb76a94245e8b4f3d423a0b3f59
+      internalID: -346556771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d21aeaf1914204903b9d1220317dbd1a
+      internalID: -811299756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 950f0fba7f2b844d7b5cd7a064ae2348
+      internalID: 1010774047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09d34d3a3905e4652a06cb41b4aecf7c
+      internalID: 102131146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d137ca15dbfc4182ae741009e514fdc
+      internalID: 1013988398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e75fae422b1054865ac3b4fc0b28378e
+      internalID: -2017815075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef722c945b4f5437983c0da149cb0561
+      internalID: 819661746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4993c00a89de4966b07481efd10e226
+      internalID: -42551496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d39388a6481e46429759a86325e605a
+      internalID: -1808276342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dbd9741cae3f441aa50c935d929218c
+      internalID: -359292685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a8b849ea29c64b6b85b98b9e699c74c
+      internalID: 1569635869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1709a983ea5bc42f28fcc4a9e91fbc8e
+      internalID: -420550929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79c2e91399d404744a274fbaa125740d
+      internalID: -330491700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 984c5fc402546474a960fac287a2cb30
+      internalID: -652559305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6339eafa418fd416f99837767642e9ee
+      internalID: 574436094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 119393cced7484364b804614af4fbdda
+      internalID: 513664525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ab7b7cc2c14b4f8abf7fcf3ac96d0d9
+      internalID: 1027195863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aaabc8ddb0cc4155b368d7a672f828f
+      internalID: 1602532448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdeca193fcc7940dfaf931873ad50a31
+      internalID: 400846736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccf60e34de0054ddd9bdcf1a0fedd9d6
+      internalID: -126492784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbd1458d411ef418e9f854f07a5b7f2e
+      internalID: 960298010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 019b85a4a0b164c2493aa04f177ba19c
+      internalID: -1059905089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14ca69b7bd59848a9b5b3281abb13f76
+      internalID: -1367463103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eeb909d66318497792ca696afa52f3a
+      internalID: 903140293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d47a5275b7e704e8b95f61a1536f5cb3
+      internalID: -78446840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bbae153a190d47c1bafb3844864a3af
+      internalID: -1858572055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3155f7be504d74d30bb2197313a730f2
+      internalID: 518014979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5085bd809cd9471692b5de0b155e4ca
+      internalID: -1778791735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0126c00da00ea4e118b3c871b205b883
+      internalID: -89747748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d14ff1249760945cba411d78e1f3e8c9
+      internalID: 1556598193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16a511a00930c40618001de74b0353b9
+      internalID: 529508684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3f21ae5468fe492587915bf3a8ee0e3
+      internalID: 1630096240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 325471026c1d048638202377b6ace098
+      internalID: 780077661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ed0e75e75ab54c35b3a379d243ca954
+      internalID: 1440947688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 896b53477df0844cfa9e32f98d851685
+      internalID: -1997641532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bceb404d4ca3d445fb0c847b3b3f675f
+      internalID: 273671235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e0fc17fb638e4f1c80bd1d293edeff7
+      internalID: -1635299824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1244e0fc614bb4904a11797eaa9b91dd
+      internalID: -223083723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c12a1f29e5bd1432bb27a447940944ed
+      internalID: -703477580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40b32fabb3bd742aba036416bffae3d0
+      internalID: 1994874675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43138fe8e5fe94751b0929a0b2792c2c
+      internalID: -1083024756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b6e150a1d1d2427fb5a9d751397b339
+      internalID: -2069275410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aea960af138148e48f0a50ea8de194d
+      internalID: 1827898089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 401c3f0b0c35a4d09ab4e0aff5191dcf
+      internalID: 1872341942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f502cd013b4314aceb994222748dab9e
+      internalID: -264936703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9091b127f1a14ec9a7952cc993af686
+      internalID: 699958941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 309c9942e31824576aeb73c6091385d5
+      internalID: -740675945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21d633eccf8fd482fbfba275ca7cbb47
+      internalID: 360804609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overalls_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7793d86efab1c41bab4aede81598e3d5
+      internalID: 610164423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0c152a813ffff411487a925352028e0a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      overalls_block_0_0: 1994874675
+      overalls_block_1_0: -1083024756
+      overalls_block_2_0: -2069275410
+      overalls_block_3_0: 1827898089
+      overalls_die_0_0: 360804609
+      overalls_die_0_1: 610164423
+      overalls_hurt_0_0: 1872341942
+      overalls_hurt_1_0: -264936703
+      overalls_hurt_2_0: 699958941
+      overalls_hurt_3_0: -740675945
+      overalls_sword_0_0: 903140293
+      overalls_sword_0_1: -78446840
+      overalls_sword_0_2: -1858572055
+      overalls_sword_0_3: 518014979
+      overalls_sword_1_0: -1778791735
+      overalls_sword_1_1: -89747748
+      overalls_sword_1_2: 1556598193
+      overalls_sword_1_3: 529508684
+      overalls_sword_2_0: 1630096240
+      overalls_sword_2_1: 780077661
+      overalls_sword_2_2: 1440947688
+      overalls_sword_2_3: -1997641532
+      overalls_sword_3_0: 273671235
+      overalls_sword_3_1: -1635299824
+      overalls_sword_3_2: -223083723
+      overalls_sword_3_3: -703477580
+      overalls_walk_0_0: 712046338
+      overalls_walk_0_1: -2028473587
+      overalls_walk_0_2: -801259296
+      overalls_walk_0_3: -23508609
+      overalls_walk_0_4: -1709287914
+      overalls_walk_0_5: -587675253
+      overalls_walk_0_6: -60153850
+      overalls_walk_0_7: -1719729092
+      overalls_walk_1_0: -515608556
+      overalls_walk_1_1: -346556771
+      overalls_walk_1_2: -811299756
+      overalls_walk_1_3: 1010774047
+      overalls_walk_1_4: 102131146
+      overalls_walk_1_5: 1013988398
+      overalls_walk_1_6: -2017815075
+      overalls_walk_1_7: 819661746
+      overalls_walk_2_0: -42551496
+      overalls_walk_2_1: -1808276342
+      overalls_walk_2_2: -359292685
+      overalls_walk_2_3: 1569635869
+      overalls_walk_2_4: -420550929
+      overalls_walk_2_5: -330491700
+      overalls_walk_2_6: -652559305
+      overalls_walk_2_7: 574436094
+      overalls_walk_3_0: 513664525
+      overalls_walk_3_1: 1027195863
+      overalls_walk_3_2: 1602532448
+      overalls_walk_3_3: 400846736
+      overalls_walk_3_4: -126492784
+      overalls_walk_3_5: 960298010
+      overalls_walk_3_6: -1059905089
+      overalls_walk_3_7: -1367463103
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

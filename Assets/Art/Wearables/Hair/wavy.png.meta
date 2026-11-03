@@ -1,0 +1,2189 @@
+fileFormatVersion: 2
+guid: 3ed926b57f48544f3a280c91f288852f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6036472850849522449
+    second: wavy_0
+  - first:
+      213: -8605538422824583367
+    second: wavy_1
+  - first:
+      213: 8794267162238923761
+    second: wavy_2
+  - first:
+      213: 6809363230363065680
+    second: wavy_3
+  - first:
+      213: -4859732156323578089
+    second: wavy_4
+  - first:
+      213: 1339383962527912440
+    second: wavy_5
+  - first:
+      213: 6641723098104678429
+    second: wavy_6
+  - first:
+      213: -3089416800501684463
+    second: wavy_7
+  - first:
+      213: 3271005282024275831
+    second: wavy_8
+  - first:
+      213: 6897979138343441053
+    second: wavy_9
+  - first:
+      213: 3578137478298577417
+    second: wavy_10
+  - first:
+      213: -564234049725097622
+    second: wavy_11
+  - first:
+      213: 2634935197518766395
+    second: wavy_12
+  - first:
+      213: 2152868255872013734
+    second: wavy_13
+  - first:
+      213: -237044179258947872
+    second: wavy_14
+  - first:
+      213: -5185271593334076322
+    second: wavy_15
+  - first:
+      213: 3745779508704187783
+    second: wavy_16
+  - first:
+      213: 478115418457400252
+    second: wavy_17
+  - first:
+      213: 4461102506235524881
+    second: wavy_18
+  - first:
+      213: -5443095631885477874
+    second: wavy_19
+  - first:
+      213: 608897554508295177
+    second: wavy_20
+  - first:
+      213: 5993403752922606253
+    second: wavy_21
+  - first:
+      213: -4713460323572166442
+    second: wavy_22
+  - first:
+      213: 6396005836657653702
+    second: wavy_23
+  - first:
+      213: -6541199986437050926
+    second: wavy_24
+  - first:
+      213: -4000151909796683228
+    second: wavy_25
+  - first:
+      213: -4031336319612105444
+    second: wavy_26
+  - first:
+      213: 868425241232442496
+    second: wavy_27
+  - first:
+      213: 3984811987502454242
+    second: wavy_28
+  - first:
+      213: 434208460188630111
+    second: wavy_29
+  - first:
+      213: 2506076726035794751
+    second: wavy_30
+  - first:
+      213: 5846701032723953505
+    second: wavy_31
+  - first:
+      213: -5746675836489539475
+    second: wavy_32
+  - first:
+      213: -5710546724104243573
+    second: wavy_33
+  - first:
+      213: 4215805664174532002
+    second: wavy_34
+  - first:
+      213: -1174587423947686402
+    second: wavy_35
+  - first:
+      213: -6633080368786319001
+    second: wavy_36
+  - first:
+      213: 6095765280853975591
+    second: wavy_37
+  - first:
+      213: -3383914244049747884
+    second: wavy_38
+  - first:
+      213: 1445057517288221492
+    second: wavy_39
+  - first:
+      213: -948166124107373667
+    second: wavy_40
+  - first:
+      213: 632405385663966510
+    second: wavy_41
+  - first:
+      213: -3093628047133220348
+    second: wavy_42
+  - first:
+      213: 3883253164806753378
+    second: wavy_43
+  - first:
+      213: 7583333978130977578
+    second: wavy_44
+  - first:
+      213: 2335431894353392004
+    second: wavy_45
+  - first:
+      213: 2031791467436758197
+    second: wavy_46
+  - first:
+      213: -2517018695791533445
+    second: wavy_47
+  - first:
+      213: -1894876030300574887
+    second: wavy_48
+  - first:
+      213: -6461384253171234929
+    second: wavy_49
+  - first:
+      213: 4927889678815334703
+    second: wavy_50
+  - first:
+      213: -7598776263840335305
+    second: wavy_51
+  - first:
+      213: -7405088679402929500
+    second: wavy_52
+  - first:
+      213: 8509219784855763986
+    second: wavy_53
+  - first:
+      213: 8810222147227011175
+    second: wavy_54
+  - first:
+      213: 2994012826888615879
+    second: wavy_55
+  - first:
+      213: -1119331392270190996
+    second: wavy_56
+  - first:
+      213: 5956909036480687425
+    second: wavy_57
+  - first:
+      213: -3999219145358676442
+    second: wavy_58
+  - first:
+      213: 3677855033090446573
+    second: wavy_59
+  - first:
+      213: -1853009475347703746
+    second: wavy_60
+  - first:
+      213: -3073575651728550738
+    second: wavy_61
+  - first:
+      213: -4855073458494675126
+    second: wavy_62
+  - first:
+      213: 3209609359165131061
+    second: wavy_63
+  - first:
+      213: 3085720804875537750
+    second: wavy_64
+  - first:
+      213: -3994940033584411943
+    second: wavy_65
+  - first:
+      213: 4259619281260546073
+    second: wavy_66
+  - first:
+      213: -1111629951342829570
+    second: wavy_67
+  - first:
+      213: 183643234528151190
+    second: wavy_68
+  - first:
+      213: -2762859184163198250
+    second: wavy_69
+  - first:
+      213: 5536183293110856470
+    second: wavy_70
+  - first:
+      213: -6662567894187703317
+    second: wavy_71
+  - first:
+      213: -6043281832626078825
+    second: wavy_72
+  - first:
+      213: -1543424813018041290
+    second: wavy_73
+  - first:
+      213: 1191187299639821785
+    second: wavy_74
+  - first:
+      213: 7684433149268564942
+    second: wavy_75
+  - first:
+      213: 5326069407464239684
+    second: wavy_76
+  - first:
+      213: -1414812192823498675
+    second: wavy_77
+  - first:
+      213: 7656161145246646061
+    second: wavy_78
+  - first:
+      213: -2229640129203324494
+    second: wavy_79
+  - first:
+      213: 6330308826137592926
+    second: wavy_80
+  - first:
+      213: -762412680729666501
+    second: wavy_81
+  - first:
+      213: -6279838237908708721
+    second: wavy_82
+  - first:
+      213: 946606118251121960
+    second: wavy_83
+  - first:
+      213: -4995036495497294744
+    second: wavy_84
+  - first:
+      213: 6853140372488029573
+    second: wavy_85
+  - first:
+      213: 4919407518430059175
+    second: wavy_86
+  - first:
+      213: 6503502218280628344
+    second: wavy_87
+  - first:
+      213: 7692152069708900058
+    second: wavy_88
+  - first:
+      213: -2263743520352593319
+    second: wavy_89
+  - first:
+      213: -5103940176861305173
+    second: wavy_90
+  - first:
+      213: 2537271865061668238
+    second: wavy_91
+  - first:
+      213: 306904393595424317
+    second: wavy_92
+  - first:
+      213: -3682400760642284478
+    second: wavy_93
+  - first:
+      213: 4167582841710269620
+    second: wavy_94
+  - first:
+      213: -2934307627472953560
+    second: wavy_95
+  - first:
+      213: -4244470182394628691
+    second: wavy_96
+  - first:
+      213: 5862349874886150840
+    second: wavy_97
+  - first:
+      213: -5512170152617346063
+    second: wavy_98
+  - first:
+      213: 8710996304687524067
+    second: wavy_99
+  - first:
+      213: -4964999416379742209
+    second: wavy_100
+  - first:
+      213: -5016413993425241662
+    second: wavy_101
+  - first:
+      213: 3881555710334576495
+    second: wavy_102
+  - first:
+      213: -479509184323067002
+    second: wavy_103
+  - first:
+      213: 2413810079982558209
+    second: wavy_104
+  - first:
+      213: 1687137025393128426
+    second: wavy_105
+  - first:
+      213: 7726464709764601217
+    second: wavy_106
+  - first:
+      213: -2525409744950597543
+    second: wavy_107
+  - first:
+      213: 8753719720963029022
+    second: wavy_108
+  - first:
+      213: 5472166791130887366
+    second: wavy_109
+  - first:
+      213: 9032373705217572678
+    second: wavy_110
+  - first:
+      213: -6126445227475894729
+    second: wavy_111
+  - first:
+      213: 5110693966465538131
+    second: wavy_112
+  - first:
+      213: 7808425489658976423
+    second: wavy_113
+  - first:
+      213: 3528208011262096904
+    second: wavy_114
+  - first:
+      213: 4647381098984239362
+    second: wavy_115
+  - first:
+      213: 2995995713282410948
+    second: wavy_116
+  - first:
+      213: -8769860039313908643
+    second: wavy_117
+  - first:
+      213: 5220221492484102801
+    second: wavy_118
+  - first:
+      213: 5964044344699437241
+    second: wavy_119
+  - first:
+      213: 2708638228507527827
+    second: wavy_120
+  - first:
+      213: 7879492133720530839
+    second: wavy_121
+  - first:
+      213: 358290838331948571
+    second: wavy_122
+  - first:
+      213: 4231764166724820711
+    second: wavy_123
+  - first:
+      213: -7362399115572893222
+    second: wavy_124
+  - first:
+      213: -8763463615266771850
+    second: wavy_125
+  - first:
+      213: 7257254324737596007
+    second: wavy_126
+  - first:
+      213: -3114063976893589236
+    second: wavy_127
+  - first:
+      213: 4191781659353666882
+    second: wavy_128
+  - first:
+      213: -6853852648841723202
+    second: wavy_129
+  - first:
+      213: -807771195825089850
+    second: wavy_130
+  - first:
+      213: -1207859954858469509
+    second: wavy_131
+  - first:
+      213: 1450564032859480079
+    second: wavy_132
+  - first:
+      213: -8915462373513727882
+    second: wavy_133
+  - first:
+      213: -2704556806021630562
+    second: wavy_134
+  - first:
+      213: -7615250043923214878
+    second: wavy_135
+  - first:
+      213: -3092280065249012970
+    second: wavy_136
+  - first:
+      213: 4473883797625907486
+    second: wavy_137
+  - first:
+      213: 4203717234605814397
+    second: wavy_138
+  - first:
+      213: -5367964234413153953
+    second: wavy_139
+  - first:
+      213: 31895822711833611
+    second: wavy_140
+  - first:
+      213: 4250182136623396285
+    second: wavy_141
+  - first:
+      213: 1701624900572293193
+    second: wavy_142
+  - first:
+      213: -3206265701646838090
+    second: wavy_143
+  - first:
+      213: 3820920336363156550
+    second: wavy_144
+  - first:
+      213: 8178648037076887535
+    second: wavy_145
+  - first:
+      213: -9078190908283733108
+    second: wavy_146
+  - first:
+      213: 6905118249023081370
+    second: wavy_147
+  - first:
+      213: -3507327309773755080
+    second: wavy_148
+  - first:
+      213: 6465167116737161352
+    second: wavy_149
+  - first:
+      213: 2920002593822344034
+    second: wavy_150
+  - first:
+      213: 2248557381038740291
+    second: wavy_151
+  - first:
+      213: -6018249432585138324
+    second: wavy_152
+  - first:
+      213: -7283366926786625545
+    second: wavy_153
+  - first:
+      213: -296175507408017097
+    second: wavy_154
+  - first:
+      213: 6220603330325411394
+    second: wavy_155
+  - first:
+      213: -8021842319441408149
+    second: wavy_156
+  - first:
+      213: 2672373088074937607
+    second: wavy_157
+  - first:
+      213: 2225143544222863081
+    second: wavy_158
+  - first:
+      213: -4309429858907000912
+    second: wavy_159
+  - first:
+      213: -5847693211738066091
+    second: wavy_160
+  - first:
+      213: -7484813911314530390
+    second: wavy_161
+  - first:
+      213: -5223384374044924071
+    second: wavy_162
+  - first:
+      213: -8781132002706118539
+    second: wavy_163
+  - first:
+      213: 7285867628135411415
+    second: wavy_164
+  - first:
+      213: -6650856598965332383
+    second: wavy_165
+  - first:
+      213: -803762773510086821
+    second: wavy_166
+  - first:
+      213: 7125440179010378054
+    second: wavy_167
+  - first:
+      213: -8958766779629124405
+    second: wavy_168
+  - first:
+      213: -3285500466456447904
+    second: wavy_169
+  - first:
+      213: 5075029519442870852
+    second: wavy_170
+  - first:
+      213: 2935358504374169170
+    second: wavy_171
+  - first:
+      213: -3360034425076473947
+    second: wavy_172
+  - first:
+      213: 1099709922647833745
+    second: wavy_173
+  - first:
+      213: 7706804201957478983
+    second: wavy_174
+  - first:
+      213: -1642037228984793646
+    second: wavy_175
+  - first:
+      213: 532049211318398033
+    second: wavy_176
+  - first:
+      213: 6674403125586623028
+    second: wavy_177
+  - first:
+      213: -5709613039169239605
+    second: wavy_178
+  - first:
+      213: 7776384250231573735
+    second: wavy_179
+  - first:
+      213: -7433224365861665366
+    second: wavy_180
+  - first:
+      213: -8864749804166245999
+    second: wavy_181
+  - first:
+      213: -191086521148630378
+    second: wavy_182
+  - first:
+      213: 103227877894822704
+    second: wavy_183
+  - first:
+      213: 2455076157142865067
+    second: wavy_184
+  - first:
+      213: 4588642285928334872
+    second: wavy_185
+  - first:
+      213: -2834739810659630495
+    second: wavy_186
+  - first:
+      213: 4886747877520193124
+    second: wavy_187
+  - first:
+      213: -530669720819076471
+    second: wavy_188
+  - first:
+      213: -7065624961693898231
+    second: wavy_189
+  - first:
+      213: -6058623548535175850
+    second: wavy_190
+  - first:
+      213: -4212570100267871838
+    second: wavy_191
+  - first:
+      213: 7974586485811131352
+    second: wavy_192
+  - first:
+      213: -5537929081278923004
+    second: wavy_193
+  - first:
+      213: -3055576832688035308
+    second: wavy_194
+  - first:
+      213: 7825364824635606627
+    second: wavy_195
+  - first:
+      213: -301608149519573272
+    second: wavy_196
+  - first:
+      213: 3287946425726090147
+    second: wavy_197
+  - first:
+      213: 6446005126520093935
+    second: wavy_198
+  - first:
+      213: 1512310831952217389
+    second: wavy_199
+  - first:
+      213: -5132812857234852245
+    second: wavy_200
+  - first:
+      213: 7055283429182593584
+    second: wavy_201
+  - first:
+      213: 2970548807289758738
+    second: wavy_202
+  - first:
+      213: -4848131033081825128
+    second: wavy_203
+  - first:
+      213: -1833944384143679499
+    second: wavy_204
+  - first:
+      213: 569872414099129167
+    second: wavy_205
+  - first:
+      213: -6809439045662003219
+    second: wavy_206
+  - first:
+      213: -7835331666185490095
+    second: wavy_207
+  - first:
+      213: 7313215041894302093
+    second: wavy_208
+  - first:
+      213: -8902228873945023604
+    second: wavy_209
+  - first:
+      213: -3117960222288478869
+    second: wavy_210
+  - first:
+      213: -761629487321859119
+    second: wavy_211
+  - first:
+      213: -4993737804877586316
+    second: wavy_212
+  - first:
+      213: 4986453667123067642
+    second: wavy_213
+  - first:
+      213: -5289104844181626705
+    second: wavy_214
+  - first:
+      213: 1670438036263696031
+    second: wavy_215
+  - first:
+      213: -6325562329513497200
+    second: wavy_216
+  - first:
+      213: 3796198401710073899
+    second: wavy_217
+  - first:
+      213: 1756043486427585450
+    second: wavy_218
+  - first:
+      213: -1156818530838761071
+    second: wavy_219
+  - first:
+      213: 5317036212426878609
+    second: wavy_220
+  - first:
+      213: -2741647951639797433
+    second: wavy_221
+  - first:
+      213: 5993442954576073537
+    second: wavy_222
+  - first:
+      213: 5297065777058118428
+    second: wavy_223
+  - first:
+      213: 4468422322195122767
+    second: wavy_224
+  - first:
+      213: 356273914392573162
+    second: wavy_225
+  - first:
+      213: 6684196190736617541
+    second: wavy_226
+  - first:
+      213: 1328966879356463636
+    second: wavy_227
+  - first:
+      213: -7430469299018623135
+    second: wavy_228
+  - first:
+      213: 1879009155746840
+    second: wavy_229
+  - first:
+      213: 7413289072938154899
+    second: wavy_230
+  - first:
+      213: -1367347613137089505
+    second: wavy_231
+  - first:
+      213: -6638547471439630399
+    second: wavy_232
+  - first:
+      213: 3584294334555488235
+    second: wavy_233
+  - first:
+      213: -643331388008231146
+    second: wavy_234
+  - first:
+      213: 7088014023140869489
+    second: wavy_235
+  - first:
+      213: 7805014563927431691
+    second: wavy_236
+  - first:
+      213: -1680863088613734512
+    second: wavy_237
+  - first:
+      213: -5782250403995242233
+    second: wavy_238
+  - first:
+      213: -2122924304706617024
+    second: wavy_239
+  - first:
+      213: -5369967139298794054
+    second: wavy_240
+  - first:
+      213: -8701566183686749666
+    second: wavy_241
+  - first:
+      213: -1662827484429448047
+    second: wavy_242
+  - first:
+      213: -2785998763262926831
+    second: wavy_243
+  - first:
+      213: -8048760295341953579
+    second: wavy_244
+  - first:
+      213: 8987830289699760422
+    second: wavy_245
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: wavy_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 076ae608b43cc485683484b453f2982a
+      internalID: -746296368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d027abae9cf4c4f5daf83139e6c98f7f
+      internalID: 1827968135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1457234dbc1aa44af802ce10a6c78b06
+      internalID: 1222600743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8e37bd3b3999442d8c428bb73728ffc
+      internalID: 1508261887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6211ee25cd364da48301a7a1c1f4e82
+      internalID: -355837777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3709a72d7370342bdb377426439635bd
+      internalID: 1021712141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ac393f00164541ec8ded55b386d603c
+      internalID: -1242447275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85e5ecf5afb614a8da5e58f5ed55539d
+      internalID: -1743385195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46101cc3a37d8439ba4aae5a845ed60e
+      internalID: -1172182255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aebf1eeb5f1b474a809a271e8602ce9
+      internalID: -625838145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4506266d20ee94d419b8fe27bb8fc32e
+      internalID: 777007016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9bd6de48725c4b20824dc490c05812f
+      internalID: -1185542156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aba4836a305747dcb9bb9c362daa3c4
+      internalID: 832855600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9102306e552a491d84366c7d8ade825
+      internalID: 831968592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12ab7386ea75d4e62b095a83718a2d9d
+      internalID: -1427865594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9984a986a83654389ad66446ecfe6d1a
+      internalID: -728801684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c407ccf7a85934712a56ea87b65e4705
+      internalID: 680965031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a546be370d2a46fbafcd0f6a56c82e5
+      internalID: -651671653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b35bd0566cfe24b03a0cf4e488d561f9
+      internalID: 330289158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e04ee557496bd4718976666c8f2bea6b
+      internalID: -2059704766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad8519b53d6b9469f85d7164b6c72426
+      internalID: -1580131663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10a207aa706764305b7dcced22969e83
+      internalID: -2126732567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a4a68b4acecb4b81b10ad475b4ad8f6
+      internalID: 610690895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 853d3b127f722459f83cdc026d7561ab
+      internalID: -352287734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f147a1dc3e27149d59cd5e3fb928c6c0
+      internalID: 108783482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d04bea8687464436fb6a1da87cc5def9
+      internalID: 1352903549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df9a3afcc173a44fdad0a96235ecfb05
+      internalID: -1252997905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3b1486ea10284b15ad670486a51b198
+      internalID: -976886097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aef788dc7c79b43c69840a00da6a0981
+      internalID: 2006069414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4e92590d3a8443628ec5c3d52730400
+      internalID: -2037403572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8677790ec597942a3b22f6161b1343bc
+      internalID: 1681519738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6534ff92680a7417ab14303c0863c480
+      internalID: -238885926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af489550e481543b085e59a811aa82c5
+      internalID: 412761037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9513710b0ccc475d93ddf22a51bd7a8
+      internalID: -293889569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cc1caf8307ee43dd8facc2a9a0fdb23
+      internalID: 1526900043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cea7ec142de7842b3bccfcd37bf672ab
+      internalID: -293038954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4477e9471e2834d399036b456d783fa5
+      internalID: 1833608254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b419009b36ef743eba427fb30e07d53c
+      internalID: 110322123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e383efb6f72642f794c5a96143f8232
+      internalID: -108446648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e6a378f1fbeb43a0918c8714013a45b
+      internalID: -1093607435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9d5517495a6b4cc5a8bb907bec1cd18
+      internalID: 1201777813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29e8955f57fa34e30b4362a4c81c1b69
+      internalID: 2045132363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3d819541022d4c629c59a52a1d5b9a5
+      internalID: 1552515611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8b4dc460d4bf4bc4b8a1ac6e9fba442
+      internalID: 919492694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12200649065864694bffca95b2eb646e
+      internalID: 1590921362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58881aba3042c4678893a35513d28107
+      internalID: -125388901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12d16ee4608c54342b8a611015ce8bc3
+      internalID: 515407528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a869828d026b84a0fb912939e429b6ea
+      internalID: 1472733327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 555b31a1a0b2c4c72bada433354e1b95
+      internalID: -1484835430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6250c415005fe42e0ba3dc0cca3313c5
+      internalID: -2075670078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 785441d636fe444faa77472537b8c25d
+      internalID: -2135039047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4118359193794d65acf741d789b9047
+      internalID: -516010112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f52b650312df43c682bb5a37aec9124
+      internalID: 278987373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77f51f37507c441048d2a49f7894b3ac
+      internalID: 1257172109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7261b44c847414e8c8e25ed7077c8799
+      internalID: 1657788719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f928e9ce7c3c4f73828e2252158bd26
+      internalID: -2001991115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a72f1937bd34f4181b85ac1a83e6517a
+      internalID: 1138281644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wavy_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55094fbe1409e44f09209c83bcfb01e1
+      internalID: -575036917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b598628d64892438b91202a09ddfcf43
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      wavy_block_0_0: -1484835430
+      wavy_block_1_0: -2075670078
+      wavy_block_2_0: -2135039047
+      wavy_block_3_0: -516010112
+      wavy_die_0_0: 1138281644
+      wavy_die_0_1: -575036917
+      wavy_hurt_0_0: 278987373
+      wavy_hurt_1_0: 1257172109
+      wavy_hurt_2_0: 1657788719
+      wavy_hurt_3_0: -2001991115
+      wavy_sword_0_0: 412761037
+      wavy_sword_0_1: -293889569
+      wavy_sword_0_2: 1526900043
+      wavy_sword_0_3: -293038954
+      wavy_sword_1_0: 1833608254
+      wavy_sword_1_1: 110322123
+      wavy_sword_1_2: -108446648
+      wavy_sword_1_3: -1093607435
+      wavy_sword_2_0: 1201777813
+      wavy_sword_2_1: 2045132363
+      wavy_sword_2_2: 1552515611
+      wavy_sword_2_3: 919492694
+      wavy_sword_3_0: 1590921362
+      wavy_sword_3_1: -125388901
+      wavy_sword_3_2: 515407528
+      wavy_sword_3_3: 1472733327
+      wavy_walk_0_0: -746296368
+      wavy_walk_0_1: 1827968135
+      wavy_walk_0_2: 1222600743
+      wavy_walk_0_3: 1508261887
+      wavy_walk_0_4: -355837777
+      wavy_walk_0_5: 1021712141
+      wavy_walk_0_6: -1242447275
+      wavy_walk_0_7: -1743385195
+      wavy_walk_1_0: -1172182255
+      wavy_walk_1_1: -625838145
+      wavy_walk_1_2: 777007016
+      wavy_walk_1_3: -1185542156
+      wavy_walk_1_4: 832855600
+      wavy_walk_1_5: 831968592
+      wavy_walk_1_6: -1427865594
+      wavy_walk_1_7: -728801684
+      wavy_walk_2_0: 680965031
+      wavy_walk_2_1: -651671653
+      wavy_walk_2_2: 330289158
+      wavy_walk_2_3: -2059704766
+      wavy_walk_2_4: -1580131663
+      wavy_walk_2_5: -2126732567
+      wavy_walk_2_6: 610690895
+      wavy_walk_2_7: -352287734
+      wavy_walk_3_0: 108783482
+      wavy_walk_3_1: 1352903549
+      wavy_walk_3_2: -1252997905
+      wavy_walk_3_3: -976886097
+      wavy_walk_3_4: 2006069414
+      wavy_walk_3_5: -2037403572
+      wavy_walk_3_6: 1681519738
+      wavy_walk_3_7: -238885926
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

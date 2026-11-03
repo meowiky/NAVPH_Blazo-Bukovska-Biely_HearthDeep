@@ -1,0 +1,2105 @@
+fileFormatVersion: 2
+guid: 794fa734d8a3347238cc74b942e343ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6171893255157908051
+    second: clown_blue_0
+  - first:
+      213: 2934967260761765886
+    second: clown_blue_1
+  - first:
+      213: 403065063686725677
+    second: clown_blue_2
+  - first:
+      213: -181159598119965543
+    second: clown_blue_3
+  - first:
+      213: -5666864716215997065
+    second: clown_blue_4
+  - first:
+      213: 4187720475909873833
+    second: clown_blue_5
+  - first:
+      213: -3308538608028392872
+    second: clown_blue_6
+  - first:
+      213: 3319325653606034847
+    second: clown_blue_7
+  - first:
+      213: 8526075540121415190
+    second: clown_blue_8
+  - first:
+      213: 8137846234574988877
+    second: clown_blue_9
+  - first:
+      213: -73951709656510345
+    second: clown_blue_10
+  - first:
+      213: -8271219053796757454
+    second: clown_blue_11
+  - first:
+      213: -3416824850510084817
+    second: clown_blue_12
+  - first:
+      213: -9141178793832608311
+    second: clown_blue_13
+  - first:
+      213: -2888308151030519444
+    second: clown_blue_14
+  - first:
+      213: -5789665670568449893
+    second: clown_blue_15
+  - first:
+      213: -2554250611177420364
+    second: clown_blue_16
+  - first:
+      213: 4302863111035793396
+    second: clown_blue_17
+  - first:
+      213: -6941271187266892007
+    second: clown_blue_18
+  - first:
+      213: 5873576615884405137
+    second: clown_blue_19
+  - first:
+      213: -8190114556738454619
+    second: clown_blue_20
+  - first:
+      213: 4294415337344370545
+    second: clown_blue_21
+  - first:
+      213: 5870345187300291558
+    second: clown_blue_22
+  - first:
+      213: 6783685492799024313
+    second: clown_blue_23
+  - first:
+      213: 4004883049426979858
+    second: clown_blue_24
+  - first:
+      213: 1830691393838496313
+    second: clown_blue_25
+  - first:
+      213: 1303719723143498594
+    second: clown_blue_26
+  - first:
+      213: 4038905673940291024
+    second: clown_blue_27
+  - first:
+      213: -4696420158170500177
+    second: clown_blue_28
+  - first:
+      213: -9012556820218439249
+    second: clown_blue_29
+  - first:
+      213: 8884387787914284212
+    second: clown_blue_30
+  - first:
+      213: 5789908100134170935
+    second: clown_blue_31
+  - first:
+      213: -4363924619039972019
+    second: clown_blue_32
+  - first:
+      213: -5525364672643415544
+    second: clown_blue_33
+  - first:
+      213: -1354277020296807070
+    second: clown_blue_34
+  - first:
+      213: 8504369948275150658
+    second: clown_blue_35
+  - first:
+      213: -7210400952942567287
+    second: clown_blue_36
+  - first:
+      213: 7056869380677036230
+    second: clown_blue_37
+  - first:
+      213: 4945291878151487138
+    second: clown_blue_38
+  - first:
+      213: 1869799164029034164
+    second: clown_blue_39
+  - first:
+      213: -4466444803996222111
+    second: clown_blue_40
+  - first:
+      213: -6562469365318679067
+    second: clown_blue_41
+  - first:
+      213: -3651822605528673138
+    second: clown_blue_42
+  - first:
+      213: 7967895087925544017
+    second: clown_blue_43
+  - first:
+      213: -2141539173917662231
+    second: clown_blue_44
+  - first:
+      213: 6855960669827464661
+    second: clown_blue_45
+  - first:
+      213: 4962681501731951095
+    second: clown_blue_46
+  - first:
+      213: -4544366210018218352
+    second: clown_blue_47
+  - first:
+      213: -880035516503049743
+    second: clown_blue_48
+  - first:
+      213: 8129066630478043176
+    second: clown_blue_49
+  - first:
+      213: -629842264011172206
+    second: clown_blue_50
+  - first:
+      213: 2641244081948355146
+    second: clown_blue_51
+  - first:
+      213: -6470299652335288439
+    second: clown_blue_52
+  - first:
+      213: -6549967440058567724
+    second: clown_blue_53
+  - first:
+      213: 8825391869676611533
+    second: clown_blue_54
+  - first:
+      213: -5188410079646597733
+    second: clown_blue_55
+  - first:
+      213: -3350242674899567473
+    second: clown_blue_56
+  - first:
+      213: 6649805036389577785
+    second: clown_blue_57
+  - first:
+      213: -1943027505921946360
+    second: clown_blue_58
+  - first:
+      213: -7075730885919847398
+    second: clown_blue_59
+  - first:
+      213: -1060399184591594058
+    second: clown_blue_60
+  - first:
+      213: 833246233182189398
+    second: clown_blue_61
+  - first:
+      213: 2233723204521221338
+    second: clown_blue_62
+  - first:
+      213: 7093837025010086244
+    second: clown_blue_63
+  - first:
+      213: -2579687405586709464
+    second: clown_blue_64
+  - first:
+      213: 6895703722498507565
+    second: clown_blue_65
+  - first:
+      213: -7336221038779166212
+    second: clown_blue_66
+  - first:
+      213: -3047071183575470537
+    second: clown_blue_67
+  - first:
+      213: 5567305473827297855
+    second: clown_blue_68
+  - first:
+      213: -2893264812153584272
+    second: clown_blue_69
+  - first:
+      213: -2858471237282124191
+    second: clown_blue_70
+  - first:
+      213: -6960660783095570090
+    second: clown_blue_71
+  - first:
+      213: 5167991367686796632
+    second: clown_blue_72
+  - first:
+      213: -2731117713783985665
+    second: clown_blue_73
+  - first:
+      213: -2069931632453712652
+    second: clown_blue_74
+  - first:
+      213: -7831782676698131903
+    second: clown_blue_75
+  - first:
+      213: -3401252821262019548
+    second: clown_blue_76
+  - first:
+      213: 72033310367629756
+    second: clown_blue_77
+  - first:
+      213: -5688954352831714673
+    second: clown_blue_78
+  - first:
+      213: 2763813404388035903
+    second: clown_blue_79
+  - first:
+      213: -7389128333701487048
+    second: clown_blue_80
+  - first:
+      213: -3857411813040163888
+    second: clown_blue_81
+  - first:
+      213: 194585701584447887
+    second: clown_blue_82
+  - first:
+      213: -8323198739846828914
+    second: clown_blue_83
+  - first:
+      213: -2207061659912146785
+    second: clown_blue_84
+  - first:
+      213: -438399865375094168
+    second: clown_blue_85
+  - first:
+      213: 7592054222264236612
+    second: clown_blue_86
+  - first:
+      213: 4069927984167346517
+    second: clown_blue_87
+  - first:
+      213: -4771618508932395320
+    second: clown_blue_88
+  - first:
+      213: 6347782822819365047
+    second: clown_blue_89
+  - first:
+      213: 3842598446627477115
+    second: clown_blue_90
+  - first:
+      213: -5746289423986258585
+    second: clown_blue_91
+  - first:
+      213: 8689770262228814604
+    second: clown_blue_92
+  - first:
+      213: 4639633624932129189
+    second: clown_blue_93
+  - first:
+      213: -6972961970120200325
+    second: clown_blue_94
+  - first:
+      213: 6921355468316770334
+    second: clown_blue_95
+  - first:
+      213: -45328485039774400
+    second: clown_blue_96
+  - first:
+      213: 580831150256233168
+    second: clown_blue_97
+  - first:
+      213: 4129636516112680
+    second: clown_blue_98
+  - first:
+      213: -7967158908505341139
+    second: clown_blue_99
+  - first:
+      213: -8819156021726691028
+    second: clown_blue_100
+  - first:
+      213: -5202818294605856118
+    second: clown_blue_101
+  - first:
+      213: -5613770524302219675
+    second: clown_blue_102
+  - first:
+      213: -8114237203292016699
+    second: clown_blue_103
+  - first:
+      213: 2659091546737599810
+    second: clown_blue_104
+  - first:
+      213: -2037824928545882600
+    second: clown_blue_105
+  - first:
+      213: -8282627161164295695
+    second: clown_blue_106
+  - first:
+      213: -6971891239495046629
+    second: clown_blue_107
+  - first:
+      213: -8099033244318635761
+    second: clown_blue_108
+  - first:
+      213: -2485967964127463112
+    second: clown_blue_109
+  - first:
+      213: -5196225159180329785
+    second: clown_blue_110
+  - first:
+      213: 4317795899174235630
+    second: clown_blue_111
+  - first:
+      213: -7939352669340388204
+    second: clown_blue_112
+  - first:
+      213: 727477057753553917
+    second: clown_blue_113
+  - first:
+      213: 4947960664695828109
+    second: clown_blue_114
+  - first:
+      213: -701046526495485154
+    second: clown_blue_115
+  - first:
+      213: 520973205344778538
+    second: clown_blue_116
+  - first:
+      213: -1245043274609266798
+    second: clown_blue_117
+  - first:
+      213: 7693921624536866669
+    second: clown_blue_118
+  - first:
+      213: 5859400968745936735
+    second: clown_blue_119
+  - first:
+      213: -8735830668325452418
+    second: clown_blue_120
+  - first:
+      213: 7238388132904086245
+    second: clown_blue_121
+  - first:
+      213: 6946453095027849227
+    second: clown_blue_122
+  - first:
+      213: -5684179800504506810
+    second: clown_blue_123
+  - first:
+      213: -881198630961646122
+    second: clown_blue_124
+  - first:
+      213: 7611398882789029225
+    second: clown_blue_125
+  - first:
+      213: -8373835224222465030
+    second: clown_blue_126
+  - first:
+      213: 5570722944339940368
+    second: clown_blue_127
+  - first:
+      213: 5149553871003014664
+    second: clown_blue_128
+  - first:
+      213: -8511349295258485475
+    second: clown_blue_129
+  - first:
+      213: 3615217876762692202
+    second: clown_blue_130
+  - first:
+      213: -2106091690671107298
+    second: clown_blue_131
+  - first:
+      213: -6032879384759356986
+    second: clown_blue_132
+  - first:
+      213: -495702877870865842
+    second: clown_blue_133
+  - first:
+      213: -4887789452119907161
+    second: clown_blue_134
+  - first:
+      213: -6203665499920628262
+    second: clown_blue_135
+  - first:
+      213: -272027117662677780
+    second: clown_blue_136
+  - first:
+      213: -354423323613942357
+    second: clown_blue_137
+  - first:
+      213: -3519446096739081578
+    second: clown_blue_138
+  - first:
+      213: 2375148155846144892
+    second: clown_blue_139
+  - first:
+      213: 9189774467332318631
+    second: clown_blue_140
+  - first:
+      213: -9026701884563158318
+    second: clown_blue_141
+  - first:
+      213: -981784251158814403
+    second: clown_blue_142
+  - first:
+      213: 2557653433206888702
+    second: clown_blue_143
+  - first:
+      213: -2760855991270339968
+    second: clown_blue_144
+  - first:
+      213: -5940061866589220130
+    second: clown_blue_145
+  - first:
+      213: -11938586220447627
+    second: clown_blue_146
+  - first:
+      213: 8399407299636167651
+    second: clown_blue_147
+  - first:
+      213: 4612652559023211298
+    second: clown_blue_148
+  - first:
+      213: 7427548033100869505
+    second: clown_blue_149
+  - first:
+      213: -582819179526609352
+    second: clown_blue_150
+  - first:
+      213: 7247311796991641803
+    second: clown_blue_151
+  - first:
+      213: -6994730322881235917
+    second: clown_blue_152
+  - first:
+      213: 2642101731593704983
+    second: clown_blue_153
+  - first:
+      213: 2236872205958078224
+    second: clown_blue_154
+  - first:
+      213: 1590920672826285661
+    second: clown_blue_155
+  - first:
+      213: 6236827777599825775
+    second: clown_blue_156
+  - first:
+      213: -4003328896029039503
+    second: clown_blue_157
+  - first:
+      213: 2249046424093583745
+    second: clown_blue_158
+  - first:
+      213: -6331887502192891469
+    second: clown_blue_159
+  - first:
+      213: 52792705287932511
+    second: clown_blue_160
+  - first:
+      213: 4920881048539739627
+    second: clown_blue_161
+  - first:
+      213: 1211144052348714381
+    second: clown_blue_162
+  - first:
+      213: 1176746249794277979
+    second: clown_blue_163
+  - first:
+      213: -3585136470477941308
+    second: clown_blue_164
+  - first:
+      213: -4047757586821755652
+    second: clown_blue_165
+  - first:
+      213: 899386914086962024
+    second: clown_blue_166
+  - first:
+      213: 8781569407357578231
+    second: clown_blue_167
+  - first:
+      213: -3160767423359381058
+    second: clown_blue_168
+  - first:
+      213: -7446039484302332413
+    second: clown_blue_169
+  - first:
+      213: 9061733980785777514
+    second: clown_blue_170
+  - first:
+      213: -7330955098931162746
+    second: clown_blue_171
+  - first:
+      213: -3509834721257965397
+    second: clown_blue_172
+  - first:
+      213: -3557675283593741811
+    second: clown_blue_173
+  - first:
+      213: -2246701940858014759
+    second: clown_blue_174
+  - first:
+      213: -730284623068753203
+    second: clown_blue_175
+  - first:
+      213: 7077941492661934484
+    second: clown_blue_176
+  - first:
+      213: -3395258414145631910
+    second: clown_blue_177
+  - first:
+      213: -9155297849495362247
+    second: clown_blue_178
+  - first:
+      213: -2755079514672725393
+    second: clown_blue_179
+  - first:
+      213: 5488138154000962649
+    second: clown_blue_180
+  - first:
+      213: 3371287762611206178
+    second: clown_blue_181
+  - first:
+      213: -134532818285813838
+    second: clown_blue_182
+  - first:
+      213: 3479645416915822349
+    second: clown_blue_183
+  - first:
+      213: 7992240305200843229
+    second: clown_blue_184
+  - first:
+      213: -5736829395479543582
+    second: clown_blue_185
+  - first:
+      213: -2429177245910960749
+    second: clown_blue_186
+  - first:
+      213: -4642258040287754615
+    second: clown_blue_187
+  - first:
+      213: 6661427542210848345
+    second: clown_blue_188
+  - first:
+      213: 2580157438176868393
+    second: clown_blue_189
+  - first:
+      213: 8375837204532034168
+    second: clown_blue_190
+  - first:
+      213: -7637566331286927416
+    second: clown_blue_191
+  - first:
+      213: -712599201558236322
+    second: clown_blue_192
+  - first:
+      213: 1319030323976774426
+    second: clown_blue_193
+  - first:
+      213: -585051926733436817
+    second: clown_blue_194
+  - first:
+      213: 8351182278591539523
+    second: clown_blue_195
+  - first:
+      213: 4535515733420344004
+    second: clown_blue_196
+  - first:
+      213: 1684453529462671793
+    second: clown_blue_197
+  - first:
+      213: -4030233079169948461
+    second: clown_blue_198
+  - first:
+      213: 2856014045381614409
+    second: clown_blue_199
+  - first:
+      213: -4176082414879405959
+    second: clown_blue_200
+  - first:
+      213: 7153551600204165529
+    second: clown_blue_201
+  - first:
+      213: 7465747383449958316
+    second: clown_blue_202
+  - first:
+      213: 8479947330238639387
+    second: clown_blue_203
+  - first:
+      213: 493117436782103169
+    second: clown_blue_204
+  - first:
+      213: -129834088090317495
+    second: clown_blue_205
+  - first:
+      213: -8794263362695932651
+    second: clown_blue_206
+  - first:
+      213: 4176480562394320669
+    second: clown_blue_207
+  - first:
+      213: 1654183180694272430
+    second: clown_blue_208
+  - first:
+      213: -6386553304597107029
+    second: clown_blue_209
+  - first:
+      213: 9112847416171857330
+    second: clown_blue_210
+  - first:
+      213: -1933775656279722006
+    second: clown_blue_211
+  - first:
+      213: -4766049835157074163
+    second: clown_blue_212
+  - first:
+      213: -8352833555381217083
+    second: clown_blue_213
+  - first:
+      213: -4440604716494826676
+    second: clown_blue_214
+  - first:
+      213: -5874594651433684877
+    second: clown_blue_215
+  - first:
+      213: -3083816989771642235
+    second: clown_blue_216
+  - first:
+      213: -5733958657626350155
+    second: clown_blue_217
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: clown_blue_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a7ef00cae9f946eba3b7396c11aabf2
+      internalID: 49985295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ef4999a7891a4377a40a62c105a59a5
+      internalID: 1619503505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84d2c299ec34e4dea9fb49feed69f3a6
+      internalID: -283310086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 614b6e1da80194e0ba0c47486960e33d
+      internalID: 1519872373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cb463d74954443b5950b10eb86cc926
+      internalID: 1500515478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e6231f53f36e46868a1bc0f72dc3445
+      internalID: 1215816706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3b4afacf63dc4317b54307011bb7831
+      internalID: -524422809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5360ff1a507ac451b8cc5f5e46ad2375
+      internalID: 212752775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1810cb0c91caf4b468e03cbd4c76cc6b
+      internalID: -2134643618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfd8cd74c41024d8e8b7e2f42b4aaac2
+      internalID: -965098953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df5c6068345c84010a615335c1732103
+      internalID: 2009454166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 447be031b9d0441b095857f4736e3f7c
+      internalID: 250257184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ad5c1becc47648e2995fcadb19182ca
+      internalID: 1996002707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 488e37294e19a4ff4a0077b8efd3d69b
+      internalID: -67596838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fe3ede5b51ad4c37b87f1a97df0a6e3
+      internalID: 570912839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71d1bff21ffd84486a72c455e9c2d58d
+      internalID: -2111992518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cfdb2011774e4e6ba254de61893073f
+      internalID: -2023756934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc569d649e08a4b32a0e12c2dd2ee05d
+      internalID: -1864561689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b82796cba9d24b55ad7ed447cf61246
+      internalID: -634694679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10eac9964f0974112bf147018ddd6fdf
+      internalID: -622787213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7fba2f3412bd44a59e79ccaa5bcbe67
+      internalID: -1949451754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5549574853f749f1af285148e852a4a
+      internalID: -238465986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4c84a680aae748a1b583f1ea9bb5ef0
+      internalID: 1712878037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fee62533e5aea46b78cc36def08fbf15
+      internalID: -505924023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cea9931ad5da04c39913411c1105b3ef
+      internalID: -1050400075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec9015ac6b3ec4ff2a770a94eeb212d9
+      internalID: -180898540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bff16b84288164802ba9d2d6702cfb72
+      internalID: 1965063720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d35a6ee2e4344c5aa3940177ccc8ea0
+      internalID: -1250196158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07617021d929a4401bab63e344f84f18
+      internalID: -451975844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2ba03a43c4204b999a9d54185eb1c41
+      internalID: -2042469511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e6ff25313e104ee59724c621be8b99e
+      internalID: -1791907421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 115bcfaec2a71400fa75d94fe20b6265
+      internalID: -2035150524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65aeabc995d444afd9e0870cb18232da
+      internalID: -818409835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a573d5526e7724fe1ab555656fe86177
+      internalID: 1628726519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 001fdf4b3615f46c9bd847801e3683ff
+      internalID: -128910393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0baaec5c10cd94d41b0769871893c04c
+      internalID: 1210574877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7b46dd30149f43119da5142a4fded70
+      internalID: -1688088347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3853146521b3a4a9aa6de22968680cf2
+      internalID: 1422649817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1876986e6e5d14a738e8e6936ca9666c
+      internalID: -1026000070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d393e9f3a1184d86aa6477ebbda1117
+      internalID: 104973057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78061b84c4f2e49679263ecd30ce1797
+      internalID: -21020657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddb042f9dc3e04fcda57ebe77d3218d6
+      internalID: -1921255710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2e3c9041d26947d78d9e7f0fa362503
+      internalID: -1552895041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cee0024420c244d6a99fe262406dce7
+      internalID: -1128358257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 070f2096322fd4b019355361d4e6fd69
+      internalID: -738737821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63812867ebad043cca87c2380bf1630d
+      internalID: -1297730548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0611dca9bca2245c49a7d5631897b07f
+      internalID: 952288254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce46620cd2ccb48438a1eb0da2dd0248
+      internalID: 771431724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f6dc6e8024e04fef817a878edfabb45
+      internalID: -1466290272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b01a80cc51ca24589b618b27d643fd17
+      internalID: -495348734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ac7c665ca0934d719766a047569f7d4
+      internalID: -930815183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 236b817b8e028470e9d7e67b691b9507
+      internalID: 1393175426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52393997150c24728acb60d49a930dca
+      internalID: 850879825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a1a60b56a4e24291bae0326875897e4
+      internalID: 273626435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 992c0153c144241b589c180ef74c5ee3
+      internalID: 508041983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7855c12f6e46453db380b6a49c5daf0
+      internalID: -883095287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7defdd9ab80fc4dcfbbfd22f1c6eda8a
+      internalID: 1533433874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_blue_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8737caee02dc4726852266fb226a322
+      internalID: -423562588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 82d236b8c15b541c6811758b30f086ed
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      clown_blue_block_0_0: -1466290272
+      clown_blue_block_1_0: -495348734
+      clown_blue_block_2_0: -930815183
+      clown_blue_block_3_0: 1393175426
+      clown_blue_die_0_0: 1533433874
+      clown_blue_die_0_1: -423562588
+      clown_blue_hurt_0_0: 850879825
+      clown_blue_hurt_1_0: 273626435
+      clown_blue_hurt_2_0: 508041983
+      clown_blue_hurt_3_0: -883095287
+      clown_blue_sword_0_0: -818409835
+      clown_blue_sword_0_1: 1628726519
+      clown_blue_sword_0_2: -128910393
+      clown_blue_sword_0_3: 1210574877
+      clown_blue_sword_1_0: -1688088347
+      clown_blue_sword_1_1: 1422649817
+      clown_blue_sword_1_2: -1026000070
+      clown_blue_sword_1_3: 104973057
+      clown_blue_sword_2_0: -21020657
+      clown_blue_sword_2_1: -1921255710
+      clown_blue_sword_2_2: -1552895041
+      clown_blue_sword_2_3: -1128358257
+      clown_blue_sword_3_0: -738737821
+      clown_blue_sword_3_1: -1297730548
+      clown_blue_sword_3_2: 952288254
+      clown_blue_sword_3_3: 771431724
+      clown_blue_walk_0_0: 49985295
+      clown_blue_walk_0_1: 1619503505
+      clown_blue_walk_0_2: -283310086
+      clown_blue_walk_0_3: 1519872373
+      clown_blue_walk_0_4: 1500515478
+      clown_blue_walk_0_5: 1215816706
+      clown_blue_walk_0_6: -524422809
+      clown_blue_walk_0_7: 212752775
+      clown_blue_walk_1_0: -2134643618
+      clown_blue_walk_1_1: -965098953
+      clown_blue_walk_1_2: 2009454166
+      clown_blue_walk_1_3: 250257184
+      clown_blue_walk_1_4: 1996002707
+      clown_blue_walk_1_5: -67596838
+      clown_blue_walk_1_6: 570912839
+      clown_blue_walk_1_7: -2111992518
+      clown_blue_walk_2_0: -2023756934
+      clown_blue_walk_2_1: -1864561689
+      clown_blue_walk_2_2: -634694679
+      clown_blue_walk_2_3: -622787213
+      clown_blue_walk_2_4: -1949451754
+      clown_blue_walk_2_5: -238465986
+      clown_blue_walk_2_6: 1712878037
+      clown_blue_walk_2_7: -505924023
+      clown_blue_walk_3_0: -1050400075
+      clown_blue_walk_3_1: -180898540
+      clown_blue_walk_3_2: 1965063720
+      clown_blue_walk_3_3: -1250196158
+      clown_blue_walk_3_4: -451975844
+      clown_blue_walk_3_5: -2042469511
+      clown_blue_walk_3_6: -1791907421
+      clown_blue_walk_3_7: -2035150524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

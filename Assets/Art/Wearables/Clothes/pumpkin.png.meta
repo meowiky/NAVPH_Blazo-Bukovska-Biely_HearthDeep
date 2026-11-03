@@ -1,0 +1,2105 @@
+fileFormatVersion: 2
+guid: 3d86ff9f81e624dda93ec4228fffb1d3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3801843947054940190
+    second: pumpkin_0
+  - first:
+      213: -6655579283965948428
+    second: pumpkin_1
+  - first:
+      213: -6609195513140498240
+    second: pumpkin_2
+  - first:
+      213: 7146241959951293642
+    second: pumpkin_3
+  - first:
+      213: -6798800175903316494
+    second: pumpkin_4
+  - first:
+      213: 5743314507615995187
+    second: pumpkin_5
+  - first:
+      213: -3283799310730625120
+    second: pumpkin_6
+  - first:
+      213: -441352665104715399
+    second: pumpkin_7
+  - first:
+      213: 3862959157386681102
+    second: pumpkin_8
+  - first:
+      213: 2791192870246870104
+    second: pumpkin_9
+  - first:
+      213: 3139989208951249243
+    second: pumpkin_10
+  - first:
+      213: -228579739114698313
+    second: pumpkin_11
+  - first:
+      213: -8205867475752014329
+    second: pumpkin_12
+  - first:
+      213: 231108114869289424
+    second: pumpkin_13
+  - first:
+      213: 4900216163600909061
+    second: pumpkin_14
+  - first:
+      213: -3000116248114373873
+    second: pumpkin_15
+  - first:
+      213: -5868445418724944296
+    second: pumpkin_16
+  - first:
+      213: 5918585032654745539
+    second: pumpkin_17
+  - first:
+      213: -7915791980297534587
+    second: pumpkin_18
+  - first:
+      213: 1191302550295921815
+    second: pumpkin_19
+  - first:
+      213: -4985469558574176868
+    second: pumpkin_20
+  - first:
+      213: 6445799674315389095
+    second: pumpkin_21
+  - first:
+      213: -8487133929942337867
+    second: pumpkin_22
+  - first:
+      213: 6472906534413745901
+    second: pumpkin_23
+  - first:
+      213: -843481714699142873
+    second: pumpkin_24
+  - first:
+      213: -4508133983324658846
+    second: pumpkin_25
+  - first:
+      213: -3036055949266394654
+    second: pumpkin_26
+  - first:
+      213: 7345379678972595625
+    second: pumpkin_27
+  - first:
+      213: 2955599360761321982
+    second: pumpkin_28
+  - first:
+      213: 8639971698631596045
+    second: pumpkin_29
+  - first:
+      213: -2177485100709466099
+    second: pumpkin_30
+  - first:
+      213: -3433798962129621335
+    second: pumpkin_31
+  - first:
+      213: 5963801026603189505
+    second: pumpkin_32
+  - first:
+      213: -1114429384665994278
+    second: pumpkin_33
+  - first:
+      213: -3394971830235033844
+    second: pumpkin_34
+  - first:
+      213: -7546597325973204972
+    second: pumpkin_35
+  - first:
+      213: -9108569747112828254
+    second: pumpkin_36
+  - first:
+      213: -6755073306620579748
+    second: pumpkin_37
+  - first:
+      213: -4307581361984905633
+    second: pumpkin_38
+  - first:
+      213: 2824880868803403110
+    second: pumpkin_39
+  - first:
+      213: -4041213388819908446
+    second: pumpkin_40
+  - first:
+      213: -330223683870206348
+    second: pumpkin_41
+  - first:
+      213: -7770384905259757163
+    second: pumpkin_42
+  - first:
+      213: -2799910719227486363
+    second: pumpkin_43
+  - first:
+      213: -2281079884098138023
+    second: pumpkin_44
+  - first:
+      213: -7515504476961952993
+    second: pumpkin_45
+  - first:
+      213: 7804596856574147623
+    second: pumpkin_46
+  - first:
+      213: -88643867513281187
+    second: pumpkin_47
+  - first:
+      213: 1402968894791081188
+    second: pumpkin_48
+  - first:
+      213: 5299077243273863289
+    second: pumpkin_49
+  - first:
+      213: 8647513304808586445
+    second: pumpkin_50
+  - first:
+      213: 8670329875177847063
+    second: pumpkin_51
+  - first:
+      213: -7816177256106261516
+    second: pumpkin_52
+  - first:
+      213: 8622644523165142608
+    second: pumpkin_53
+  - first:
+      213: -8250964485153808232
+    second: pumpkin_54
+  - first:
+      213: 4429580996432525021
+    second: pumpkin_55
+  - first:
+      213: -9186488178379935528
+    second: pumpkin_56
+  - first:
+      213: -7693991066368334021
+    second: pumpkin_57
+  - first:
+      213: 6290246821728956247
+    second: pumpkin_58
+  - first:
+      213: -1995886392097437235
+    second: pumpkin_59
+  - first:
+      213: 3475140043329866248
+    second: pumpkin_60
+  - first:
+      213: -1971902396666417980
+    second: pumpkin_61
+  - first:
+      213: 5273474772293413077
+    second: pumpkin_62
+  - first:
+      213: -8663133297381803561
+    second: pumpkin_63
+  - first:
+      213: 7458197343997893432
+    second: pumpkin_64
+  - first:
+      213: 2865796414839668988
+    second: pumpkin_65
+  - first:
+      213: -6064283265030357987
+    second: pumpkin_66
+  - first:
+      213: 4104398287272302348
+    second: pumpkin_67
+  - first:
+      213: -4178671270547149373
+    second: pumpkin_68
+  - first:
+      213: -8455193896600357745
+    second: pumpkin_69
+  - first:
+      213: -5366852586046433030
+    second: pumpkin_70
+  - first:
+      213: -6684154109552126258
+    second: pumpkin_71
+  - first:
+      213: 954451684300463449
+    second: pumpkin_72
+  - first:
+      213: 1268641760738558943
+    second: pumpkin_73
+  - first:
+      213: -3356614135329913699
+    second: pumpkin_74
+  - first:
+      213: -2359371936773978263
+    second: pumpkin_75
+  - first:
+      213: 5875813447814174092
+    second: pumpkin_76
+  - first:
+      213: -7669518532084754635
+    second: pumpkin_77
+  - first:
+      213: 5979655658829727106
+    second: pumpkin_78
+  - first:
+      213: 6546419242358792341
+    second: pumpkin_79
+  - first:
+      213: -7138023223642820899
+    second: pumpkin_80
+  - first:
+      213: 4207002406012687087
+    second: pumpkin_81
+  - first:
+      213: 5201614202413856274
+    second: pumpkin_82
+  - first:
+      213: 7767506445048514170
+    second: pumpkin_83
+  - first:
+      213: 4590274842810859234
+    second: pumpkin_84
+  - first:
+      213: -2993084433367371104
+    second: pumpkin_85
+  - first:
+      213: -7796105870752169081
+    second: pumpkin_86
+  - first:
+      213: 6795268686765843596
+    second: pumpkin_87
+  - first:
+      213: 4386723404139925911
+    second: pumpkin_88
+  - first:
+      213: 5837807355064099933
+    second: pumpkin_89
+  - first:
+      213: 7834265475165987341
+    second: pumpkin_90
+  - first:
+      213: 4908065527030699215
+    second: pumpkin_91
+  - first:
+      213: -7461703355922086075
+    second: pumpkin_92
+  - first:
+      213: -3155011573855634353
+    second: pumpkin_93
+  - first:
+      213: 1544639444753699592
+    second: pumpkin_94
+  - first:
+      213: -7073896809068145999
+    second: pumpkin_95
+  - first:
+      213: -4533437812252693146
+    second: pumpkin_96
+  - first:
+      213: -4997563460738811188
+    second: pumpkin_97
+  - first:
+      213: -6209489859848234229
+    second: pumpkin_98
+  - first:
+      213: -8528328916022265406
+    second: pumpkin_99
+  - first:
+      213: -2531659545969313883
+    second: pumpkin_100
+  - first:
+      213: 883121212613028577
+    second: pumpkin_101
+  - first:
+      213: 7321747569935360001
+    second: pumpkin_102
+  - first:
+      213: -752677945657774956
+    second: pumpkin_103
+  - first:
+      213: 5921800678847375747
+    second: pumpkin_104
+  - first:
+      213: -5973962144446655724
+    second: pumpkin_105
+  - first:
+      213: 7287379821103802822
+    second: pumpkin_106
+  - first:
+      213: -2821064197679216255
+    second: pumpkin_107
+  - first:
+      213: 1124176631263982947
+    second: pumpkin_108
+  - first:
+      213: 8240799325751652958
+    second: pumpkin_109
+  - first:
+      213: 3499946813249017308
+    second: pumpkin_110
+  - first:
+      213: 4441357022673339124
+    second: pumpkin_111
+  - first:
+      213: -4083998979603555288
+    second: pumpkin_112
+  - first:
+      213: 4912581092473985323
+    second: pumpkin_113
+  - first:
+      213: 5853483049835826625
+    second: pumpkin_114
+  - first:
+      213: 7118266270461929761
+    second: pumpkin_115
+  - first:
+      213: -4781703124107725258
+    second: pumpkin_116
+  - first:
+      213: 9049050944385600954
+    second: pumpkin_117
+  - first:
+      213: -505965201491522911
+    second: pumpkin_118
+  - first:
+      213: 7994399905444082868
+    second: pumpkin_119
+  - first:
+      213: 4305735310256003479
+    second: pumpkin_120
+  - first:
+      213: -4518889309678261161
+    second: pumpkin_121
+  - first:
+      213: 3578700303620076012
+    second: pumpkin_122
+  - first:
+      213: 2641808035812503284
+    second: pumpkin_123
+  - first:
+      213: 3575209106839479946
+    second: pumpkin_124
+  - first:
+      213: -3311994630063542419
+    second: pumpkin_125
+  - first:
+      213: -9087174348226762672
+    second: pumpkin_126
+  - first:
+      213: -7081627144519839340
+    second: pumpkin_127
+  - first:
+      213: 7858226507810450073
+    second: pumpkin_128
+  - first:
+      213: 1669292185316442853
+    second: pumpkin_129
+  - first:
+      213: 6665681873740313541
+    second: pumpkin_130
+  - first:
+      213: -1454317448223609024
+    second: pumpkin_131
+  - first:
+      213: -5360888178294582975
+    second: pumpkin_132
+  - first:
+      213: 6084274877955034902
+    second: pumpkin_133
+  - first:
+      213: -1139910638976949750
+    second: pumpkin_134
+  - first:
+      213: -4833181953019316515
+    second: pumpkin_135
+  - first:
+      213: -3479623062988900517
+    second: pumpkin_136
+  - first:
+      213: 1618142568077612586
+    second: pumpkin_137
+  - first:
+      213: 1868252308485588442
+    second: pumpkin_138
+  - first:
+      213: -2531509757118715968
+    second: pumpkin_139
+  - first:
+      213: 3440608099824167547
+    second: pumpkin_140
+  - first:
+      213: -1257629781523511280
+    second: pumpkin_141
+  - first:
+      213: 2110987505397497398
+    second: pumpkin_142
+  - first:
+      213: 2375335405469371647
+    second: pumpkin_143
+  - first:
+      213: 5593962740055881417
+    second: pumpkin_144
+  - first:
+      213: -8553871502630807238
+    second: pumpkin_145
+  - first:
+      213: -6625168301093157618
+    second: pumpkin_146
+  - first:
+      213: -5004237804945011943
+    second: pumpkin_147
+  - first:
+      213: 960116346756695590
+    second: pumpkin_148
+  - first:
+      213: -7330397872381920401
+    second: pumpkin_149
+  - first:
+      213: -5821887872540557131
+    second: pumpkin_150
+  - first:
+      213: 2921040206124976940
+    second: pumpkin_151
+  - first:
+      213: -1130149269186078501
+    second: pumpkin_152
+  - first:
+      213: 8833650072681819895
+    second: pumpkin_153
+  - first:
+      213: -2247177791964691081
+    second: pumpkin_154
+  - first:
+      213: -5432200619871114847
+    second: pumpkin_155
+  - first:
+      213: 8960880080599590853
+    second: pumpkin_156
+  - first:
+      213: -899248688783786672
+    second: pumpkin_157
+  - first:
+      213: 1151920771415192785
+    second: pumpkin_158
+  - first:
+      213: -8393073179021232669
+    second: pumpkin_159
+  - first:
+      213: -5689529558846330453
+    second: pumpkin_160
+  - first:
+      213: -320009047866686366
+    second: pumpkin_161
+  - first:
+      213: -2303399116176769840
+    second: pumpkin_162
+  - first:
+      213: -8458101803424701731
+    second: pumpkin_163
+  - first:
+      213: 7898261988402788050
+    second: pumpkin_164
+  - first:
+      213: -517060240205513742
+    second: pumpkin_165
+  - first:
+      213: 8492632981712850020
+    second: pumpkin_166
+  - first:
+      213: -4403572280886512367
+    second: pumpkin_167
+  - first:
+      213: 8074940472880186906
+    second: pumpkin_168
+  - first:
+      213: 3187721200372284664
+    second: pumpkin_169
+  - first:
+      213: 3710381598383509363
+    second: pumpkin_170
+  - first:
+      213: -48971043718777352
+    second: pumpkin_171
+  - first:
+      213: 3723310690905294965
+    second: pumpkin_172
+  - first:
+      213: 5293231727505636334
+    second: pumpkin_173
+  - first:
+      213: -7316962041099094959
+    second: pumpkin_174
+  - first:
+      213: 8005380208522602542
+    second: pumpkin_175
+  - first:
+      213: 586043343943635863
+    second: pumpkin_176
+  - first:
+      213: 478669486684596378
+    second: pumpkin_177
+  - first:
+      213: -680523144673093889
+    second: pumpkin_178
+  - first:
+      213: 7140410655110041117
+    second: pumpkin_179
+  - first:
+      213: 5893256142033412574
+    second: pumpkin_180
+  - first:
+      213: -3194788908741169727
+    second: pumpkin_181
+  - first:
+      213: 4955465195984264690
+    second: pumpkin_182
+  - first:
+      213: 4990389980965681737
+    second: pumpkin_183
+  - first:
+      213: -440235031136543801
+    second: pumpkin_184
+  - first:
+      213: -3967284540189728957
+    second: pumpkin_185
+  - first:
+      213: -6353029749893771661
+    second: pumpkin_186
+  - first:
+      213: 770837555116214460
+    second: pumpkin_187
+  - first:
+      213: 7489166004621901027
+    second: pumpkin_188
+  - first:
+      213: 5825722420045496695
+    second: pumpkin_189
+  - first:
+      213: -8840607146280523965
+    second: pumpkin_190
+  - first:
+      213: 564124507228242464
+    second: pumpkin_191
+  - first:
+      213: 8584080887797146111
+    second: pumpkin_192
+  - first:
+      213: -2151207053909106916
+    second: pumpkin_193
+  - first:
+      213: -8810243125381471683
+    second: pumpkin_194
+  - first:
+      213: 3122987085252377738
+    second: pumpkin_195
+  - first:
+      213: 87512373042606146
+    second: pumpkin_196
+  - first:
+      213: 7391016147638924540
+    second: pumpkin_197
+  - first:
+      213: 5558769858359340195
+    second: pumpkin_198
+  - first:
+      213: -3333312529401739980
+    second: pumpkin_199
+  - first:
+      213: 1484897591224185328
+    second: pumpkin_200
+  - first:
+      213: 5077364116137915452
+    second: pumpkin_201
+  - first:
+      213: -8362025827437345814
+    second: pumpkin_202
+  - first:
+      213: -7314076854688004209
+    second: pumpkin_203
+  - first:
+      213: 3210644641636657748
+    second: pumpkin_204
+  - first:
+      213: 8983600974932703403
+    second: pumpkin_205
+  - first:
+      213: -6345720237378234696
+    second: pumpkin_206
+  - first:
+      213: 2900471729163760514
+    second: pumpkin_207
+  - first:
+      213: -1041113214219396392
+    second: pumpkin_208
+  - first:
+      213: 6641559096301854123
+    second: pumpkin_209
+  - first:
+      213: 6299532473137811795
+    second: pumpkin_210
+  - first:
+      213: 8507273919771896161
+    second: pumpkin_211
+  - first:
+      213: 2757447936290050856
+    second: pumpkin_212
+  - first:
+      213: 4921037861786569570
+    second: pumpkin_213
+  - first:
+      213: -5614656916855229679
+    second: pumpkin_214
+  - first:
+      213: 1180160539764892128
+    second: pumpkin_215
+  - first:
+      213: 6905846683198535688
+    second: pumpkin_216
+  - first:
+      213: 8517139252240698335
+    second: pumpkin_217
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pumpkin_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a567bc2cdbb3745dfb4e16e70c919d22
+      internalID: 1237570924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d14a6ae9589e415a8183041a863aead
+      internalID: 809125725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d48e7e18938e94b859eda446b4a51694
+      internalID: -761566966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 988fa99c1d5244917b17fd2a929d5c46
+      internalID: 1938055982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 189b4b59dfd35458f92b93e04adc43e6
+      internalID: 576176327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82aba74ef33cd4a54a2437b8945ac401
+      internalID: -2097402390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d586a64bb286e44fc96b465d9a04bab1
+      internalID: 939560791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c50a1c86b097408eb6900c716782c5e
+      internalID: -1138596756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c0691e4080f04d8a98d06ca28fb8d54
+      internalID: 907590101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bac6c3f0d89794a04a1eff84ccde4bae
+      internalID: 1576668874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30b270d0e746148f08b44c32ec1b3ccc
+      internalID: 1163494927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 925cf434fc98c46e6bff8c475e7cd991
+      internalID: -516739791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3efe920530cdb4703b05a07c66ed9fe5
+      internalID: 1732483133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7833a3041aecb4dbe9d2212d1e4e12ba
+      internalID: 678106333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 733e7100b6d354873b29469a5db0ea3f
+      internalID: -1250643294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ce4a8d9a46b34cc0a15eca22214fec2
+      internalID: 1144050491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe86dba1378df4dd3a9cb8fd5d5cb482
+      internalID: 925992386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ad29dae8169d462caedf6c224f108c7
+      internalID: -1806222962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84c62885784134b5a9484b7699e3f085
+      internalID: -1464840132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 891eb4f4d3aa645e283b23f89331581b
+      internalID: -646590882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af73a1c008c0f41ae8efb7d72fbf03a6
+      internalID: -436768570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b645dabe329d44389fb85f02e4e6b46
+      internalID: 1218837561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd89c86aac1b344799b0ef4341e9b1d9
+      internalID: 636512696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 641f16607c083403da1ae727603184a0
+      internalID: 1794995646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 638f659910a764d148c21fe690b5e650
+      internalID: -12457022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9675e502de4a84fda952d396eb320604
+      internalID: -1212612636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df161dafe1b3446bcb8836c6a6f4000b
+      internalID: 675557777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e42b2d0a06a354b828e89ea472870701
+      internalID: 152295755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a63ae6b4504b04dbe9fed6fb3cfffdf7
+      internalID: -866103902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fb5c0775a4654974a5a032c7c07646b
+      internalID: -1173196275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58fe4a8300e7a44c5b88120095d52082
+      internalID: -768294847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea917c27fb7384c048db827c6cce8dd8
+      internalID: -1410068645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40f65d299374d4a6a885ca7074244c7f
+      internalID: -1829632896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 262666dc1557d44ee8a4a2c712aa7603
+      internalID: -1416966516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1a3aa6a6274c488dadd4424893608af
+      internalID: -1007826320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fbff01f56fdf4ba796dd703d284df6f
+      internalID: -1758803255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aea817720c6784fd18dd6005f8c7f948
+      internalID: 78120688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c18a45a24a04e425e9e2c49748517e59
+      internalID: -586386246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13f8bf6378cfc4bdfb34aa49c5173841
+      internalID: -501334027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9364f78c39e1a4d4da90a5e73f4cddab
+      internalID: -943949884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e688418df7c17444caca14312a62b6e9
+      internalID: -978862201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4373440c96cb41459663b3bd6868904
+      internalID: 992440663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f05021359f7bb4579bdfc9eaee50073c
+      internalID: 356443425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1e63717a757f48c3abdb3227a91df22
+      internalID: -756012013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1959f5945544a40b6a90f9c641dfc7bc
+      internalID: -230127646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 067fd73ebc6af46c5ac2413856f5c2cd
+      internalID: -676412953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d13de111871cc49358aeeb8d15f64234
+      internalID: 337114553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae9818306dff14d9aba23f1f3aaf970e
+      internalID: 1025030693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 669b0e56111184b64b5dae20c30ef1e8
+      internalID: 1020686567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e41967c4ccc6436290a5f11b5aadecc
+      internalID: 1220012504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cc53bf29fe46473fa98c8065722ac0c
+      internalID: -1450480351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a111d312e54b4ec1b993512d41b5c0f
+      internalID: -1357150204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38a27991cdf014275b5ffbec74be0de3
+      internalID: 1592505157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d86491b252ff4bcca3a59f879523fb3
+      internalID: 1359725875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e570eea693dfa4883ae8443416c4424c
+      internalID: 1918024945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 047cc4ed7dc4e4a2186db47838afab40
+      internalID: -676840671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b47e0b1783cfb47908e96df6d89f0a95
+      internalID: -1752090750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pumpkin_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77750683797ed4beebf2686e2d56d861
+      internalID: 2092322936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 55adbcae6aa3d4aac93686145c0e7e67
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pumpkin_block_0_0: 1020686567
+      pumpkin_block_1_0: 1220012504
+      pumpkin_block_2_0: -1450480351
+      pumpkin_block_3_0: -1357150204
+      pumpkin_die_0_0: -1752090750
+      pumpkin_die_0_1: 2092322936
+      pumpkin_hurt_0_0: 1592505157
+      pumpkin_hurt_1_0: 1359725875
+      pumpkin_hurt_2_0: 1918024945
+      pumpkin_hurt_3_0: -676840671
+      pumpkin_sword_0_0: -1829632896
+      pumpkin_sword_0_1: -1416966516
+      pumpkin_sword_0_2: -1007826320
+      pumpkin_sword_0_3: -1758803255
+      pumpkin_sword_1_0: 78120688
+      pumpkin_sword_1_1: -586386246
+      pumpkin_sword_1_2: -501334027
+      pumpkin_sword_1_3: -943949884
+      pumpkin_sword_2_0: -978862201
+      pumpkin_sword_2_1: 992440663
+      pumpkin_sword_2_2: 356443425
+      pumpkin_sword_2_3: -756012013
+      pumpkin_sword_3_0: -230127646
+      pumpkin_sword_3_1: -676412953
+      pumpkin_sword_3_2: 337114553
+      pumpkin_sword_3_3: 1025030693
+      pumpkin_walk_0_0: 1237570924
+      pumpkin_walk_0_1: 809125725
+      pumpkin_walk_0_2: -761566966
+      pumpkin_walk_0_3: 1938055982
+      pumpkin_walk_0_4: 576176327
+      pumpkin_walk_0_5: -2097402390
+      pumpkin_walk_0_6: 939560791
+      pumpkin_walk_0_7: -1138596756
+      pumpkin_walk_1_0: 907590101
+      pumpkin_walk_1_1: 1576668874
+      pumpkin_walk_1_2: 1163494927
+      pumpkin_walk_1_3: -516739791
+      pumpkin_walk_1_4: 1732483133
+      pumpkin_walk_1_5: 678106333
+      pumpkin_walk_1_6: -1250643294
+      pumpkin_walk_1_7: 1144050491
+      pumpkin_walk_2_0: 925992386
+      pumpkin_walk_2_1: -1806222962
+      pumpkin_walk_2_2: -1464840132
+      pumpkin_walk_2_3: -646590882
+      pumpkin_walk_2_4: -436768570
+      pumpkin_walk_2_5: 1218837561
+      pumpkin_walk_2_6: 636512696
+      pumpkin_walk_2_7: 1794995646
+      pumpkin_walk_3_0: -12457022
+      pumpkin_walk_3_1: -1212612636
+      pumpkin_walk_3_2: 675557777
+      pumpkin_walk_3_3: 152295755
+      pumpkin_walk_3_4: -866103902
+      pumpkin_walk_3_5: -1173196275
+      pumpkin_walk_3_6: -768294847
+      pumpkin_walk_3_7: -1410068645
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

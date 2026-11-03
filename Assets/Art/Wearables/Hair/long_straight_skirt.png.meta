@@ -1,0 +1,2186 @@
+fileFormatVersion: 2
+guid: 75e096772aa3e431795ff69576df89e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4521464992643019831
+    second: long_straight_skirt_0
+  - first:
+      213: -8143981140098867510
+    second: long_straight_skirt_1
+  - first:
+      213: -4768743836150486872
+    second: long_straight_skirt_2
+  - first:
+      213: -2809164215137061715
+    second: long_straight_skirt_3
+  - first:
+      213: 7628178790042610437
+    second: long_straight_skirt_4
+  - first:
+      213: 8656641514413236134
+    second: long_straight_skirt_5
+  - first:
+      213: 8198239199153273736
+    second: long_straight_skirt_6
+  - first:
+      213: 5941856000945927025
+    second: long_straight_skirt_7
+  - first:
+      213: 2801140213693285537
+    second: long_straight_skirt_8
+  - first:
+      213: 8196084729926243700
+    second: long_straight_skirt_9
+  - first:
+      213: -1118601431690028320
+    second: long_straight_skirt_10
+  - first:
+      213: -8489550717408082454
+    second: long_straight_skirt_11
+  - first:
+      213: 6691248412222821943
+    second: long_straight_skirt_12
+  - first:
+      213: -7408453224446275456
+    second: long_straight_skirt_13
+  - first:
+      213: 1471359273924758239
+    second: long_straight_skirt_14
+  - first:
+      213: 8566101695455081720
+    second: long_straight_skirt_15
+  - first:
+      213: -8921792169734036730
+    second: long_straight_skirt_16
+  - first:
+      213: 3616738612075734026
+    second: long_straight_skirt_17
+  - first:
+      213: -1139954714792023951
+    second: long_straight_skirt_18
+  - first:
+      213: 4438891034941080963
+    second: long_straight_skirt_19
+  - first:
+      213: -4657327770754669312
+    second: long_straight_skirt_20
+  - first:
+      213: 1984448285198159856
+    second: long_straight_skirt_21
+  - first:
+      213: -2166227674269599448
+    second: long_straight_skirt_22
+  - first:
+      213: 8555082463526403917
+    second: long_straight_skirt_23
+  - first:
+      213: -8486540912381443488
+    second: long_straight_skirt_24
+  - first:
+      213: -216233606447851551
+    second: long_straight_skirt_25
+  - first:
+      213: -8284835095796235113
+    second: long_straight_skirt_26
+  - first:
+      213: 8194855309312714571
+    second: long_straight_skirt_27
+  - first:
+      213: 239330128350721967
+    second: long_straight_skirt_28
+  - first:
+      213: 5407180380351442376
+    second: long_straight_skirt_29
+  - first:
+      213: -1499184601866210706
+    second: long_straight_skirt_30
+  - first:
+      213: 842676709033397958
+    second: long_straight_skirt_31
+  - first:
+      213: -8032561928127053500
+    second: long_straight_skirt_32
+  - first:
+      213: 930428520771047523
+    second: long_straight_skirt_33
+  - first:
+      213: 2283702024608691171
+    second: long_straight_skirt_34
+  - first:
+      213: 5636645960090969111
+    second: long_straight_skirt_35
+  - first:
+      213: 1566804421198712920
+    second: long_straight_skirt_36
+  - first:
+      213: -770496812628206143
+    second: long_straight_skirt_37
+  - first:
+      213: 6481563851102190647
+    second: long_straight_skirt_38
+  - first:
+      213: 1861370707660577888
+    second: long_straight_skirt_39
+  - first:
+      213: 1010143386722873519
+    second: long_straight_skirt_40
+  - first:
+      213: 6730582099958634659
+    second: long_straight_skirt_41
+  - first:
+      213: 377522754858874743
+    second: long_straight_skirt_42
+  - first:
+      213: -6471393170035714223
+    second: long_straight_skirt_43
+  - first:
+      213: -784244681886623563
+    second: long_straight_skirt_44
+  - first:
+      213: -3380724218852358095
+    second: long_straight_skirt_45
+  - first:
+      213: -2285609657082499026
+    second: long_straight_skirt_46
+  - first:
+      213: 9014179379233921158
+    second: long_straight_skirt_47
+  - first:
+      213: -3671668124667545332
+    second: long_straight_skirt_48
+  - first:
+      213: 5489726873444769009
+    second: long_straight_skirt_49
+  - first:
+      213: -7263321231813566611
+    second: long_straight_skirt_50
+  - first:
+      213: -1191734900795227468
+    second: long_straight_skirt_51
+  - first:
+      213: 5888049669281162527
+    second: long_straight_skirt_52
+  - first:
+      213: 7880504242121195725
+    second: long_straight_skirt_53
+  - first:
+      213: -8034676356484652922
+    second: long_straight_skirt_54
+  - first:
+      213: 5861662799235408553
+    second: long_straight_skirt_55
+  - first:
+      213: -2994990298454731078
+    second: long_straight_skirt_56
+  - first:
+      213: 4215195652572947911
+    second: long_straight_skirt_57
+  - first:
+      213: -8158354595453972423
+    second: long_straight_skirt_58
+  - first:
+      213: 7827119872895677075
+    second: long_straight_skirt_59
+  - first:
+      213: -633325254590816528
+    second: long_straight_skirt_60
+  - first:
+      213: -2490532186076828121
+    second: long_straight_skirt_61
+  - first:
+      213: 5324781136189070893
+    second: long_straight_skirt_62
+  - first:
+      213: 324808543930947718
+    second: long_straight_skirt_63
+  - first:
+      213: 8567761264032485402
+    second: long_straight_skirt_64
+  - first:
+      213: -5994836336441187601
+    second: long_straight_skirt_65
+  - first:
+      213: -3841688659008201602
+    second: long_straight_skirt_66
+  - first:
+      213: 9083854752703814517
+    second: long_straight_skirt_67
+  - first:
+      213: -750629086826761367
+    second: long_straight_skirt_68
+  - first:
+      213: -1561913798197690961
+    second: long_straight_skirt_69
+  - first:
+      213: -3532360465005758071
+    second: long_straight_skirt_70
+  - first:
+      213: 2962267319175630009
+    second: long_straight_skirt_71
+  - first:
+      213: 3556431520771875874
+    second: long_straight_skirt_72
+  - first:
+      213: -9094479155481336120
+    second: long_straight_skirt_73
+  - first:
+      213: 823016224411561023
+    second: long_straight_skirt_74
+  - first:
+      213: 2473428448358887247
+    second: long_straight_skirt_75
+  - first:
+      213: 4819441532118392991
+    second: long_straight_skirt_76
+  - first:
+      213: -3268564940425439209
+    second: long_straight_skirt_77
+  - first:
+      213: 6747913073251521928
+    second: long_straight_skirt_78
+  - first:
+      213: 2381404409007326153
+    second: long_straight_skirt_79
+  - first:
+      213: -1702330687313192096
+    second: long_straight_skirt_80
+  - first:
+      213: 9020696618411039217
+    second: long_straight_skirt_81
+  - first:
+      213: 6121501693712463665
+    second: long_straight_skirt_82
+  - first:
+      213: -2132784163203581863
+    second: long_straight_skirt_83
+  - first:
+      213: -6099962893219445181
+    second: long_straight_skirt_84
+  - first:
+      213: 8382936978718346177
+    second: long_straight_skirt_85
+  - first:
+      213: 227928184605717156
+    second: long_straight_skirt_86
+  - first:
+      213: -8793626599039318200
+    second: long_straight_skirt_87
+  - first:
+      213: -5812233356010113818
+    second: long_straight_skirt_88
+  - first:
+      213: -5032922448366216103
+    second: long_straight_skirt_89
+  - first:
+      213: -6972669979314591056
+    second: long_straight_skirt_90
+  - first:
+      213: 3809011484876073699
+    second: long_straight_skirt_91
+  - first:
+      213: -8329425955634149850
+    second: long_straight_skirt_92
+  - first:
+      213: 8047174055946665818
+    second: long_straight_skirt_93
+  - first:
+      213: 5543916938271959361
+    second: long_straight_skirt_94
+  - first:
+      213: 4814925946124010526
+    second: long_straight_skirt_95
+  - first:
+      213: -6905514295300420950
+    second: long_straight_skirt_96
+  - first:
+      213: 68610617332851632
+    second: long_straight_skirt_97
+  - first:
+      213: -3428480068231744662
+    second: long_straight_skirt_98
+  - first:
+      213: 440438634413623652
+    second: long_straight_skirt_99
+  - first:
+      213: -7494163665912356293
+    second: long_straight_skirt_100
+  - first:
+      213: -8374213097375765071
+    second: long_straight_skirt_101
+  - first:
+      213: 8399278687189166968
+    second: long_straight_skirt_102
+  - first:
+      213: 3931821630765212570
+    second: long_straight_skirt_103
+  - first:
+      213: -4105295343100058965
+    second: long_straight_skirt_104
+  - first:
+      213: 7716066284801350779
+    second: long_straight_skirt_105
+  - first:
+      213: -4143403121226089358
+    second: long_straight_skirt_106
+  - first:
+      213: 8142967415196727945
+    second: long_straight_skirt_107
+  - first:
+      213: 4099641917525245461
+    second: long_straight_skirt_108
+  - first:
+      213: -7508451764353669775
+    second: long_straight_skirt_109
+  - first:
+      213: 5223032005792785718
+    second: long_straight_skirt_110
+  - first:
+      213: 6557785052451808807
+    second: long_straight_skirt_111
+  - first:
+      213: -3287268345971249291
+    second: long_straight_skirt_112
+  - first:
+      213: -3442364676398081472
+    second: long_straight_skirt_113
+  - first:
+      213: -9106145146097213614
+    second: long_straight_skirt_114
+  - first:
+      213: -3621105959395181022
+    second: long_straight_skirt_115
+  - first:
+      213: -714647312187146568
+    second: long_straight_skirt_116
+  - first:
+      213: -305284997784310515
+    second: long_straight_skirt_117
+  - first:
+      213: -552614709440898163
+    second: long_straight_skirt_118
+  - first:
+      213: 7827019901908682287
+    second: long_straight_skirt_119
+  - first:
+      213: -3279051047517016572
+    second: long_straight_skirt_120
+  - first:
+      213: -7561894818402142742
+    second: long_straight_skirt_121
+  - first:
+      213: 8493836801308060734
+    second: long_straight_skirt_122
+  - first:
+      213: 3648866555041172548
+    second: long_straight_skirt_123
+  - first:
+      213: -2751553139866654583
+    second: long_straight_skirt_124
+  - first:
+      213: 3517852788987770983
+    second: long_straight_skirt_125
+  - first:
+      213: -7566858401112798008
+    second: long_straight_skirt_126
+  - first:
+      213: 7031290746437962635
+    second: long_straight_skirt_127
+  - first:
+      213: -7268103101241186917
+    second: long_straight_skirt_128
+  - first:
+      213: -2360125489168375596
+    second: long_straight_skirt_129
+  - first:
+      213: -4910449367854283394
+    second: long_straight_skirt_130
+  - first:
+      213: 641707462186956259
+    second: long_straight_skirt_131
+  - first:
+      213: 5369004668808958061
+    second: long_straight_skirt_132
+  - first:
+      213: -8191417151803656842
+    second: long_straight_skirt_133
+  - first:
+      213: -5253364937934754850
+    second: long_straight_skirt_134
+  - first:
+      213: -8741077591032113663
+    second: long_straight_skirt_135
+  - first:
+      213: 4777579206917394558
+    second: long_straight_skirt_136
+  - first:
+      213: -3568983892387650695
+    second: long_straight_skirt_137
+  - first:
+      213: -6595678090614000469
+    second: long_straight_skirt_138
+  - first:
+      213: 1122055513368287045
+    second: long_straight_skirt_139
+  - first:
+      213: -2396272073763481020
+    second: long_straight_skirt_140
+  - first:
+      213: -942725327301467244
+    second: long_straight_skirt_141
+  - first:
+      213: -790070179816445255
+    second: long_straight_skirt_142
+  - first:
+      213: -9198993551170779458
+    second: long_straight_skirt_143
+  - first:
+      213: -305911691630531009
+    second: long_straight_skirt_144
+  - first:
+      213: 4379233101354329495
+    second: long_straight_skirt_145
+  - first:
+      213: 1065523097078283811
+    second: long_straight_skirt_146
+  - first:
+      213: 9054162549574255262
+    second: long_straight_skirt_147
+  - first:
+      213: -725213226079288333
+    second: long_straight_skirt_148
+  - first:
+      213: -758698485789253444
+    second: long_straight_skirt_149
+  - first:
+      213: -1956071193494487549
+    second: long_straight_skirt_150
+  - first:
+      213: 5832501011863778988
+    second: long_straight_skirt_151
+  - first:
+      213: -7863706020460023358
+    second: long_straight_skirt_152
+  - first:
+      213: -357222543521810818
+    second: long_straight_skirt_153
+  - first:
+      213: 1451433558396204985
+    second: long_straight_skirt_154
+  - first:
+      213: 6415550891434015221
+    second: long_straight_skirt_155
+  - first:
+      213: -1763694185113340257
+    second: long_straight_skirt_156
+  - first:
+      213: -5822928710969867684
+    second: long_straight_skirt_157
+  - first:
+      213: -2092630683541199831
+    second: long_straight_skirt_158
+  - first:
+      213: 9096794714372408771
+    second: long_straight_skirt_159
+  - first:
+      213: 9175381036704560189
+    second: long_straight_skirt_160
+  - first:
+      213: 3985996035300155548
+    second: long_straight_skirt_161
+  - first:
+      213: -1287083231166285248
+    second: long_straight_skirt_162
+  - first:
+      213: 8149579299839132803
+    second: long_straight_skirt_163
+  - first:
+      213: -939745324718500796
+    second: long_straight_skirt_164
+  - first:
+      213: 3614133921443601025
+    second: long_straight_skirt_165
+  - first:
+      213: 8889822970295301572
+    second: long_straight_skirt_166
+  - first:
+      213: -8434843161178129824
+    second: long_straight_skirt_167
+  - first:
+      213: 124180243864823962
+    second: long_straight_skirt_168
+  - first:
+      213: -9108891145109006572
+    second: long_straight_skirt_169
+  - first:
+      213: -7408715937174000302
+    second: long_straight_skirt_170
+  - first:
+      213: -5185296576604369198
+    second: long_straight_skirt_171
+  - first:
+      213: 1103129285534746537
+    second: long_straight_skirt_172
+  - first:
+      213: 2130358095551778641
+    second: long_straight_skirt_173
+  - first:
+      213: 7778124507123371519
+    second: long_straight_skirt_174
+  - first:
+      213: 5469007950467764860
+    second: long_straight_skirt_175
+  - first:
+      213: -9074800916548870099
+    second: long_straight_skirt_176
+  - first:
+      213: -4206184265760653605
+    second: long_straight_skirt_177
+  - first:
+      213: -6469455493096881001
+    second: long_straight_skirt_178
+  - first:
+      213: 7256066314829801240
+    second: long_straight_skirt_179
+  - first:
+      213: -557858918860109565
+    second: long_straight_skirt_180
+  - first:
+      213: 8036993137239686838
+    second: long_straight_skirt_181
+  - first:
+      213: -1097111763252907533
+    second: long_straight_skirt_182
+  - first:
+      213: -4688242076485803189
+    second: long_straight_skirt_183
+  - first:
+      213: -905446130027759342
+    second: long_straight_skirt_184
+  - first:
+      213: 8051193181418326715
+    second: long_straight_skirt_185
+  - first:
+      213: -777465424933362450
+    second: long_straight_skirt_186
+  - first:
+      213: -6991364774421271355
+    second: long_straight_skirt_187
+  - first:
+      213: 7878695334768616308
+    second: long_straight_skirt_188
+  - first:
+      213: -385187762378667244
+    second: long_straight_skirt_189
+  - first:
+      213: -175198770521143255
+    second: long_straight_skirt_190
+  - first:
+      213: 6922816601124614738
+    second: long_straight_skirt_191
+  - first:
+      213: 6636439674607110680
+    second: long_straight_skirt_192
+  - first:
+      213: -2838759744772143783
+    second: long_straight_skirt_193
+  - first:
+      213: 3777025295194353193
+    second: long_straight_skirt_194
+  - first:
+      213: 4898115356243775480
+    second: long_straight_skirt_195
+  - first:
+      213: -3993777703287993436
+    second: long_straight_skirt_196
+  - first:
+      213: -4117522034350492477
+    second: long_straight_skirt_197
+  - first:
+      213: 810115602161608629
+    second: long_straight_skirt_198
+  - first:
+      213: 7187110252061471654
+    second: long_straight_skirt_199
+  - first:
+      213: 759328306954403212
+    second: long_straight_skirt_200
+  - first:
+      213: 8223205752792806789
+    second: long_straight_skirt_201
+  - first:
+      213: -7717094829901503200
+    second: long_straight_skirt_202
+  - first:
+      213: 5990004515485906227
+    second: long_straight_skirt_203
+  - first:
+      213: 3506569547529699549
+    second: long_straight_skirt_204
+  - first:
+      213: -3884051058432164666
+    second: long_straight_skirt_205
+  - first:
+      213: 5146418091004975018
+    second: long_straight_skirt_206
+  - first:
+      213: -2492058791852748478
+    second: long_straight_skirt_207
+  - first:
+      213: 1378469266570418960
+    second: long_straight_skirt_208
+  - first:
+      213: 8860901483184218311
+    second: long_straight_skirt_209
+  - first:
+      213: 8089095670438538294
+    second: long_straight_skirt_210
+  - first:
+      213: -2902239361987783485
+    second: long_straight_skirt_211
+  - first:
+      213: -8440052589297898828
+    second: long_straight_skirt_212
+  - first:
+      213: -8203267885599322020
+    second: long_straight_skirt_213
+  - first:
+      213: -7423615698085182775
+    second: long_straight_skirt_214
+  - first:
+      213: 9082027659587629697
+    second: long_straight_skirt_215
+  - first:
+      213: 1161968015566606336
+    second: long_straight_skirt_216
+  - first:
+      213: 6768059800987289914
+    second: long_straight_skirt_217
+  - first:
+      213: 6877853258626722739
+    second: long_straight_skirt_218
+  - first:
+      213: 8970189159590574999
+    second: long_straight_skirt_219
+  - first:
+      213: 8874208971541952623
+    second: long_straight_skirt_220
+  - first:
+      213: 7037067474012567988
+    second: long_straight_skirt_221
+  - first:
+      213: 2664136847876624806
+    second: long_straight_skirt_222
+  - first:
+      213: -5915747654492094427
+    second: long_straight_skirt_223
+  - first:
+      213: 2953304541225887556
+    second: long_straight_skirt_224
+  - first:
+      213: 3885021349790169207
+    second: long_straight_skirt_225
+  - first:
+      213: 1329281441781500497
+    second: long_straight_skirt_226
+  - first:
+      213: 9176610451833012808
+    second: long_straight_skirt_227
+  - first:
+      213: -9021644122363417720
+    second: long_straight_skirt_228
+  - first:
+      213: -8343326855558310930
+    second: long_straight_skirt_229
+  - first:
+      213: -8392917373996203394
+    second: long_straight_skirt_230
+  - first:
+      213: -6508439203487576354
+    second: long_straight_skirt_231
+  - first:
+      213: -60243363042131154
+    second: long_straight_skirt_232
+  - first:
+      213: 5133202636510312187
+    second: long_straight_skirt_233
+  - first:
+      213: 5472981000292890474
+    second: long_straight_skirt_234
+  - first:
+      213: -7885727470971074439
+    second: long_straight_skirt_235
+  - first:
+      213: -8213306475878063706
+    second: long_straight_skirt_236
+  - first:
+      213: 6693972323782393114
+    second: long_straight_skirt_237
+  - first:
+      213: 3289481784237031308
+    second: long_straight_skirt_238
+  - first:
+      213: -5893483466417708272
+    second: long_straight_skirt_239
+  - first:
+      213: 8547851690730859205
+    second: long_straight_skirt_240
+  - first:
+      213: 977880403639890061
+    second: long_straight_skirt_241
+  - first:
+      213: 5655314122870524890
+    second: long_straight_skirt_242
+  - first:
+      213: 1499515834644703804
+    second: long_straight_skirt_243
+  - first:
+      213: -4735570888243105426
+    second: long_straight_skirt_244
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b8c874ce166a4008b3e6addcd455e21
+      internalID: -1224255179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f888fd01718ef4ccca1e353fca356cea
+      internalID: 2024899300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b2357d1a49ab4122aaa2a220b8ccab2
+      internalID: 363399023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c78df4f29f01483e8daacee58dd15d1
+      internalID: -1946320070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38a3b1d6e71da4f9b9fe0fe2d6101e2a
+      internalID: -95663253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 901107863e386464682c77f6c2272b0d
+      internalID: 785510036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e181e55c1545749afbd83ccc0160cbf3
+      internalID: 2046680276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 984ecef8736ae45eabdbf912391733da
+      internalID: -1630225933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89d63527d12b24cebae617d7c86fca35
+      internalID: -1139634354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92d085b261e124bf8b4eac410e98baca
+      internalID: -500550029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c66dea33797c24055a0aaefdb0704189
+      internalID: 1895587913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0649a073288084dad850537dad33b17b
+      internalID: 1185907025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e29a9cd6b265a468180ea0fc67a5739e
+      internalID: -508619506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab48935c544d74aedb0ed25e2490eea9
+      internalID: -718788804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99e7b8cb9c0e04f6eae9ad371572549b
+      internalID: -149418661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b06bf3196688e4529b57fe3d2cc0721e
+      internalID: 505430974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a5727dc14e2e4a97a1259b7f217083c
+      internalID: 716815610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6055e2d4018e543f6ba61ef78ae422c7
+      internalID: -1100176360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d11036ace0f5e4664b12bbdada292d92
+      internalID: -2000398690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a7330012458a4d52b49abe7e709ff94
+      internalID: 1078400169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57dd95774c3c4416e8c2b322f5006ee0
+      internalID: -1271149844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f5ad162bc74b49969bbc4f63ff6267c
+      internalID: 727630707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b2d3aa6f16e742e1a8d684eb43758cb
+      internalID: -1835476676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c214a09aeba5249349138dcb7cec30af
+      internalID: 662070385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e374c3aea2fb848eb8e21f9596076aca
+      internalID: 2016107458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cf6cf4432dda4bd78bd95573e4b2a21
+      internalID: -243701210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 305088f20b0b3467c975b36c4fa22ec5
+      internalID: -887974209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad0aafb7d9adf4f3da473c79a64c5d49
+      internalID: 1685636092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b11730537f834d1c96986500194ee6c
+      internalID: -979870710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 376f50c7f83fb4ec1a0232bebc71774f
+      internalID: 1243647182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2fe25c3dcc7249e5af46f35377728a1
+      internalID: 1539306315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bff1f1dfac8e74b509ceada5d3800418
+      internalID: 1242642768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f656a5e51c37144eca80fd5562564a53
+      internalID: 1648755448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a38207f72a14c43f595997a4b3dd456b
+      internalID: 254975610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f377d5f68bdb744e2ab407be60aafc91
+      internalID: 1274840911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d040d26c13744a80837333ecafa943b
+      internalID: -2112871635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e734fe5863d8c4f4492899362d3db378
+      internalID: 823651942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac8c90e956cf6415cb47ca7d86a4f146
+      internalID: -1655780365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8332dbe05467a4aa186068c68c4df738
+      internalID: -1537523632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3967f844e54604e85bb0b55e9217a5b8
+      internalID: -49109751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d88b6cc29f7b74b39ab28e197a37aa7c
+      internalID: 1594937154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9645164d742a842f4b29aa266e28e5ea
+      internalID: 963301024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e8322d23c64144b79de972708e8a4d9
+      internalID: -2052163123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23ed054cb67184ba0b6051ab7fdbb449
+      internalID: 816452558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14d69da659b4449a49aec89c976e559f
+      internalID: 923123589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b17f337967834890a2290be72a17bb5
+      internalID: -602794148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d425046af4f594a569dccc6844c8c383
+      internalID: 559468380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24a37aa24e80644bc971825445e2e04f
+      internalID: 2085726374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a07d9bce7443e41e6b26fff6153ac348
+      internalID: -756222694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4b2435da5c4f48319ca8c6f3e4d7c31
+      internalID: -270627609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef15253ff2bfd4be3a344fdf94efe35c
+      internalID: 974538583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 728ecb4a5c72d41a596192bbd13889a3
+      internalID: 1600687370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0413ae7ec2054cd88c5c9bec8138d3b
+      internalID: 1428204449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c23e2169285ae4f7b93c2e96c51e6bee
+      internalID: 977875141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4f6237e6eacb4d5ca7e50dc514cc3ee
+      internalID: 1040854617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c78fda112bdb4bab83d3e3563190dfa
+      internalID: 723876632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fbdf07cbb7f14504a031ae7db37d566
+      internalID: 615479350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_skirt_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4470ff9e14ce4b868d26111671402bc
+      internalID: -1002372257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 50d59e7f19cde424b8106dbc6f1bb1ef
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      long_straight_skirt_block_0_0: -756222694
+      long_straight_skirt_block_1_0: -270627609
+      long_straight_skirt_block_2_0: 974538583
+      long_straight_skirt_block_3_0: 1600687370
+      long_straight_skirt_die_0_0: 615479350
+      long_straight_skirt_die_0_1: -1002372257
+      long_straight_skirt_hurt_0_0: 1428204449
+      long_straight_skirt_hurt_1_0: 977875141
+      long_straight_skirt_hurt_2_0: 1040854617
+      long_straight_skirt_hurt_3_0: 723876632
+      long_straight_skirt_sword_0_0: 1648755448
+      long_straight_skirt_sword_0_1: 254975610
+      long_straight_skirt_sword_0_2: 1274840911
+      long_straight_skirt_sword_0_3: -2112871635
+      long_straight_skirt_sword_1_0: 823651942
+      long_straight_skirt_sword_1_1: -1655780365
+      long_straight_skirt_sword_1_2: -1537523632
+      long_straight_skirt_sword_1_3: -49109751
+      long_straight_skirt_sword_2_0: 1594937154
+      long_straight_skirt_sword_2_1: 963301024
+      long_straight_skirt_sword_2_2: -2052163123
+      long_straight_skirt_sword_2_3: 816452558
+      long_straight_skirt_sword_3_0: 923123589
+      long_straight_skirt_sword_3_1: -602794148
+      long_straight_skirt_sword_3_2: 559468380
+      long_straight_skirt_sword_3_3: 2085726374
+      long_straight_skirt_walk_0_0: -1224255179
+      long_straight_skirt_walk_0_1: 2024899300
+      long_straight_skirt_walk_0_2: 363399023
+      long_straight_skirt_walk_0_3: -1946320070
+      long_straight_skirt_walk_0_4: -95663253
+      long_straight_skirt_walk_0_5: 785510036
+      long_straight_skirt_walk_0_6: 2046680276
+      long_straight_skirt_walk_0_7: -1630225933
+      long_straight_skirt_walk_1_0: -1139634354
+      long_straight_skirt_walk_1_1: -500550029
+      long_straight_skirt_walk_1_2: 1895587913
+      long_straight_skirt_walk_1_3: 1185907025
+      long_straight_skirt_walk_1_4: -508619506
+      long_straight_skirt_walk_1_5: -718788804
+      long_straight_skirt_walk_1_6: -149418661
+      long_straight_skirt_walk_1_7: 505430974
+      long_straight_skirt_walk_2_0: 716815610
+      long_straight_skirt_walk_2_1: -1100176360
+      long_straight_skirt_walk_2_2: -2000398690
+      long_straight_skirt_walk_2_3: 1078400169
+      long_straight_skirt_walk_2_4: -1271149844
+      long_straight_skirt_walk_2_5: 727630707
+      long_straight_skirt_walk_2_6: -1835476676
+      long_straight_skirt_walk_2_7: 662070385
+      long_straight_skirt_walk_3_0: 2016107458
+      long_straight_skirt_walk_3_1: -243701210
+      long_straight_skirt_walk_3_2: -887974209
+      long_straight_skirt_walk_3_3: 1685636092
+      long_straight_skirt_walk_3_4: -979870710
+      long_straight_skirt_walk_3_5: 1243647182
+      long_straight_skirt_walk_3_6: 1539306315
+      long_straight_skirt_walk_3_7: 1242642768
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

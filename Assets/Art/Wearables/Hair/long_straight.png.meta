@@ -1,0 +1,2186 @@
+fileFormatVersion: 2
+guid: 79ac4a186332a4c08bc631205082e85d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -310761702517001240
+    second: long_straight_0
+  - first:
+      213: 7546590560353951813
+    second: long_straight_1
+  - first:
+      213: 6503689713477357470
+    second: long_straight_2
+  - first:
+      213: -2464002008397362761
+    second: long_straight_3
+  - first:
+      213: 2096135060716639846
+    second: long_straight_4
+  - first:
+      213: -3876261486671495295
+    second: long_straight_5
+  - first:
+      213: -5144240388370980380
+    second: long_straight_6
+  - first:
+      213: 4367731983692043867
+    second: long_straight_7
+  - first:
+      213: 2048231788926536009
+    second: long_straight_8
+  - first:
+      213: 1779982694761692071
+    second: long_straight_9
+  - first:
+      213: -6018647201592640635
+    second: long_straight_10
+  - first:
+      213: -5058572855762819656
+    second: long_straight_11
+  - first:
+      213: -2461237650064442142
+    second: long_straight_12
+  - first:
+      213: -3925085804822547824
+    second: long_straight_13
+  - first:
+      213: 6405473993655910877
+    second: long_straight_14
+  - first:
+      213: -6416543503282354089
+    second: long_straight_15
+  - first:
+      213: -8907578286505544239
+    second: long_straight_16
+  - first:
+      213: 542877286023699055
+    second: long_straight_17
+  - first:
+      213: -3146848007790725012
+    second: long_straight_18
+  - first:
+      213: -198352714606742281
+    second: long_straight_19
+  - first:
+      213: 4874749542821798866
+    second: long_straight_20
+  - first:
+      213: -1003637370283908782
+    second: long_straight_21
+  - first:
+      213: 1338648729894241273
+    second: long_straight_22
+  - first:
+      213: 6818320819420977126
+    second: long_straight_23
+  - first:
+      213: -6519880135776466613
+    second: long_straight_24
+  - first:
+      213: -5476952380064505356
+    second: long_straight_25
+  - first:
+      213: -5805278055184664183
+    second: long_straight_26
+  - first:
+      213: 4567530291357628459
+    second: long_straight_27
+  - first:
+      213: 23223496046610164
+    second: long_straight_28
+  - first:
+      213: 4089836477621273091
+    second: long_straight_29
+  - first:
+      213: 4985162122271583667
+    second: long_straight_30
+  - first:
+      213: -8119519103085764244
+    second: long_straight_31
+  - first:
+      213: -7112536408823158680
+    second: long_straight_32
+  - first:
+      213: 3393981517373481713
+    second: long_straight_33
+  - first:
+      213: -8709014117428714753
+    second: long_straight_34
+  - first:
+      213: -1735677040195567958
+    second: long_straight_35
+  - first:
+      213: -3485347755099078891
+    second: long_straight_36
+  - first:
+      213: -5679283139438031226
+    second: long_straight_37
+  - first:
+      213: -6698257221490109467
+    second: long_straight_38
+  - first:
+      213: -6548905939815591753
+    second: long_straight_39
+  - first:
+      213: -1050307634795024437
+    second: long_straight_40
+  - first:
+      213: -8902999279554574723
+    second: long_straight_41
+  - first:
+      213: -6758332560743159564
+    second: long_straight_42
+  - first:
+      213: 1221825580309506279
+    second: long_straight_43
+  - first:
+      213: -1488425898088479498
+    second: long_straight_44
+  - first:
+      213: -1517997461237318566
+    second: long_straight_45
+  - first:
+      213: -2659824653919749321
+    second: long_straight_46
+  - first:
+      213: 4425828712350620405
+    second: long_straight_47
+  - first:
+      213: -2145731507044112734
+    second: long_straight_48
+  - first:
+      213: 5631425782753675125
+    second: long_straight_49
+  - first:
+      213: 5058498890295458830
+    second: long_straight_50
+  - first:
+      213: 2655037344967327862
+    second: long_straight_51
+  - first:
+      213: 1175618805766642637
+    second: long_straight_52
+  - first:
+      213: 2546708126759414981
+    second: long_straight_53
+  - first:
+      213: -7624929768332356457
+    second: long_straight_54
+  - first:
+      213: -4334349561951739778
+    second: long_straight_55
+  - first:
+      213: -7412137162848842622
+    second: long_straight_56
+  - first:
+      213: 8981742421804605732
+    second: long_straight_57
+  - first:
+      213: -8073507418929372864
+    second: long_straight_58
+  - first:
+      213: 8589485921106133441
+    second: long_straight_59
+  - first:
+      213: 9183263023384907860
+    second: long_straight_60
+  - first:
+      213: 43194442709175863
+    second: long_straight_61
+  - first:
+      213: -6007818711490864437
+    second: long_straight_62
+  - first:
+      213: 6049841037155981998
+    second: long_straight_63
+  - first:
+      213: 1480662027433930826
+    second: long_straight_64
+  - first:
+      213: -815361592450395912
+    second: long_straight_65
+  - first:
+      213: 1942117899440225946
+    second: long_straight_66
+  - first:
+      213: -7509535075549917797
+    second: long_straight_67
+  - first:
+      213: -7698806595568300096
+    second: long_straight_68
+  - first:
+      213: -6397453772369039749
+    second: long_straight_69
+  - first:
+      213: -610624876583974041
+    second: long_straight_70
+  - first:
+      213: 146317076047381764
+    second: long_straight_71
+  - first:
+      213: 8699420495760752070
+    second: long_straight_72
+  - first:
+      213: 9042357991130600413
+    second: long_straight_73
+  - first:
+      213: -2035135712422192099
+    second: long_straight_74
+  - first:
+      213: -7892651257599971080
+    second: long_straight_75
+  - first:
+      213: 8731513622955546804
+    second: long_straight_76
+  - first:
+      213: -1442040636705799754
+    second: long_straight_77
+  - first:
+      213: -1160033839806219439
+    second: long_straight_78
+  - first:
+      213: -6779204997600061663
+    second: long_straight_79
+  - first:
+      213: -6076659582477490312
+    second: long_straight_80
+  - first:
+      213: 4155867811859443298
+    second: long_straight_81
+  - first:
+      213: 8013777016478754773
+    second: long_straight_82
+  - first:
+      213: 2033771232755561882
+    second: long_straight_83
+  - first:
+      213: 5781496287950276253
+    second: long_straight_84
+  - first:
+      213: -671034340599497500
+    second: long_straight_85
+  - first:
+      213: -8357942276521494940
+    second: long_straight_86
+  - first:
+      213: -4849436880188235359
+    second: long_straight_87
+  - first:
+      213: 5620072396839716743
+    second: long_straight_88
+  - first:
+      213: -2997282393209127173
+    second: long_straight_89
+  - first:
+      213: -4166556296460147897
+    second: long_straight_90
+  - first:
+      213: -4273037359623508209
+    second: long_straight_91
+  - first:
+      213: -2661523918238984315
+    second: long_straight_92
+  - first:
+      213: 1524729093728286638
+    second: long_straight_93
+  - first:
+      213: 3420147686583658655
+    second: long_straight_94
+  - first:
+      213: -2850624436274183909
+    second: long_straight_95
+  - first:
+      213: 7581779854909134563
+    second: long_straight_96
+  - first:
+      213: -8040164796418625326
+    second: long_straight_97
+  - first:
+      213: 3694271865344364906
+    second: long_straight_98
+  - first:
+      213: 791552316300228742
+    second: long_straight_99
+  - first:
+      213: 7028027489331986565
+    second: long_straight_100
+  - first:
+      213: -4107315183697422901
+    second: long_straight_101
+  - first:
+      213: -5564684670540314240
+    second: long_straight_102
+  - first:
+      213: -8583690483821186170
+    second: long_straight_103
+  - first:
+      213: -4369984611652400041
+    second: long_straight_104
+  - first:
+      213: 4845767998677087854
+    second: long_straight_105
+  - first:
+      213: -8304586568730813091
+    second: long_straight_106
+  - first:
+      213: -4340751038359762293
+    second: long_straight_107
+  - first:
+      213: 7869757481766523500
+    second: long_straight_108
+  - first:
+      213: 5914251583089944185
+    second: long_straight_109
+  - first:
+      213: 5441507718079446244
+    second: long_straight_110
+  - first:
+      213: -2954232053299477585
+    second: long_straight_111
+  - first:
+      213: -321669138074920027
+    second: long_straight_112
+  - first:
+      213: -1264651011772258034
+    second: long_straight_113
+  - first:
+      213: 7197656083990481585
+    second: long_straight_114
+  - first:
+      213: -4189969496222311410
+    second: long_straight_115
+  - first:
+      213: 1207658869026617761
+    second: long_straight_116
+  - first:
+      213: 6738979273193758150
+    second: long_straight_117
+  - first:
+      213: -1601245139635409963
+    second: long_straight_118
+  - first:
+      213: 2449975987252546258
+    second: long_straight_119
+  - first:
+      213: 8959029036707120199
+    second: long_straight_120
+  - first:
+      213: 6881770809831900364
+    second: long_straight_121
+  - first:
+      213: -7194890466938445263
+    second: long_straight_122
+  - first:
+      213: -3420792529215456855
+    second: long_straight_123
+  - first:
+      213: -8701028851344384771
+    second: long_straight_124
+  - first:
+      213: -8163066331454311405
+    second: long_straight_125
+  - first:
+      213: 4793947791611013149
+    second: long_straight_126
+  - first:
+      213: 7909555649410950824
+    second: long_straight_127
+  - first:
+      213: -7700325209159240489
+    second: long_straight_128
+  - first:
+      213: 2527230733585643852
+    second: long_straight_129
+  - first:
+      213: -430112393153880489
+    second: long_straight_130
+  - first:
+      213: 1577412184474990949
+    second: long_straight_131
+  - first:
+      213: -5686565211397893296
+    second: long_straight_132
+  - first:
+      213: 4960239618812566554
+    second: long_straight_133
+  - first:
+      213: -8444659603738010833
+    second: long_straight_134
+  - first:
+      213: 2934901073908284094
+    second: long_straight_135
+  - first:
+      213: -2066287227108848034
+    second: long_straight_136
+  - first:
+      213: -3505936121291505003
+    second: long_straight_137
+  - first:
+      213: 1073391396900396845
+    second: long_straight_138
+  - first:
+      213: -7294669699677377911
+    second: long_straight_139
+  - first:
+      213: 5210471295415718173
+    second: long_straight_140
+  - first:
+      213: 6106094673598697334
+    second: long_straight_141
+  - first:
+      213: 188648032325672882
+    second: long_straight_142
+  - first:
+      213: -3789951502111302005
+    second: long_straight_143
+  - first:
+      213: 93874973546864249
+    second: long_straight_144
+  - first:
+      213: 6284914835137626036
+    second: long_straight_145
+  - first:
+      213: -5747935516129776476
+    second: long_straight_146
+  - first:
+      213: -6921192702795583933
+    second: long_straight_147
+  - first:
+      213: -4061118668840917223
+    second: long_straight_148
+  - first:
+      213: -4574877296134156413
+    second: long_straight_149
+  - first:
+      213: -563968076646252423
+    second: long_straight_150
+  - first:
+      213: -3779686130934910353
+    second: long_straight_151
+  - first:
+      213: -8983229001780262527
+    second: long_straight_152
+  - first:
+      213: -4342268950941030261
+    second: long_straight_153
+  - first:
+      213: 5725647245889112490
+    second: long_straight_154
+  - first:
+      213: 3598983068878264670
+    second: long_straight_155
+  - first:
+      213: 4214997823636959940
+    second: long_straight_156
+  - first:
+      213: 2433924607812674068
+    second: long_straight_157
+  - first:
+      213: -3947841050081712516
+    second: long_straight_158
+  - first:
+      213: -6096658903852655164
+    second: long_straight_159
+  - first:
+      213: -6613193677030178909
+    second: long_straight_160
+  - first:
+      213: -7870408453612856450
+    second: long_straight_161
+  - first:
+      213: 783447093656463070
+    second: long_straight_162
+  - first:
+      213: -734320985034179667
+    second: long_straight_163
+  - first:
+      213: 1929946044707792587
+    second: long_straight_164
+  - first:
+      213: 8550334306464587669
+    second: long_straight_165
+  - first:
+      213: 4862967239389600085
+    second: long_straight_166
+  - first:
+      213: -8319158304129630802
+    second: long_straight_167
+  - first:
+      213: -3015306935832206313
+    second: long_straight_168
+  - first:
+      213: -8802027404089948030
+    second: long_straight_169
+  - first:
+      213: 3387827241024118591
+    second: long_straight_170
+  - first:
+      213: -3734445849235045943
+    second: long_straight_171
+  - first:
+      213: 2782903780764373303
+    second: long_straight_172
+  - first:
+      213: -3810365908829480083
+    second: long_straight_173
+  - first:
+      213: -3287724696345715304
+    second: long_straight_174
+  - first:
+      213: -2055713911170745276
+    second: long_straight_175
+  - first:
+      213: -3452297608144987783
+    second: long_straight_176
+  - first:
+      213: -194532926807539751
+    second: long_straight_177
+  - first:
+      213: 167070299780379792
+    second: long_straight_178
+  - first:
+      213: -2367194362939508633
+    second: long_straight_179
+  - first:
+      213: 8485795314663265577
+    second: long_straight_180
+  - first:
+      213: -6808242866044822924
+    second: long_straight_181
+  - first:
+      213: -2584060695555719946
+    second: long_straight_182
+  - first:
+      213: -877107630411478168
+    second: long_straight_183
+  - first:
+      213: -5903917572558694621
+    second: long_straight_184
+  - first:
+      213: -2725190641220845495
+    second: long_straight_185
+  - first:
+      213: 8096718263362753023
+    second: long_straight_186
+  - first:
+      213: -2401460246605529147
+    second: long_straight_187
+  - first:
+      213: -565671241693319302
+    second: long_straight_188
+  - first:
+      213: 6390654426505978341
+    second: long_straight_189
+  - first:
+      213: 8532876977248753307
+    second: long_straight_190
+  - first:
+      213: -4285268159466663896
+    second: long_straight_191
+  - first:
+      213: 2999840368418575082
+    second: long_straight_192
+  - first:
+      213: 6936175638205479483
+    second: long_straight_193
+  - first:
+      213: 7395565038919672909
+    second: long_straight_194
+  - first:
+      213: 4301984074543146032
+    second: long_straight_195
+  - first:
+      213: -8507351719675853416
+    second: long_straight_196
+  - first:
+      213: 447367913976728373
+    second: long_straight_197
+  - first:
+      213: -4130876852184847308
+    second: long_straight_198
+  - first:
+      213: 6928513018208005975
+    second: long_straight_199
+  - first:
+      213: -3194334499646047072
+    second: long_straight_200
+  - first:
+      213: -4190860745615469630
+    second: long_straight_201
+  - first:
+      213: 8145581570168153252
+    second: long_straight_202
+  - first:
+      213: 347515065798831493
+    second: long_straight_203
+  - first:
+      213: -6583811603189943080
+    second: long_straight_204
+  - first:
+      213: 1412595018467695160
+    second: long_straight_205
+  - first:
+      213: 7443528653041486774
+    second: long_straight_206
+  - first:
+      213: -4771098421841217136
+    second: long_straight_207
+  - first:
+      213: 6246597955955970025
+    second: long_straight_208
+  - first:
+      213: 3555407247207945708
+    second: long_straight_209
+  - first:
+      213: 4845126030401754480
+    second: long_straight_210
+  - first:
+      213: -1889759037763601721
+    second: long_straight_211
+  - first:
+      213: 4862967354918110211
+    second: long_straight_212
+  - first:
+      213: -5784797745117134817
+    second: long_straight_213
+  - first:
+      213: -1480617058035869934
+    second: long_straight_214
+  - first:
+      213: -5883439618708863664
+    second: long_straight_215
+  - first:
+      213: 8394566734382364501
+    second: long_straight_216
+  - first:
+      213: -1228529876087769020
+    second: long_straight_217
+  - first:
+      213: -3666998320092622404
+    second: long_straight_218
+  - first:
+      213: -6356066485701351423
+    second: long_straight_219
+  - first:
+      213: -5982231310122811419
+    second: long_straight_220
+  - first:
+      213: 5235589643808325515
+    second: long_straight_221
+  - first:
+      213: -2038344751272219977
+    second: long_straight_222
+  - first:
+      213: 8170102116438483326
+    second: long_straight_223
+  - first:
+      213: -9160394586535484154
+    second: long_straight_224
+  - first:
+      213: -2690044753497510129
+    second: long_straight_225
+  - first:
+      213: 5010548538376851870
+    second: long_straight_226
+  - first:
+      213: -2128000277305315497
+    second: long_straight_227
+  - first:
+      213: -1941306695494833804
+    second: long_straight_228
+  - first:
+      213: 4069509349800772543
+    second: long_straight_229
+  - first:
+      213: 4282680466506476507
+    second: long_straight_230
+  - first:
+      213: 7793294738264155113
+    second: long_straight_231
+  - first:
+      213: -7122365640349028709
+    second: long_straight_232
+  - first:
+      213: 4121504812079517845
+    second: long_straight_233
+  - first:
+      213: -6081137926243912927
+    second: long_straight_234
+  - first:
+      213: 2839352888894468920
+    second: long_straight_235
+  - first:
+      213: 7497573847015108224
+    second: long_straight_236
+  - first:
+      213: -6734151332155796008
+    second: long_straight_237
+  - first:
+      213: -4343909083212926432
+    second: long_straight_238
+  - first:
+      213: -801970307155004359
+    second: long_straight_239
+  - first:
+      213: -8887906362305799508
+    second: long_straight_240
+  - first:
+      213: 2345981317621874136
+    second: long_straight_241
+  - first:
+      213: -1709618723778084764
+    second: long_straight_242
+  - first:
+      213: 4117934845276300426
+    second: long_straight_243
+  - first:
+      213: 1747475984007880573
+    second: long_straight_244
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: long_straight_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47c591f5e01a24c53888a308f6d022c6
+      internalID: -1369144574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ec8d183bcabb4bf0a24087a9a648e93
+      internalID: 808640528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3e050a8164de4bcc8ee6da963e78372
+      internalID: -2112666487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4929c83f6c1a49a7b12c6d53224c7ab
+      internalID: -2005964664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 175559f83d84547cba6592a5a060c202
+      internalID: -1334563309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e755d7d5804ff4ac59d5a968430ca127
+      internalID: -2055950445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faa8fe74424024ce69d8dbf5823c4c64
+      internalID: -394893439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a89b08730141e4e7ab538951dd970d0c
+      internalID: 457749197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 417b8fa31f9c441359324ebd574044c2
+      internalID: 814713953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bfad0fc339e94adc947522f32776f77
+      internalID: 995775341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb1d4999eac82467698fb0b68aae5ada
+      internalID: -1696010585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b11ba7c0f53eb48d69f50bd3e29671b5
+      internalID: 275166000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06833dc5785cc4407b54a84d11ae76f7
+      internalID: -558881395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35bc53d591dd149d0bf60ee3a1cd2ecc
+      internalID: -941422028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc28ab6a4aa7c459691886a666f8cce9
+      internalID: 904320789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39e4a8c6ed06e473a99d58e7e20cc663
+      internalID: 2075504749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61d644991249d4b619a4a9c76f4dcad8
+      internalID: -1472287156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0496b123275194ec89bd98b11df90306
+      internalID: -1860527301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f177fbabfb69b44a88492e909cec876e
+      internalID: -1638226579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9755acb0041e94fa3a176f69115a226f
+      internalID: 1169057675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4073201eb1a74377abe43750116945a
+      internalID: 1360252726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35c9753e1e48447fb916dbdef3940b04
+      internalID: 1067787454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e36e466f98bb425eb547c57a216bd44
+      internalID: -1742482237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e80f04c0f511c4fa5abc286b64d45ffe
+      internalID: 368701686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02bca258794b24ca4837f85779be57c3
+      internalID: 1350838420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a3a3b6d3933e421c9b0ec53c8f8ae07
+      internalID: 2023925970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dda8337649f5b46819420427612d9502
+      internalID: -6590866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6134c7cb22544f2690ce8c4ea15be34
+      internalID: -557585006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e31da0ca8758a46b89672ac62c949912
+      internalID: 1675603204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6285290bf784c43b1b0a0dcd7c49e859
+      internalID: 747546043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20a122cdd08d0469aa8df45fffbe1353
+      internalID: 1695542898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 080e6a0bba73043a884d184f9b6dc329
+      internalID: -590258750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 386a02a7b3b4c48d3bc485bf3626a681
+      internalID: 1548508336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 123b5ae1e7f26451c886e9860b9f8792
+      internalID: -2057705009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8fc69f4c35bc413190aaede8f023c82
+      internalID: -935191921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fb25030b4bde4430881c25c6f73606e
+      internalID: 562155452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 214f21002a5fd4d47a6cdc737143d3e5
+      internalID: -474687916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58bc74903dd624615bce3c5fed4adbe1
+      internalID: 708877069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 177e5cb3ee11d48cf87c6bbd70a6d561
+      internalID: 1882619999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 346a5a2aaaecd43779e3b483574b6ec8
+      internalID: -212441709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa6ef18f0554e4e30a5aec89ca4dfcdc
+      internalID: -1051156121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5570d7fdd9fab4763ac722092f8cf1cd
+      internalID: -861441535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82268d7db05b44477adbb30f631721d3
+      internalID: -1075076810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0debc45b8c8641cba65cdb0f76a49b8
+      internalID: 140670453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e547359a5c434715b9cd9b8b95c135b
+      internalID: -1151170232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34021c34c45654a88a34956915d4ceca
+      internalID: 1457675274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d458d3d9673541c6adcb66612471d86
+      internalID: -1180098298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bba41316c49d6422c9f974068eda9cd3
+      internalID: -193436441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2a62844d796b4cf2b75db72f8416ea4
+      internalID: 1285024118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5c71cd5d3af043f7bb17e057a37576d
+      internalID: 340291781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ede48d467a9fb449681e71c2ee318d4a
+      internalID: 882679809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae4193fdfcaf441d383a00c3b75d6390
+      internalID: -1055391303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14469d3a63f7048638e86c6dcd5721f0
+      internalID: -1551479728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e2c942c1eddb41eb829e21ee03400ef
+      internalID: -1067580484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce5fa64d460d74a9991c0985dd63b19f
+      internalID: -1861769744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd77cf12ea9a44bdf8352304c9810e8f
+      internalID: 1757966605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5624fa3f32bcc4867957844dd8043018
+      internalID: 1994981284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: long_straight_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccea7bbd89567498a9e9dcc9a9383a02
+      internalID: 621346060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4824aaa595aa84a769bbc3b05abff9ff
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      long_straight_block_0_0: 1285024118
+      long_straight_block_1_0: 340291781
+      long_straight_block_2_0: 882679809
+      long_straight_block_3_0: -1055391303
+      long_straight_die_0_0: 1994981284
+      long_straight_die_0_1: 621346060
+      long_straight_hurt_0_0: -1551479728
+      long_straight_hurt_1_0: -1067580484
+      long_straight_hurt_2_0: -1861769744
+      long_straight_hurt_3_0: 1757966605
+      long_straight_sword_0_0: 1548508336
+      long_straight_sword_0_1: -2057705009
+      long_straight_sword_0_2: -935191921
+      long_straight_sword_0_3: 562155452
+      long_straight_sword_1_0: -474687916
+      long_straight_sword_1_1: 708877069
+      long_straight_sword_1_2: 1882619999
+      long_straight_sword_1_3: -212441709
+      long_straight_sword_2_0: -1051156121
+      long_straight_sword_2_1: -861441535
+      long_straight_sword_2_2: -1075076810
+      long_straight_sword_2_3: 140670453
+      long_straight_sword_3_0: -1151170232
+      long_straight_sword_3_1: 1457675274
+      long_straight_sword_3_2: -1180098298
+      long_straight_sword_3_3: -193436441
+      long_straight_walk_0_0: -1369144574
+      long_straight_walk_0_1: 808640528
+      long_straight_walk_0_2: -2112666487
+      long_straight_walk_0_3: -2005964664
+      long_straight_walk_0_4: -1334563309
+      long_straight_walk_0_5: -2055950445
+      long_straight_walk_0_6: -394893439
+      long_straight_walk_0_7: 457749197
+      long_straight_walk_1_0: 814713953
+      long_straight_walk_1_1: 995775341
+      long_straight_walk_1_2: -1696010585
+      long_straight_walk_1_3: 275166000
+      long_straight_walk_1_4: -558881395
+      long_straight_walk_1_5: -941422028
+      long_straight_walk_1_6: 904320789
+      long_straight_walk_1_7: 2075504749
+      long_straight_walk_2_0: -1472287156
+      long_straight_walk_2_1: -1860527301
+      long_straight_walk_2_2: -1638226579
+      long_straight_walk_2_3: 1169057675
+      long_straight_walk_2_4: 1360252726
+      long_straight_walk_2_5: 1067787454
+      long_straight_walk_2_6: -1742482237
+      long_straight_walk_2_7: 368701686
+      long_straight_walk_3_0: 1350838420
+      long_straight_walk_3_1: 2023925970
+      long_straight_walk_3_2: -6590866
+      long_straight_walk_3_3: -557585006
+      long_straight_walk_3_4: 1675603204
+      long_straight_walk_3_5: 747546043
+      long_straight_walk_3_6: 1695542898
+      long_straight_walk_3_7: -590258750
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

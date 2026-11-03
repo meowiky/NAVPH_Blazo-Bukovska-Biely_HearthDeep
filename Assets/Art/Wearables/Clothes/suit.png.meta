@@ -1,0 +1,2027 @@
+fileFormatVersion: 2
+guid: c3e2a5fa8c7004d8a9d01d6bddeb3d3a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4954210707679721142
+    second: suit_0
+  - first:
+      213: 4925268355437178081
+    second: suit_1
+  - first:
+      213: 2198723297615882853
+    second: suit_2
+  - first:
+      213: -7260293720577539688
+    second: suit_3
+  - first:
+      213: -8261755908276050562
+    second: suit_4
+  - first:
+      213: 291171786979447444
+    second: suit_5
+  - first:
+      213: -6906457985664047873
+    second: suit_6
+  - first:
+      213: 9122105448463658198
+    second: suit_7
+  - first:
+      213: 3731829948126682994
+    second: suit_8
+  - first:
+      213: -7688928833635068474
+    second: suit_9
+  - first:
+      213: 5479174165438104856
+    second: suit_10
+  - first:
+      213: 3735372344023107923
+    second: suit_11
+  - first:
+      213: 6556360946691911790
+    second: suit_12
+  - first:
+      213: 5518565627481862901
+    second: suit_13
+  - first:
+      213: 1018310936083507099
+    second: suit_14
+  - first:
+      213: 5408734027564159154
+    second: suit_15
+  - first:
+      213: 1717264153220859215
+    second: suit_16
+  - first:
+      213: 7440305697469774977
+    second: suit_17
+  - first:
+      213: -6179254103960753193
+    second: suit_18
+  - first:
+      213: 4556118727280836835
+    second: suit_19
+  - first:
+      213: -7823782794012257260
+    second: suit_20
+  - first:
+      213: 2404128843480206392
+    second: suit_21
+  - first:
+      213: -8613525761144496070
+    second: suit_22
+  - first:
+      213: 5034919174928886045
+    second: suit_23
+  - first:
+      213: 989809531598899195
+    second: suit_24
+  - first:
+      213: -9151636691678295754
+    second: suit_25
+  - first:
+      213: 6413790559529069583
+    second: suit_26
+  - first:
+      213: -6930162032692087396
+    second: suit_27
+  - first:
+      213: -4992627392772289832
+    second: suit_28
+  - first:
+      213: -6876575849563118748
+    second: suit_29
+  - first:
+      213: -7475146332546326514
+    second: suit_30
+  - first:
+      213: -33440023060146422
+    second: suit_31
+  - first:
+      213: -5003786458811213110
+    second: suit_32
+  - first:
+      213: -4824649951108455933
+    second: suit_33
+  - first:
+      213: -4678593141477301177
+    second: suit_34
+  - first:
+      213: 231540029830871648
+    second: suit_35
+  - first:
+      213: 636692471493409330
+    second: suit_36
+  - first:
+      213: 248639972219012470
+    second: suit_37
+  - first:
+      213: -696296544853008007
+    second: suit_38
+  - first:
+      213: -1561907119995477047
+    second: suit_39
+  - first:
+      213: -7803552959799617595
+    second: suit_40
+  - first:
+      213: 4074228146806515125
+    second: suit_41
+  - first:
+      213: 877733424661278936
+    second: suit_42
+  - first:
+      213: 1234007154313280047
+    second: suit_43
+  - first:
+      213: -1215206146455413569
+    second: suit_44
+  - first:
+      213: -8611537329581312459
+    second: suit_45
+  - first:
+      213: 7978149724617754672
+    second: suit_46
+  - first:
+      213: -6739676774760374703
+    second: suit_47
+  - first:
+      213: -9145866556125802643
+    second: suit_48
+  - first:
+      213: -4214096060997565345
+    second: suit_49
+  - first:
+      213: -1230662464850724912
+    second: suit_50
+  - first:
+      213: -1842086085230271091
+    second: suit_51
+  - first:
+      213: 2038577046443625755
+    second: suit_52
+  - first:
+      213: -8324729482243056602
+    second: suit_53
+  - first:
+      213: -4417136092222647171
+    second: suit_54
+  - first:
+      213: 8061794588483921792
+    second: suit_55
+  - first:
+      213: 1893886754322045339
+    second: suit_56
+  - first:
+      213: -8414444837733104802
+    second: suit_57
+  - first:
+      213: -8243034617674366646
+    second: suit_58
+  - first:
+      213: -4128310439191614244
+    second: suit_59
+  - first:
+      213: 1570092191556264826
+    second: suit_60
+  - first:
+      213: 6494512478443787580
+    second: suit_61
+  - first:
+      213: 2398855203014655131
+    second: suit_62
+  - first:
+      213: -2153517157756984082
+    second: suit_63
+  - first:
+      213: -8471338746062819107
+    second: suit_64
+  - first:
+      213: 8684287491675368923
+    second: suit_65
+  - first:
+      213: -6010137556645517455
+    second: suit_66
+  - first:
+      213: 5318776854550102099
+    second: suit_67
+  - first:
+      213: 2996266185260140600
+    second: suit_68
+  - first:
+      213: -3541050071954493631
+    second: suit_69
+  - first:
+      213: 8022814880544162516
+    second: suit_70
+  - first:
+      213: -3540075619413348955
+    second: suit_71
+  - first:
+      213: 1222938897071910540
+    second: suit_72
+  - first:
+      213: -1519786860288101988
+    second: suit_73
+  - first:
+      213: 389565911909033539
+    second: suit_74
+  - first:
+      213: 668036693370655289
+    second: suit_75
+  - first:
+      213: -8087724176756983503
+    second: suit_76
+  - first:
+      213: 4165172916486745807
+    second: suit_77
+  - first:
+      213: 1207835774401131929
+    second: suit_78
+  - first:
+      213: -3577078078005660428
+    second: suit_79
+  - first:
+      213: -5209077396774924703
+    second: suit_80
+  - first:
+      213: -8588359501389975709
+    second: suit_81
+  - first:
+      213: -6848219940586188266
+    second: suit_82
+  - first:
+      213: 9157251718058821963
+    second: suit_83
+  - first:
+      213: 3645322042493950160
+    second: suit_84
+  - first:
+      213: -4098263938968037532
+    second: suit_85
+  - first:
+      213: -1384205090275818368
+    second: suit_86
+  - first:
+      213: -1167170251233498963
+    second: suit_87
+  - first:
+      213: -1325415423905075386
+    second: suit_88
+  - first:
+      213: -45175472640832335
+    second: suit_89
+  - first:
+      213: -1302219794330946089
+    second: suit_90
+  - first:
+      213: 657277245293033216
+    second: suit_91
+  - first:
+      213: -1492117508047306393
+    second: suit_92
+  - first:
+      213: -2211883334816596543
+    second: suit_93
+  - first:
+      213: -5205510414216084082
+    second: suit_94
+  - first:
+      213: -3669127056396366623
+    second: suit_95
+  - first:
+      213: 4527758627077201177
+    second: suit_96
+  - first:
+      213: -3640977720723159686
+    second: suit_97
+  - first:
+      213: -7138386686453469960
+    second: suit_98
+  - first:
+      213: -6786474278978853278
+    second: suit_99
+  - first:
+      213: -5662750440640291660
+    second: suit_100
+  - first:
+      213: 6602594633339762083
+    second: suit_101
+  - first:
+      213: 3983904240979040130
+    second: suit_102
+  - first:
+      213: 6085402734265227639
+    second: suit_103
+  - first:
+      213: 6065306713130165466
+    second: suit_104
+  - first:
+      213: -4725246332627359926
+    second: suit_105
+  - first:
+      213: 2628976266282997411
+    second: suit_106
+  - first:
+      213: -8676486041109545669
+    second: suit_107
+  - first:
+      213: 5081049005903306403
+    second: suit_108
+  - first:
+      213: -201829482500105290
+    second: suit_109
+  - first:
+      213: -6414570857042324295
+    second: suit_110
+  - first:
+      213: -5500513960306098019
+    second: suit_111
+  - first:
+      213: 6451556008324978369
+    second: suit_112
+  - first:
+      213: -8693975983349037831
+    second: suit_113
+  - first:
+      213: -7580209204549225879
+    second: suit_114
+  - first:
+      213: 7971071084900669211
+    second: suit_115
+  - first:
+      213: 1508175577301742812
+    second: suit_116
+  - first:
+      213: -7758939113286428593
+    second: suit_117
+  - first:
+      213: -5659524595681607963
+    second: suit_118
+  - first:
+      213: 3460080128330305428
+    second: suit_119
+  - first:
+      213: -298867694869886568
+    second: suit_120
+  - first:
+      213: -1338385131629888038
+    second: suit_121
+  - first:
+      213: 2110595456312441956
+    second: suit_122
+  - first:
+      213: 5346852647011956923
+    second: suit_123
+  - first:
+      213: -649688614048964802
+    second: suit_124
+  - first:
+      213: -1624447258633787817
+    second: suit_125
+  - first:
+      213: -6881213416264369307
+    second: suit_126
+  - first:
+      213: 1458252522107666988
+    second: suit_127
+  - first:
+      213: 3797849227885532113
+    second: suit_128
+  - first:
+      213: -4595846315922119269
+    second: suit_129
+  - first:
+      213: 5059919393637694317
+    second: suit_130
+  - first:
+      213: 4207799315463050694
+    second: suit_131
+  - first:
+      213: 9221319577871827191
+    second: suit_132
+  - first:
+      213: -7101956036344437999
+    second: suit_133
+  - first:
+      213: 341669110340098496
+    second: suit_134
+  - first:
+      213: 3477293024706582287
+    second: suit_135
+  - first:
+      213: 8761725482006309064
+    second: suit_136
+  - first:
+      213: 1594746698431530544
+    second: suit_137
+  - first:
+      213: -5048441568039874104
+    second: suit_138
+  - first:
+      213: 1901446996121774653
+    second: suit_139
+  - first:
+      213: -8003656349096929602
+    second: suit_140
+  - first:
+      213: -1222074045019161656
+    second: suit_141
+  - first:
+      213: 8542583429316364
+    second: suit_142
+  - first:
+      213: 8238104804967768614
+    second: suit_143
+  - first:
+      213: -1156482087271461121
+    second: suit_144
+  - first:
+      213: 887019925292132845
+    second: suit_145
+  - first:
+      213: 129279711535959151
+    second: suit_146
+  - first:
+      213: 1439612404566609753
+    second: suit_147
+  - first:
+      213: -1485871755469473357
+    second: suit_148
+  - first:
+      213: 6011954112935207028
+    second: suit_149
+  - first:
+      213: 5261500349368581301
+    second: suit_150
+  - first:
+      213: -8523246168053697186
+    second: suit_151
+  - first:
+      213: 1054943959584228136
+    second: suit_152
+  - first:
+      213: -8229162934359802673
+    second: suit_153
+  - first:
+      213: -2664449608137706883
+    second: suit_154
+  - first:
+      213: -3399392402282004372
+    second: suit_155
+  - first:
+      213: 9054206632141509540
+    second: suit_156
+  - first:
+      213: -7065219951207835810
+    second: suit_157
+  - first:
+      213: 7572039147123932624
+    second: suit_158
+  - first:
+      213: 344463984903219905
+    second: suit_159
+  - first:
+      213: -8001849854266687603
+    second: suit_160
+  - first:
+      213: -4469695761420224953
+    second: suit_161
+  - first:
+      213: -1804461298173864749
+    second: suit_162
+  - first:
+      213: 489509271133370329
+    second: suit_163
+  - first:
+      213: -8818494909990173172
+    second: suit_164
+  - first:
+      213: 4640593069224262427
+    second: suit_165
+  - first:
+      213: 2114787721319259515
+    second: suit_166
+  - first:
+      213: 2831884210145153654
+    second: suit_167
+  - first:
+      213: -5261219685903296634
+    second: suit_168
+  - first:
+      213: 7274987703351600868
+    second: suit_169
+  - first:
+      213: -6801850284693936814
+    second: suit_170
+  - first:
+      213: 6528871799626289476
+    second: suit_171
+  - first:
+      213: -8253870433225735522
+    second: suit_172
+  - first:
+      213: -2300763533855477483
+    second: suit_173
+  - first:
+      213: -956816051972952111
+    second: suit_174
+  - first:
+      213: -8968791191891201620
+    second: suit_175
+  - first:
+      213: -6416842041679033431
+    second: suit_176
+  - first:
+      213: 2757630464515638973
+    second: suit_177
+  - first:
+      213: 6070258237195419678
+    second: suit_178
+  - first:
+      213: 1706711780702914398
+    second: suit_179
+  - first:
+      213: -3330854651948686588
+    second: suit_180
+  - first:
+      213: 630121526344760506
+    second: suit_181
+  - first:
+      213: -7919160802153136302
+    second: suit_182
+  - first:
+      213: -4804403151315683752
+    second: suit_183
+  - first:
+      213: 9187534464775828659
+    second: suit_184
+  - first:
+      213: -769866270012909592
+    second: suit_185
+  - first:
+      213: 5730040357282085596
+    second: suit_186
+  - first:
+      213: -1379641975462130143
+    second: suit_187
+  - first:
+      213: 8546473123437174628
+    second: suit_188
+  - first:
+      213: 6408095897359369689
+    second: suit_189
+  - first:
+      213: 5354567381838939322
+    second: suit_190
+  - first:
+      213: 2180976865551591824
+    second: suit_191
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: suit_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0598519755ddb49abaffc09d5aa6163d
+      internalID: 1397101831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50d9320c6b0c54b45a9b97fdcb79972c
+      internalID: -1120828438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcb53267658e44c71bc2f42c441e0cd3
+      internalID: 1304905950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca8199e06fb184474bd26dfa52525c81
+      internalID: -643666469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92209b0bd1071473283cb0522f4ebd99
+      internalID: 287251600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db0cefd9e0089494087ae599a309d63d
+      internalID: 1029790101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d3f00e5d3c5c44e8b57ee4eacb36d73
+      internalID: -534230102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6d26647f64694c33aaf2fdc6498105a
+      internalID: -1944621438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b195c8bc2c8f4d3a8830169a31e737b
+      internalID: -1165767023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 747f5bfcf94f6435aa4fc378372614bb
+      internalID: 1051220469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7623d9b3eb3894c7f9a1da2471bb94e0
+      internalID: -214985775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a30261e5cd7f4a1ea270b2a8fae15c9
+      internalID: 1657973307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84fe78c53a14d458db765f781058227c
+      internalID: -300355061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 003e21ca58fbb4aa8a2128369568040f
+      internalID: -1045984500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a4439d04e2fb440fbe9fea8ef959190
+      internalID: -1878132047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9dfab833c27d4eb6ac35b4cca65c812
+      internalID: -546558872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f15834ac5cb50430a907b09455507f80
+      internalID: 1207068449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a9ddb676b96544ca91da888d1925720
+      internalID: -300543619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f0461b28079b4a4990e1b8a17856335
+      internalID: -951832630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 198ad25c350f744f983556f16239b9aa
+      internalID: 1962037269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d505bad974de4ef5ae42c879da16c4b
+      internalID: 2140319519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16119119262df4ba7bb3a774237dd9b5
+      internalID: 2037824086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13cc9cfadbe774e2bbbefea82686a1dd
+      internalID: -110541731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9520017f28a30439e86d645ca94ab2dd
+      internalID: -1181781045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe087a2886cf9441595ea19eefd985dd
+      internalID: -737377940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ff4936155c50423eb806d708a9e9388
+      internalID: -841735691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f486633ac21e4c86aedf8fd25853515
+      internalID: -9563704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 200e6282b2ed54154950f77abed9d283
+      internalID: -166686146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bd8de8a6b3db4787826bc829e5b858a
+      internalID: -1790882407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a62afec46c02413d9a19f1364ac2ef9
+      internalID: -790231467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36eda774aacca48ac9509c20cda85a50
+      internalID: 830923277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7baaa805bb761469b9fa47c5b074e01d
+      internalID: -1318824540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85b6aaeb4ca254c32920b12ba7883eaf
+      internalID: -1394770692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22181e45b59074660a003c87c679237a
+      internalID: -1154728955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0fc8d0df08be452fbdb6b36b8ac999c
+      internalID: -2045425396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e82d3c00951f641cbb7239bf0f242b22
+      internalID: 413858120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef1e479b6c4954fad92d71db8f8d8aad
+      internalID: 314235745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b486c4a06fb1404a90bb0bf634ddb7f
+      internalID: -484189817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d53a2020988984dbda659224b911ee64
+      internalID: -1374060382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8a562e34721d42cda02e524ee677e5d
+      internalID: 39034853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27398c7d481c746d6b4e8587fdd026a5
+      internalID: -478826337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26d192b532c424c6bbd2c265cb9d8a52
+      internalID: 2055677082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 650cb22aace8941b5a5374c7264c8db3
+      internalID: 1190954063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97618be3fc39c497eacc472faafb81af
+      internalID: 1779524086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0586e3a4d3b304daa85a42a178afae95
+      internalID: -1444046240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e5f3c4e5cd914bee9a40f772998d5ff
+      internalID: 745164426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47bc7aba1caf6443cbc2616a9d33705d
+      internalID: 1896356960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccbcf38f83f264f188686fc8fe7d0399
+      internalID: -883322621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a46585f2e702a4ea0a766f7e0c26dfaf
+      internalID: 1165200124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b60635867387d4844a732929c2aad428
+      internalID: -438406016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca4b13e81a7d74384858ac50cd24d3b4
+      internalID: -1421162747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ac8a6956e8a14eef8c90b1b9b79ccf2
+      internalID: 1940496833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b6c99f42192042eaa3f28a4bb5d49b4
+      internalID: 178120404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2915de3e974b43b083a8dcc29d257ec
+      internalID: 2047532826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a881d06bb195741008425fffad13fb9a
+      internalID: -1659130405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5040a104b9f1d4effa6dec0cdb572a8c
+      internalID: -1190287836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 051736e72337d485abf8e7223c74060b
+      internalID: -768580925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1db06b1f814494dfdb5b32b269438bcb
+      internalID: 2103619546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4933d2b76a48845c0a5bf8abadd29f36
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      suit_block_0_0: 1165200124
+      suit_block_1_0: -438406016
+      suit_block_2_0: -1421162747
+      suit_block_3_0: 1940496833
+      suit_die_0_0: -768580925
+      suit_die_0_1: 2103619546
+      suit_hurt_0_0: 178120404
+      suit_hurt_1_0: 2047532826
+      suit_hurt_2_0: -1659130405
+      suit_hurt_3_0: -1190287836
+      suit_sword_0_0: -1394770692
+      suit_sword_0_1: -1154728955
+      suit_sword_0_2: -2045425396
+      suit_sword_0_3: 413858120
+      suit_sword_1_0: 314235745
+      suit_sword_1_1: -484189817
+      suit_sword_1_2: -1374060382
+      suit_sword_1_3: 39034853
+      suit_sword_2_0: -478826337
+      suit_sword_2_1: 2055677082
+      suit_sword_2_2: 1190954063
+      suit_sword_2_3: 1779524086
+      suit_sword_3_0: -1444046240
+      suit_sword_3_1: 745164426
+      suit_sword_3_2: 1896356960
+      suit_sword_3_3: -883322621
+      suit_walk_0_0: 1397101831
+      suit_walk_0_1: -1120828438
+      suit_walk_0_2: 1304905950
+      suit_walk_0_3: -643666469
+      suit_walk_0_4: 287251600
+      suit_walk_0_5: 1029790101
+      suit_walk_0_6: -534230102
+      suit_walk_0_7: -1944621438
+      suit_walk_1_0: -1165767023
+      suit_walk_1_1: 1051220469
+      suit_walk_1_2: -214985775
+      suit_walk_1_3: 1657973307
+      suit_walk_1_4: -300355061
+      suit_walk_1_5: -1045984500
+      suit_walk_1_6: -1878132047
+      suit_walk_1_7: -546558872
+      suit_walk_2_0: 1207068449
+      suit_walk_2_1: -300543619
+      suit_walk_2_2: -951832630
+      suit_walk_2_3: 1962037269
+      suit_walk_2_4: 2140319519
+      suit_walk_2_5: 2037824086
+      suit_walk_2_6: -110541731
+      suit_walk_2_7: -1181781045
+      suit_walk_3_0: -737377940
+      suit_walk_3_1: -841735691
+      suit_walk_3_2: -9563704
+      suit_walk_3_3: -166686146
+      suit_walk_3_4: -1790882407
+      suit_walk_3_5: -790231467
+      suit_walk_3_6: 830923277
+      suit_walk_3_7: -1318824540
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2129 @@
+fileFormatVersion: 2
+guid: 80a506f043ade46e0ba001a13393b772
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6752769073585090402
+    second: hat_lucky_0
+  - first:
+      213: 339377354305613806
+    second: hat_lucky_1
+  - first:
+      213: -7445719559340178372
+    second: hat_lucky_2
+  - first:
+      213: 7273242281650361926
+    second: hat_lucky_3
+  - first:
+      213: -213486228642032273
+    second: hat_lucky_4
+  - first:
+      213: 8759246996486409457
+    second: hat_lucky_5
+  - first:
+      213: -7541211222697635675
+    second: hat_lucky_6
+  - first:
+      213: -9051639302113639114
+    second: hat_lucky_7
+  - first:
+      213: -4043719231612224266
+    second: hat_lucky_8
+  - first:
+      213: -6570358824385093335
+    second: hat_lucky_9
+  - first:
+      213: -6939482978322839660
+    second: hat_lucky_10
+  - first:
+      213: 8747754019045883508
+    second: hat_lucky_11
+  - first:
+      213: -4509659772932474
+    second: hat_lucky_12
+  - first:
+      213: 1497120055483708122
+    second: hat_lucky_13
+  - first:
+      213: -2518383849089543539
+    second: hat_lucky_14
+  - first:
+      213: 6886881901496298726
+    second: hat_lucky_15
+  - first:
+      213: 3526837451147971260
+    second: hat_lucky_16
+  - first:
+      213: -9211761862860470104
+    second: hat_lucky_17
+  - first:
+      213: 1348458924622268604
+    second: hat_lucky_18
+  - first:
+      213: 4576641657585301530
+    second: hat_lucky_19
+  - first:
+      213: 4916546560526559989
+    second: hat_lucky_20
+  - first:
+      213: 6645606567921016767
+    second: hat_lucky_21
+  - first:
+      213: 4479750604261077830
+    second: hat_lucky_22
+  - first:
+      213: 2858230981724729997
+    second: hat_lucky_23
+  - first:
+      213: 5667351383238088701
+    second: hat_lucky_24
+  - first:
+      213: -5236864179809661640
+    second: hat_lucky_25
+  - first:
+      213: -1169818752591513858
+    second: hat_lucky_26
+  - first:
+      213: -2660770502288377169
+    second: hat_lucky_27
+  - first:
+      213: 5419892106212002510
+    second: hat_lucky_28
+  - first:
+      213: -8374239970353246191
+    second: hat_lucky_29
+  - first:
+      213: 6200517035265330340
+    second: hat_lucky_30
+  - first:
+      213: 2579392158526005144
+    second: hat_lucky_31
+  - first:
+      213: -2542630441880527169
+    second: hat_lucky_32
+  - first:
+      213: -8530195809184610988
+    second: hat_lucky_33
+  - first:
+      213: 7623373587667693149
+    second: hat_lucky_34
+  - first:
+      213: 5314226473578143440
+    second: hat_lucky_35
+  - first:
+      213: -5103972635739951787
+    second: hat_lucky_36
+  - first:
+      213: 4653520441548263453
+    second: hat_lucky_37
+  - first:
+      213: 3208489443744610023
+    second: hat_lucky_38
+  - first:
+      213: -1124445404953805248
+    second: hat_lucky_39
+  - first:
+      213: -877968232195045262
+    second: hat_lucky_40
+  - first:
+      213: 5202035280927702186
+    second: hat_lucky_41
+  - first:
+      213: 6959612760957354375
+    second: hat_lucky_42
+  - first:
+      213: 6825914809845177457
+    second: hat_lucky_43
+  - first:
+      213: 1561793016405857813
+    second: hat_lucky_44
+  - first:
+      213: 1952659913067118530
+    second: hat_lucky_45
+  - first:
+      213: -7265185132743924621
+    second: hat_lucky_46
+  - first:
+      213: 303981126339523583
+    second: hat_lucky_47
+  - first:
+      213: 6104140588531643957
+    second: hat_lucky_48
+  - first:
+      213: 2789121939830327913
+    second: hat_lucky_49
+  - first:
+      213: 322888751215020688
+    second: hat_lucky_50
+  - first:
+      213: -5300638657401424809
+    second: hat_lucky_51
+  - first:
+      213: 1215048733876914252
+    second: hat_lucky_52
+  - first:
+      213: -2323366526816976369
+    second: hat_lucky_53
+  - first:
+      213: 8027149020121487954
+    second: hat_lucky_54
+  - first:
+      213: -7021216666196666213
+    second: hat_lucky_55
+  - first:
+      213: -5997218727659184332
+    second: hat_lucky_56
+  - first:
+      213: 2808667920759165046
+    second: hat_lucky_57
+  - first:
+      213: 8191717371085736607
+    second: hat_lucky_58
+  - first:
+      213: -1927703155656544496
+    second: hat_lucky_59
+  - first:
+      213: -2487209003247049617
+    second: hat_lucky_60
+  - first:
+      213: -5227806512608745520
+    second: hat_lucky_61
+  - first:
+      213: -4497264096488448014
+    second: hat_lucky_62
+  - first:
+      213: -6075586243574042666
+    second: hat_lucky_63
+  - first:
+      213: -3997746307273283288
+    second: hat_lucky_64
+  - first:
+      213: 3006045160749096021
+    second: hat_lucky_65
+  - first:
+      213: -8393574897206181218
+    second: hat_lucky_66
+  - first:
+      213: -6300352511774997341
+    second: hat_lucky_67
+  - first:
+      213: 1427389253512808061
+    second: hat_lucky_68
+  - first:
+      213: 4192960007448931295
+    second: hat_lucky_69
+  - first:
+      213: 2036037395716582114
+    second: hat_lucky_70
+  - first:
+      213: -5437653346826716748
+    second: hat_lucky_71
+  - first:
+      213: 8967677273124345954
+    second: hat_lucky_72
+  - first:
+      213: 5136967989963534944
+    second: hat_lucky_73
+  - first:
+      213: 6344413970044083573
+    second: hat_lucky_74
+  - first:
+      213: 6251857316626912617
+    second: hat_lucky_75
+  - first:
+      213: 2318529673091037354
+    second: hat_lucky_76
+  - first:
+      213: 8264842298254676790
+    second: hat_lucky_77
+  - first:
+      213: -7717826473818668888
+    second: hat_lucky_78
+  - first:
+      213: 6573369605186702366
+    second: hat_lucky_79
+  - first:
+      213: -7897097994828902476
+    second: hat_lucky_80
+  - first:
+      213: -7562561860769865845
+    second: hat_lucky_81
+  - first:
+      213: -1119479090408890514
+    second: hat_lucky_82
+  - first:
+      213: -2192228193772061875
+    second: hat_lucky_83
+  - first:
+      213: -3529597827615372140
+    second: hat_lucky_84
+  - first:
+      213: -8984885982168316683
+    second: hat_lucky_85
+  - first:
+      213: 2174870689910068907
+    second: hat_lucky_86
+  - first:
+      213: 1394942187436200400
+    second: hat_lucky_87
+  - first:
+      213: -7936649432679270885
+    second: hat_lucky_88
+  - first:
+      213: 8108857500593654802
+    second: hat_lucky_89
+  - first:
+      213: -6925319411398141853
+    second: hat_lucky_90
+  - first:
+      213: -3764764291704618708
+    second: hat_lucky_91
+  - first:
+      213: 1453302741085675928
+    second: hat_lucky_92
+  - first:
+      213: -74764856264930767
+    second: hat_lucky_93
+  - first:
+      213: -8202192333490712680
+    second: hat_lucky_94
+  - first:
+      213: 8473918309140947530
+    second: hat_lucky_95
+  - first:
+      213: 7272878641073807728
+    second: hat_lucky_96
+  - first:
+      213: 8031077346040412808
+    second: hat_lucky_97
+  - first:
+      213: 2293727558748761086
+    second: hat_lucky_98
+  - first:
+      213: 846621318291770095
+    second: hat_lucky_99
+  - first:
+      213: -810423798738249293
+    second: hat_lucky_100
+  - first:
+      213: 4400387638027005685
+    second: hat_lucky_101
+  - first:
+      213: 9169085244343310849
+    second: hat_lucky_102
+  - first:
+      213: 8005408761862165711
+    second: hat_lucky_103
+  - first:
+      213: -4255822326675955228
+    second: hat_lucky_104
+  - first:
+      213: 668764475787526127
+    second: hat_lucky_105
+  - first:
+      213: -5053357174409840988
+    second: hat_lucky_106
+  - first:
+      213: -9032441084024035732
+    second: hat_lucky_107
+  - first:
+      213: 2129339325807030146
+    second: hat_lucky_108
+  - first:
+      213: 7705526835175569100
+    second: hat_lucky_109
+  - first:
+      213: -1221779271035079203
+    second: hat_lucky_110
+  - first:
+      213: -6639685907394219853
+    second: hat_lucky_111
+  - first:
+      213: -1614721637872741418
+    second: hat_lucky_112
+  - first:
+      213: 4007196857262154212
+    second: hat_lucky_113
+  - first:
+      213: -2127049994042768426
+    second: hat_lucky_114
+  - first:
+      213: -2131710574185815080
+    second: hat_lucky_115
+  - first:
+      213: 8541190212540797509
+    second: hat_lucky_116
+  - first:
+      213: 6021064514422776333
+    second: hat_lucky_117
+  - first:
+      213: -2314662796685286782
+    second: hat_lucky_118
+  - first:
+      213: 6373007973158493323
+    second: hat_lucky_119
+  - first:
+      213: -5664714971742790939
+    second: hat_lucky_120
+  - first:
+      213: -3555126519075575303
+    second: hat_lucky_121
+  - first:
+      213: -7622589598818703967
+    second: hat_lucky_122
+  - first:
+      213: 1808245853207077292
+    second: hat_lucky_123
+  - first:
+      213: -4494941889631033319
+    second: hat_lucky_124
+  - first:
+      213: -7916055036319113297
+    second: hat_lucky_125
+  - first:
+      213: 3058354578796749396
+    second: hat_lucky_126
+  - first:
+      213: 461393387397262675
+    second: hat_lucky_127
+  - first:
+      213: -8961292948696438101
+    second: hat_lucky_128
+  - first:
+      213: 2940739538075467777
+    second: hat_lucky_129
+  - first:
+      213: -2870628568220607209
+    second: hat_lucky_130
+  - first:
+      213: -567112966022399888
+    second: hat_lucky_131
+  - first:
+      213: 1550716608929085155
+    second: hat_lucky_132
+  - first:
+      213: -5243568787212349761
+    second: hat_lucky_133
+  - first:
+      213: -177890911796001001
+    second: hat_lucky_134
+  - first:
+      213: -7259904862237506743
+    second: hat_lucky_135
+  - first:
+      213: 9000626669105831956
+    second: hat_lucky_136
+  - first:
+      213: -2448873293928323378
+    second: hat_lucky_137
+  - first:
+      213: 7073509165033596630
+    second: hat_lucky_138
+  - first:
+      213: 3618095155124075945
+    second: hat_lucky_139
+  - first:
+      213: 8320740630111120018
+    second: hat_lucky_140
+  - first:
+      213: -6610060835206363996
+    second: hat_lucky_141
+  - first:
+      213: -8379239056582595229
+    second: hat_lucky_142
+  - first:
+      213: -8297603488627632491
+    second: hat_lucky_143
+  - first:
+      213: -8691500669036235985
+    second: hat_lucky_144
+  - first:
+      213: -3024308889147124812
+    second: hat_lucky_145
+  - first:
+      213: 204626247858182054
+    second: hat_lucky_146
+  - first:
+      213: -2315874435477245135
+    second: hat_lucky_147
+  - first:
+      213: -8714252457099214898
+    second: hat_lucky_148
+  - first:
+      213: 588122291758882886
+    second: hat_lucky_149
+  - first:
+      213: -4119953547940503800
+    second: hat_lucky_150
+  - first:
+      213: 7350699828460396267
+    second: hat_lucky_151
+  - first:
+      213: -635807752465665986
+    second: hat_lucky_152
+  - first:
+      213: 1221931985804072139
+    second: hat_lucky_153
+  - first:
+      213: -808818054321613043
+    second: hat_lucky_154
+  - first:
+      213: 3654096621682101471
+    second: hat_lucky_155
+  - first:
+      213: 5703067093475676599
+    second: hat_lucky_156
+  - first:
+      213: -3080101254057233029
+    second: hat_lucky_157
+  - first:
+      213: 6853656362336664530
+    second: hat_lucky_158
+  - first:
+      213: -5404508317944599159
+    second: hat_lucky_159
+  - first:
+      213: 7838584969270879779
+    second: hat_lucky_160
+  - first:
+      213: -6857279338229096412
+    second: hat_lucky_161
+  - first:
+      213: 8134415311277722414
+    second: hat_lucky_162
+  - first:
+      213: -6797080054248868154
+    second: hat_lucky_163
+  - first:
+      213: -1507750774448926034
+    second: hat_lucky_164
+  - first:
+      213: -3581161721786855255
+    second: hat_lucky_165
+  - first:
+      213: -6624250875853525538
+    second: hat_lucky_166
+  - first:
+      213: -3665115480433272653
+    second: hat_lucky_167
+  - first:
+      213: -886279934318412666
+    second: hat_lucky_168
+  - first:
+      213: -5412542831387486796
+    second: hat_lucky_169
+  - first:
+      213: -972484692414583644
+    second: hat_lucky_170
+  - first:
+      213: -624657121273161216
+    second: hat_lucky_171
+  - first:
+      213: 4111036076809046733
+    second: hat_lucky_172
+  - first:
+      213: 805873131466106082
+    second: hat_lucky_173
+  - first:
+      213: 595057695373475834
+    second: hat_lucky_174
+  - first:
+      213: 4305306422507449127
+    second: hat_lucky_175
+  - first:
+      213: 9114352880591113606
+    second: hat_lucky_176
+  - first:
+      213: -1630319048633580946
+    second: hat_lucky_177
+  - first:
+      213: 5229577625074053313
+    second: hat_lucky_178
+  - first:
+      213: -2835260724920754015
+    second: hat_lucky_179
+  - first:
+      213: -7024741271760329723
+    second: hat_lucky_180
+  - first:
+      213: 6124402045640396222
+    second: hat_lucky_181
+  - first:
+      213: -8915611061095044422
+    second: hat_lucky_182
+  - first:
+      213: -1453063879025814897
+    second: hat_lucky_183
+  - first:
+      213: 6733863643907356731
+    second: hat_lucky_184
+  - first:
+      213: -3685061890054637841
+    second: hat_lucky_185
+  - first:
+      213: -8283465721913510343
+    second: hat_lucky_186
+  - first:
+      213: -1344556123139162482
+    second: hat_lucky_187
+  - first:
+      213: -8122304459795387207
+    second: hat_lucky_188
+  - first:
+      213: -4074179218148846286
+    second: hat_lucky_189
+  - first:
+      213: 5989051277791737980
+    second: hat_lucky_190
+  - first:
+      213: -3771252415349723283
+    second: hat_lucky_191
+  - first:
+      213: -8939357287156066001
+    second: hat_lucky_192
+  - first:
+      213: -2790844628314263380
+    second: hat_lucky_193
+  - first:
+      213: 2860300624736083919
+    second: hat_lucky_194
+  - first:
+      213: 844627739497382022
+    second: hat_lucky_195
+  - first:
+      213: -1976511141015761911
+    second: hat_lucky_196
+  - first:
+      213: -3638198639696759042
+    second: hat_lucky_197
+  - first:
+      213: 5547152192154413221
+    second: hat_lucky_198
+  - first:
+      213: 4574178694727526407
+    second: hat_lucky_199
+  - first:
+      213: 9014784348291518068
+    second: hat_lucky_200
+  - first:
+      213: -5257195710148615791
+    second: hat_lucky_201
+  - first:
+      213: 6279233560615841749
+    second: hat_lucky_202
+  - first:
+      213: 3527929467449286794
+    second: hat_lucky_203
+  - first:
+      213: -6028178018305407185
+    second: hat_lucky_204
+  - first:
+      213: 6424028199893490476
+    second: hat_lucky_205
+  - first:
+      213: 2565932802036070747
+    second: hat_lucky_206
+  - first:
+      213: 9127471241976283260
+    second: hat_lucky_207
+  - first:
+      213: -6182523364964295336
+    second: hat_lucky_208
+  - first:
+      213: 7731769213511668473
+    second: hat_lucky_209
+  - first:
+      213: 8261071837980862152
+    second: hat_lucky_210
+  - first:
+      213: 8038145470386412226
+    second: hat_lucky_211
+  - first:
+      213: -2321761341665159336
+    second: hat_lucky_212
+  - first:
+      213: 7444627219434433799
+    second: hat_lucky_213
+  - first:
+      213: -6164072320753374443
+    second: hat_lucky_214
+  - first:
+      213: 1835564696959199702
+    second: hat_lucky_215
+  - first:
+      213: -5117532530201714630
+    second: hat_lucky_216
+  - first:
+      213: -8348268710937055156
+    second: hat_lucky_217
+  - first:
+      213: -2515106251775976710
+    second: hat_lucky_218
+  - first:
+      213: -6042377391531202273
+    second: hat_lucky_219
+  - first:
+      213: 3955168063332083707
+    second: hat_lucky_220
+  - first:
+      213: 7709166485229118349
+    second: hat_lucky_221
+  - first:
+      213: -3739311377768200011
+    second: hat_lucky_222
+  - first:
+      213: -6818371095438269615
+    second: hat_lucky_223
+  - first:
+      213: -6579969049012914047
+    second: hat_lucky_224
+  - first:
+      213: 4441610905855380347
+    second: hat_lucky_225
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hat_lucky_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a53c32dc1aa84f08a35550fd36c5b58
+      internalID: 102805353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 280c770ab0c71432aa926197a9b7f90b
+      internalID: 1918905105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 754c09927cb084635af6ea30981716a9
+      internalID: -646548788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c55c4a4cc9710462b95f4e3564bf8b3e
+      internalID: 1520176169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7a7beab938ac41d286ec2a43a56031d
+      internalID: 628961241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60d27a6cb4a6d45dabbcd278f4bb6125
+      internalID: -1899759120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 763fb9d683b414146879895bafa97384
+      internalID: 733104727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3524c82fab52741fd8359e31ef0fbaeb
+      internalID: 1690383018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdb1a55b351c24771b713d6713a6a357
+      internalID: -263225908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e17c5cbf118d41f6be1dce1a354c2e6
+      internalID: -2110532805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43c35c68d8b2a49d3a15cd854f15d636
+      internalID: 457040714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e52a4384fbde84eb5adc80baa8ec7e4d
+      internalID: -1583949174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64904b9a30b854cd2964393a03c42b55
+      internalID: 899105103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a1e57bc08b4a4e5a821e186d71d5fff
+      internalID: -1200913504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e39f5d13cc0f549a9b9b5d52ddd777ad
+      internalID: 1171454658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf2e97d43d4f14af69e0bcb532d5ba24
+      internalID: 1643904354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abac7a6279ab64a439e0858f104e6c73
+      internalID: 1429274891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bc4230acd3c34918837bbca0f3c3117
+      internalID: 1837531322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88e5f857d87b24d028756f653e5395d3
+      internalID: -1895756892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4213f495f27f4291b9c8439db3eafdf
+      internalID: 1842608291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3385ca44c0a304e48977ea80e64dc198
+      internalID: 813337461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 049ff2d04c9f04540ae2c774d8108c5d
+      internalID: 160275337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ba21a17c076a41d49ea2a73cf84cae6
+      internalID: 1282798318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b110ef5d68df42a2a25022ca1c467e4
+      internalID: -1719558779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34d32539ade6a479984ea40b81cb92c2
+      internalID: 1696486600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70f77187354914806b2818689ad9e0e2
+      internalID: -312512657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 648a838fe82df4f69be6016cb9d8e6ae
+      internalID: -2019945602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca6c5a5f79c0147ff9f6cec63495e13b
+      internalID: 1914471987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81f01c556781d40409f9c72f3b879e48
+      internalID: 203821469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e14b268cf9cc47e1af4c9836c6b575c
+      internalID: -1194046235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d79cf0f5809f44ee990b12b76e2015d
+      internalID: 1653435535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f5102207519e47a0bdd4b8522cbe8cb
+      internalID: -483101991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0361aa33b3dda40f9be14bab0c4fb553
+      internalID: -1883240258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38fedcd42d7db4b16b431160d8234c97
+      internalID: 307265686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf8c1efc00efe4b118abecc4fb89b132
+      internalID: -826258426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb1473082c2a84d9da776014b34a7e62
+      internalID: -1510578197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3b0ca8f147d64f4dba6c60661c36369
+      internalID: 1137624884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f0684df090df44a896d8b5bcb86cdc6
+      internalID: -987809203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf69df014c3274a56845594d3ca7c964
+      internalID: -371559723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6746326c9d2a495c89aa34aedccc96e
+      internalID: -188823385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d620d70f0538416da75be87fe579fc2
+      internalID: 1605121950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a0f0b5a213a44f49807a131d2bcd72f
+      internalID: -1759056149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98e6082f3f96545e68395d5c1bbf1464
+      internalID: 253258521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8edd7f18f22f64cf2b13710ac5d6cdce
+      internalID: 2142989353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 713153eb0295c4ea29bb5f27547b829d
+      internalID: 762501820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97083198eba3d48469c85c497d68c74f
+      internalID: -2135955998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d50b27adb0684deb8a4c07f955a192b
+      internalID: -2135622641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d1f8b93eb547476494e35d52fe0ef42
+      internalID: 866240668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaccb067f4eee48b483e8a88b51e4960
+      internalID: 401259286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d222fff978b664e13abea7d1c8692abf
+      internalID: -1089554339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85cee70685fa84ea29ae0b652e94a952
+      internalID: -1970305432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 097351f965cd24882b7efca60e7effc1
+      internalID: -544440020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19e506928016d41fb8acf0976db7316b
+      internalID: -929673532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80c996f5d0ed64aa78a1c9671807a05f
+      internalID: -2075067793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 353e38fac33eb4d1cbfe6b8331189f1d
+      internalID: -1691745788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d75bc805cfe194cf09a92658c10bad9f
+      internalID: -100800351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85274e5738c0c465cb5f5ff08a72a457
+      internalID: 1984583311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_lucky_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e34ea2b1d3f12458da2efa64658bfd25
+      internalID: 1644452508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 73607f38217a0427f90c58a4f243cfbd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hat_lucky_block_0_0: 401259286
+      hat_lucky_block_1_0: -1089554339
+      hat_lucky_block_2_0: -1970305432
+      hat_lucky_block_3_0: -544440020
+      hat_lucky_die_0_0: 1984583311
+      hat_lucky_die_0_1: 1644452508
+      hat_lucky_hurt_0_0: -929673532
+      hat_lucky_hurt_1_0: -2075067793
+      hat_lucky_hurt_2_0: -1691745788
+      hat_lucky_hurt_3_0: -100800351
+      hat_lucky_sword_0_0: -1883240258
+      hat_lucky_sword_0_1: 307265686
+      hat_lucky_sword_0_2: -826258426
+      hat_lucky_sword_0_3: -1510578197
+      hat_lucky_sword_1_0: 1137624884
+      hat_lucky_sword_1_1: -987809203
+      hat_lucky_sword_1_2: -371559723
+      hat_lucky_sword_1_3: -188823385
+      hat_lucky_sword_2_0: 1605121950
+      hat_lucky_sword_2_1: -1759056149
+      hat_lucky_sword_2_2: 253258521
+      hat_lucky_sword_2_3: 2142989353
+      hat_lucky_sword_3_0: 762501820
+      hat_lucky_sword_3_1: -2135955998
+      hat_lucky_sword_3_2: -2135622641
+      hat_lucky_sword_3_3: 866240668
+      hat_lucky_walk_0_0: 102805353
+      hat_lucky_walk_0_1: 1918905105
+      hat_lucky_walk_0_2: -646548788
+      hat_lucky_walk_0_3: 1520176169
+      hat_lucky_walk_0_4: 628961241
+      hat_lucky_walk_0_5: -1899759120
+      hat_lucky_walk_0_6: 733104727
+      hat_lucky_walk_0_7: 1690383018
+      hat_lucky_walk_1_0: -263225908
+      hat_lucky_walk_1_1: -2110532805
+      hat_lucky_walk_1_2: 457040714
+      hat_lucky_walk_1_3: -1583949174
+      hat_lucky_walk_1_4: 899105103
+      hat_lucky_walk_1_5: -1200913504
+      hat_lucky_walk_1_6: 1171454658
+      hat_lucky_walk_1_7: 1643904354
+      hat_lucky_walk_2_0: 1429274891
+      hat_lucky_walk_2_1: 1837531322
+      hat_lucky_walk_2_2: -1895756892
+      hat_lucky_walk_2_3: 1842608291
+      hat_lucky_walk_2_4: 813337461
+      hat_lucky_walk_2_5: 160275337
+      hat_lucky_walk_2_6: 1282798318
+      hat_lucky_walk_2_7: -1719558779
+      hat_lucky_walk_3_0: 1696486600
+      hat_lucky_walk_3_1: -312512657
+      hat_lucky_walk_3_2: -2019945602
+      hat_lucky_walk_3_3: 1914471987
+      hat_lucky_walk_3_4: 203821469
+      hat_lucky_walk_3_5: -1194046235
+      hat_lucky_walk_3_6: 1653435535
+      hat_lucky_walk_3_7: -483101991
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

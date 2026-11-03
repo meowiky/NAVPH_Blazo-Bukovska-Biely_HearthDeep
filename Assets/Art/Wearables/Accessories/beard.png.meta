@@ -1,0 +1,1516 @@
+fileFormatVersion: 2
+guid: adfb8f6c49c9c4b6b8456437534d65ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7213107164688964337
+    second: beard_0
+  - first:
+      213: 65206210893467024
+    second: beard_1
+  - first:
+      213: 2000703355834762807
+    second: beard_2
+  - first:
+      213: -433756993679757081
+    second: beard_3
+  - first:
+      213: 4326156506397588040
+    second: beard_4
+  - first:
+      213: -3760085170064573461
+    second: beard_5
+  - first:
+      213: -5306249817012234932
+    second: beard_6
+  - first:
+      213: 43380792983229055
+    second: beard_7
+  - first:
+      213: -919757422302021585
+    second: beard_8
+  - first:
+      213: 1959993901448545997
+    second: beard_9
+  - first:
+      213: 5159698831093837209
+    second: beard_10
+  - first:
+      213: -7673284424366358758
+    second: beard_11
+  - first:
+      213: -7540352566013522248
+    second: beard_12
+  - first:
+      213: -7582099074331904270
+    second: beard_13
+  - first:
+      213: 220811393131757464
+    second: beard_14
+  - first:
+      213: 2978075227858471932
+    second: beard_15
+  - first:
+      213: -1230253830894030548
+    second: beard_16
+  - first:
+      213: 1073356354750355127
+    second: beard_17
+  - first:
+      213: 7018627898585070158
+    second: beard_18
+  - first:
+      213: -4596355565796125250
+    second: beard_19
+  - first:
+      213: 2355045515238129512
+    second: beard_20
+  - first:
+      213: 1535706648610838754
+    second: beard_21
+  - first:
+      213: 5389262413001146619
+    second: beard_22
+  - first:
+      213: -7127592995999270395
+    second: beard_23
+  - first:
+      213: -7845057041617146910
+    second: beard_24
+  - first:
+      213: -8861339212725350979
+    second: beard_25
+  - first:
+      213: -5104544722605769441
+    second: beard_26
+  - first:
+      213: 2953296376473234052
+    second: beard_27
+  - first:
+      213: 5165170397881496710
+    second: beard_28
+  - first:
+      213: 5398400581711265249
+    second: beard_29
+  - first:
+      213: 7043926611778077989
+    second: beard_30
+  - first:
+      213: 4488539577762319065
+    second: beard_31
+  - first:
+      213: -1924329023840627198
+    second: beard_32
+  - first:
+      213: -533845352789163668
+    second: beard_33
+  - first:
+      213: 9085800483458888815
+    second: beard_34
+  - first:
+      213: 717174285002543054
+    second: beard_35
+  - first:
+      213: -6665503050196903146
+    second: beard_36
+  - first:
+      213: -35351959728709821
+    second: beard_37
+  - first:
+      213: -3637699476694959365
+    second: beard_38
+  - first:
+      213: 8661054817331989569
+    second: beard_39
+  - first:
+      213: -6206057805974815431
+    second: beard_40
+  - first:
+      213: -4803409457348996462
+    second: beard_41
+  - first:
+      213: -54333260693542293
+    second: beard_42
+  - first:
+      213: 2054194554319107159
+    second: beard_43
+  - first:
+      213: -2121929539812653158
+    second: beard_44
+  - first:
+      213: 7878279702867632435
+    second: beard_45
+  - first:
+      213: 7513615515670210428
+    second: beard_46
+  - first:
+      213: -6547617686548525368
+    second: beard_47
+  - first:
+      213: 5708710113586601546
+    second: beard_48
+  - first:
+      213: -5864198677086346647
+    second: beard_49
+  - first:
+      213: -6535523141243268229
+    second: beard_50
+  - first:
+      213: 8240800181633866214
+    second: beard_51
+  - first:
+      213: -736587722624626613
+    second: beard_52
+  - first:
+      213: -7952047368605166906
+    second: beard_53
+  - first:
+      213: 4956079030851622021
+    second: beard_54
+  - first:
+      213: 1709996911784047770
+    second: beard_55
+  - first:
+      213: -6732471221771873648
+    second: beard_56
+  - first:
+      213: -1923970411945317845
+    second: beard_57
+  - first:
+      213: -7346098289576234920
+    second: beard_58
+  - first:
+      213: -674198621508923124
+    second: beard_59
+  - first:
+      213: -7008624902541468834
+    second: beard_60
+  - first:
+      213: -4283126884557331919
+    second: beard_61
+  - first:
+      213: -2144799093143867193
+    second: beard_62
+  - first:
+      213: -6564288270296589927
+    second: beard_63
+  - first:
+      213: 2007106481568108494
+    second: beard_64
+  - first:
+      213: 7531888233360834522
+    second: beard_65
+  - first:
+      213: -5078307090244537845
+    second: beard_66
+  - first:
+      213: 4552401856859366882
+    second: beard_67
+  - first:
+      213: 6218830133888486303
+    second: beard_68
+  - first:
+      213: 1174027006581726594
+    second: beard_69
+  - first:
+      213: 5354809525095298012
+    second: beard_70
+  - first:
+      213: 5526424506553116739
+    second: beard_71
+  - first:
+      213: -1114950202384433641
+    second: beard_72
+  - first:
+      213: 6424531392388100867
+    second: beard_73
+  - first:
+      213: -288937284786282478
+    second: beard_74
+  - first:
+      213: -4341532790087201042
+    second: beard_75
+  - first:
+      213: -6663536766267072794
+    second: beard_76
+  - first:
+      213: -7195561682611350160
+    second: beard_77
+  - first:
+      213: -4642107699611276315
+    second: beard_78
+  - first:
+      213: -5120858985455925588
+    second: beard_79
+  - first:
+      213: 2059264594259253708
+    second: beard_80
+  - first:
+      213: -4209963235720973386
+    second: beard_81
+  - first:
+      213: -4183477944061396693
+    second: beard_82
+  - first:
+      213: 5348001925032341885
+    second: beard_83
+  - first:
+      213: -4015072095140980042
+    second: beard_84
+  - first:
+      213: -2129882579873908357
+    second: beard_85
+  - first:
+      213: 4716846517540066095
+    second: beard_86
+  - first:
+      213: -4397328922955482013
+    second: beard_87
+  - first:
+      213: -5252114729643173447
+    second: beard_88
+  - first:
+      213: -583290912354444036
+    second: beard_89
+  - first:
+      213: -3248756965349197811
+    second: beard_90
+  - first:
+      213: 5416800636712270289
+    second: beard_91
+  - first:
+      213: -6291406214287364945
+    second: beard_92
+  - first:
+      213: 4119472611818505843
+    second: beard_93
+  - first:
+      213: 1787618254648705641
+    second: beard_94
+  - first:
+      213: 8054473106169911011
+    second: beard_95
+  - first:
+      213: 1683693448996830822
+    second: beard_96
+  - first:
+      213: -7466298337718990970
+    second: beard_97
+  - first:
+      213: 7353278478511814207
+    second: beard_98
+  - first:
+      213: 5825086393827221026
+    second: beard_99
+  - first:
+      213: -1827267412688659496
+    second: beard_100
+  - first:
+      213: 2778707591882775395
+    second: beard_101
+  - first:
+      213: -8346318984253304755
+    second: beard_102
+  - first:
+      213: -6754055498473082585
+    second: beard_103
+  - first:
+      213: 8719148976513152889
+    second: beard_104
+  - first:
+      213: 616919019726642769
+    second: beard_105
+  - first:
+      213: -3958901696491472012
+    second: beard_106
+  - first:
+      213: -6545472198115298260
+    second: beard_107
+  - first:
+      213: -5546762870617631851
+    second: beard_108
+  - first:
+      213: 3937739753105384851
+    second: beard_109
+  - first:
+      213: -4932627940494759390
+    second: beard_110
+  - first:
+      213: 6228710752350323193
+    second: beard_111
+  - first:
+      213: 2968299381397482672
+    second: beard_112
+  - first:
+      213: 5248102752997085203
+    second: beard_113
+  - first:
+      213: 6546434401493413478
+    second: beard_114
+  - first:
+      213: -2156015460751225564
+    second: beard_115
+  - first:
+      213: -444661732274511797
+    second: beard_116
+  - first:
+      213: 3394685882106315520
+    second: beard_117
+  - first:
+      213: -7765588779928867960
+    second: beard_118
+  - first:
+      213: 4358991687813556306
+    second: beard_119
+  - first:
+      213: -1945038299805782856
+    second: beard_120
+  - first:
+      213: -7836995452574154304
+    second: beard_121
+  - first:
+      213: 2374956757746083808
+    second: beard_122
+  - first:
+      213: -7551438329812264809
+    second: beard_123
+  - first:
+      213: -1347064517356309408
+    second: beard_124
+  - first:
+      213: 1080835473711105983
+    second: beard_125
+  - first:
+      213: -4769904355761307141
+    second: beard_126
+  - first:
+      213: 8100566050326787259
+    second: beard_127
+  - first:
+      213: -1645347577614291077
+    second: beard_128
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: beard_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53b05a72f231a4177bf1103943545dcd
+      internalID: 1770963913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 996f6c336dcc4443998f2c936245cf66
+      internalID: -2039690064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc786a5d91cc840979955a5f5d759b84
+      internalID: 2078132564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a2327c1dbca647cba42f2b7a1e33581
+      internalID: 15901174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4b0bd6095d1e4e2fbb57e54dc666ce3
+      internalID: -196882259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72f1efae7e49e4eb09c2a3796a8cc9eb
+      internalID: 1816036586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 321169c4a02a9481dbd038599bb5f576
+      internalID: 1189197437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8669374921fd477fa16d58049751ead
+      internalID: 376506585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd6d3193dd53a41c6bb9bcfeec78390d
+      internalID: -727810766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 479327e912ad24be8adbf0f7163d9be4
+      internalID: -1138249996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 394a37597ed2e4e0eb7e21f152bdac22
+      internalID: -345012045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5092e38487634496817b553ff5b52b8
+      internalID: -1114305721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51b67fc69c50c4444b04cc7ffb856c35
+      internalID: -1886214429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e3af9098867148ebbb0b02673398e1d
+      internalID: -988126197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 982d47b2564504c94b077cb52a08df0d
+      internalID: -2038768202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e994b3b578a16418994180c8644cc10e
+      internalID: 2044192194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5d800364381b49ff8b7d1f80776c0d5
+      internalID: 1213828509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd32a5368af934c57834d41547b41a97
+      internalID: -1783761821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80c0a1342322d4a42b3defb341db8d1c
+      internalID: -663074124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fe1e8c4292024890803abbe9dd3d8af
+      internalID: -1392358719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26381ab36fa2943f18a8ce425d656f5a
+      internalID: -770191828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b93dba19a56c4c4fbefcede0de1be05
+      internalID: -585922933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 447a8ef450c2642b98a1f51b1e65a7b4
+      internalID: 1098700485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0db373021f9849cd91d0ebdb53ee8c3
+      internalID: -1138859743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d99f1dd58c4646788961b74e8cfd242
+      internalID: -363984821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a50c8a11399c0492e852b8cbf36074d6
+      internalID: -963007336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 443ae5ee514444b9f94838f36e349347
+      internalID: -862052692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 953572668a8f24d2f8a40dd29d683613
+      internalID: 1977070807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36e7f1e4b9b0f440c8043cd6f766a04c
+      internalID: -2038155233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ab074ece97c04f818cda95b4ed90dc4
+      internalID: 852755012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f85c25def32fa4e88b8e60b691d95016
+      internalID: -1220425475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99c32396d4bff4b96bb9c9dd25357535
+      internalID: -1685708268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3da401c21728d4cde92c3070ce5c4677
+      internalID: -2109753284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4487dea082d1a4089aac3e7b7c246577
+      internalID: 1561507078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84eae7ae1369a49e0b164607e55c7c59
+      internalID: 103397807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6407144310d2f452ba0f2ab7c55b1254
+      internalID: -817203692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d30ad1a19ef2645fc8afa30150aaaa01
+      internalID: 2042816265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52707e37379c1478d973383ce99fc1e8
+      internalID: 544622101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49f0e0540b7cf4c42963152e5a569f55
+      internalID: 2021568795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 912178494c76b4db0903788fae3a841b
+      internalID: -1824384237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02413f733263948f7b57fa6026adc4da
+      internalID: 981098546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b807cc66bf3d4e1b92771b0a4545055
+      internalID: -632970486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05e5b57abca6941d28abbf2e6199fc7e
+      internalID: -413761297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beard_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4055a5267a6742dfad7ea4d671431ce
+      internalID: -938258183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c7bff5eabbc234e2eb3f80b09d56ee1d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      beard_block_0_0: 2042816265
+      beard_block_2_0: 544622101
+      beard_block_3_0: 2021568795
+      beard_die_0_0: -413761297
+      beard_die_0_1: -938258183
+      beard_hurt_0_0: -1824384237
+      beard_hurt_2_0: 981098546
+      beard_hurt_3_0: -632970486
+      beard_sword_0_0: -363984821
+      beard_sword_0_1: -963007336
+      beard_sword_0_2: -862052692
+      beard_sword_0_3: 1977070807
+      beard_sword_2_0: -2038155233
+      beard_sword_2_1: 852755012
+      beard_sword_2_2: -1220425475
+      beard_sword_2_3: -1685708268
+      beard_sword_3_0: -2109753284
+      beard_sword_3_1: 1561507078
+      beard_sword_3_2: 103397807
+      beard_sword_3_3: -817203692
+      beard_walk_0_0: 1770963913
+      beard_walk_0_1: -2039690064
+      beard_walk_0_2: 2078132564
+      beard_walk_0_3: 15901174
+      beard_walk_0_4: -196882259
+      beard_walk_0_5: 1816036586
+      beard_walk_0_6: 1189197437
+      beard_walk_0_7: 376506585
+      beard_walk_2_0: -727810766
+      beard_walk_2_1: -1138249996
+      beard_walk_2_2: -345012045
+      beard_walk_2_3: -1114305721
+      beard_walk_2_4: -1886214429
+      beard_walk_2_5: -988126197
+      beard_walk_2_6: -2038768202
+      beard_walk_2_7: 2044192194
+      beard_walk_3_0: 1213828509
+      beard_walk_3_1: -1783761821
+      beard_walk_3_2: -663074124
+      beard_walk_3_3: -1392358719
+      beard_walk_3_4: -770191828
+      beard_walk_3_5: -585922933
+      beard_walk_3_6: 1098700485
+      beard_walk_3_7: -1138859743
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

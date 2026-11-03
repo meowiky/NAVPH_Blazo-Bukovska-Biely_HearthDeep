@@ -1,0 +1,2117 @@
+fileFormatVersion: 2
+guid: 9f4ac0abe073e4cafbefa72cdf031af5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2948328752080427336
+    second: gentleman_0
+  - first:
+      213: 4024991101344407530
+    second: gentleman_1
+  - first:
+      213: 5520061758273844758
+    second: gentleman_2
+  - first:
+      213: -3863779858437009274
+    second: gentleman_3
+  - first:
+      213: -4732591475763486523
+    second: gentleman_4
+  - first:
+      213: 2533396882156060186
+    second: gentleman_5
+  - first:
+      213: -6827880340421649319
+    second: gentleman_6
+  - first:
+      213: 3238227279680991730
+    second: gentleman_7
+  - first:
+      213: -265238050105820953
+    second: gentleman_8
+  - first:
+      213: -671257851557699373
+    second: gentleman_9
+  - first:
+      213: -2913013472412676089
+    second: gentleman_10
+  - first:
+      213: -8790116558762944358
+    second: gentleman_11
+  - first:
+      213: -4616854144509787790
+    second: gentleman_12
+  - first:
+      213: 5916649329308809682
+    second: gentleman_13
+  - first:
+      213: -4826231075950600892
+    second: gentleman_14
+  - first:
+      213: -4519937333900061517
+    second: gentleman_15
+  - first:
+      213: 143960121735155812
+    second: gentleman_16
+  - first:
+      213: -7267948821010983329
+    second: gentleman_17
+  - first:
+      213: -7654007506844479572
+    second: gentleman_18
+  - first:
+      213: -4570643273264604758
+    second: gentleman_19
+  - first:
+      213: -2787651993609177426
+    second: gentleman_20
+  - first:
+      213: 5538189120969845304
+    second: gentleman_21
+  - first:
+      213: 2610773579365393242
+    second: gentleman_22
+  - first:
+      213: 861251747649908159
+    second: gentleman_23
+  - first:
+      213: 8842262426837636626
+    second: gentleman_24
+  - first:
+      213: 7267808207355022219
+    second: gentleman_25
+  - first:
+      213: -5911865644055518748
+    second: gentleman_26
+  - first:
+      213: 3570613089922354444
+    second: gentleman_27
+  - first:
+      213: 1835943611470890472
+    second: gentleman_28
+  - first:
+      213: -4353645616651866809
+    second: gentleman_29
+  - first:
+      213: 6470608696242694904
+    second: gentleman_30
+  - first:
+      213: -8989440487972553731
+    second: gentleman_31
+  - first:
+      213: -5366482818438075344
+    second: gentleman_32
+  - first:
+      213: 9097019265212282250
+    second: gentleman_33
+  - first:
+      213: 7589634438205181144
+    second: gentleman_34
+  - first:
+      213: -2861913511631124533
+    second: gentleman_35
+  - first:
+      213: 8397333904107285675
+    second: gentleman_36
+  - first:
+      213: -5626743361550019030
+    second: gentleman_37
+  - first:
+      213: 6324528068514641919
+    second: gentleman_38
+  - first:
+      213: 3151164062545333349
+    second: gentleman_39
+  - first:
+      213: -7174708973878133510
+    second: gentleman_40
+  - first:
+      213: 5741629409981036803
+    second: gentleman_41
+  - first:
+      213: 3315827070633430135
+    second: gentleman_42
+  - first:
+      213: -5794067501126734223
+    second: gentleman_43
+  - first:
+      213: 6630489948981324780
+    second: gentleman_44
+  - first:
+      213: -6967746029710863883
+    second: gentleman_45
+  - first:
+      213: -826052636296905448
+    second: gentleman_46
+  - first:
+      213: -609309242431928571
+    second: gentleman_47
+  - first:
+      213: -5688795308318337846
+    second: gentleman_48
+  - first:
+      213: -1772775298829568762
+    second: gentleman_49
+  - first:
+      213: -4592720809904301741
+    second: gentleman_50
+  - first:
+      213: -6041072575497203368
+    second: gentleman_51
+  - first:
+      213: 8681334832092979715
+    second: gentleman_52
+  - first:
+      213: 7760344948417615010
+    second: gentleman_53
+  - first:
+      213: -4689656286672144793
+    second: gentleman_54
+  - first:
+      213: -8139184810076863646
+    second: gentleman_55
+  - first:
+      213: 5891951690823521879
+    second: gentleman_56
+  - first:
+      213: -263031333697001020
+    second: gentleman_57
+  - first:
+      213: 446780897041606594
+    second: gentleman_58
+  - first:
+      213: -6467577167371571021
+    second: gentleman_59
+  - first:
+      213: 4213020362384539110
+    second: gentleman_60
+  - first:
+      213: -1153982942288535962
+    second: gentleman_61
+  - first:
+      213: -7953298638558314573
+    second: gentleman_62
+  - first:
+      213: -1712988274122539841
+    second: gentleman_63
+  - first:
+      213: 6048397944181595766
+    second: gentleman_64
+  - first:
+      213: -5017886388592269061
+    second: gentleman_65
+  - first:
+      213: -4243484759321499202
+    second: gentleman_66
+  - first:
+      213: 5569809960232780035
+    second: gentleman_67
+  - first:
+      213: 4039594008351478913
+    second: gentleman_68
+  - first:
+      213: -6831364561457037323
+    second: gentleman_69
+  - first:
+      213: 4357748490523052973
+    second: gentleman_70
+  - first:
+      213: 8989932592515763703
+    second: gentleman_71
+  - first:
+      213: 3317481409157591448
+    second: gentleman_72
+  - first:
+      213: -5889863224827428548
+    second: gentleman_73
+  - first:
+      213: -1800102324431040508
+    second: gentleman_74
+  - first:
+      213: -3320268707952891428
+    second: gentleman_75
+  - first:
+      213: 3628897190616638493
+    second: gentleman_76
+  - first:
+      213: -773795514545832282
+    second: gentleman_77
+  - first:
+      213: -5888802166381676481
+    second: gentleman_78
+  - first:
+      213: -3271753732375812028
+    second: gentleman_79
+  - first:
+      213: -6945200369101296579
+    second: gentleman_80
+  - first:
+      213: 621857702632284596
+    second: gentleman_81
+  - first:
+      213: 670650060519228657
+    second: gentleman_82
+  - first:
+      213: 8551273061654755219
+    second: gentleman_83
+  - first:
+      213: 4234479254199211626
+    second: gentleman_84
+  - first:
+      213: -16636001940741670
+    second: gentleman_85
+  - first:
+      213: -9031511634358734260
+    second: gentleman_86
+  - first:
+      213: 3107215982624595952
+    second: gentleman_87
+  - first:
+      213: 6516852594526364092
+    second: gentleman_88
+  - first:
+      213: 1522892324028508986
+    second: gentleman_89
+  - first:
+      213: -4155262763640352478
+    second: gentleman_90
+  - first:
+      213: 6948254099169182252
+    second: gentleman_91
+  - first:
+      213: -1780262254286804327
+    second: gentleman_92
+  - first:
+      213: 4131125333973168172
+    second: gentleman_93
+  - first:
+      213: 6619698593018420783
+    second: gentleman_94
+  - first:
+      213: -3176904204643061534
+    second: gentleman_95
+  - first:
+      213: -3720016402431130277
+    second: gentleman_96
+  - first:
+      213: 6988957419949539989
+    second: gentleman_97
+  - first:
+      213: -7851516958195836291
+    second: gentleman_98
+  - first:
+      213: -2486039937064937498
+    second: gentleman_99
+  - first:
+      213: 4561874143522516566
+    second: gentleman_100
+  - first:
+      213: 6725642459855295302
+    second: gentleman_101
+  - first:
+      213: -8676273059402912508
+    second: gentleman_102
+  - first:
+      213: -316914834423115765
+    second: gentleman_103
+  - first:
+      213: 8949112729940450364
+    second: gentleman_104
+  - first:
+      213: 2164366337728110200
+    second: gentleman_105
+  - first:
+      213: -6200504621531111434
+    second: gentleman_106
+  - first:
+      213: -1336126861158521038
+    second: gentleman_107
+  - first:
+      213: 4977261228894342632
+    second: gentleman_108
+  - first:
+      213: 7594393622796507870
+    second: gentleman_109
+  - first:
+      213: -2344524423816028591
+    second: gentleman_110
+  - first:
+      213: 4429295916083039476
+    second: gentleman_111
+  - first:
+      213: -5809206714677957752
+    second: gentleman_112
+  - first:
+      213: 6826913269417932818
+    second: gentleman_113
+  - first:
+      213: 5088103616034993639
+    second: gentleman_114
+  - first:
+      213: 6793545634048312179
+    second: gentleman_115
+  - first:
+      213: 4137146536619937983
+    second: gentleman_116
+  - first:
+      213: -234684956597752675
+    second: gentleman_117
+  - first:
+      213: 966464325688634793
+    second: gentleman_118
+  - first:
+      213: -2986006739018314945
+    second: gentleman_119
+  - first:
+      213: -1300268879583847779
+    second: gentleman_120
+  - first:
+      213: 6974304855549638829
+    second: gentleman_121
+  - first:
+      213: -2322657099058986325
+    second: gentleman_122
+  - first:
+      213: -4075794717394352512
+    second: gentleman_123
+  - first:
+      213: 1213290535930912566
+    second: gentleman_124
+  - first:
+      213: -1127410687338232784
+    second: gentleman_125
+  - first:
+      213: -1718113876753956892
+    second: gentleman_126
+  - first:
+      213: 3266892463246540435
+    second: gentleman_127
+  - first:
+      213: -3179551261585500516
+    second: gentleman_128
+  - first:
+      213: 5363203053967042333
+    second: gentleman_129
+  - first:
+      213: 1270814534999594441
+    second: gentleman_130
+  - first:
+      213: -8767208068093900711
+    second: gentleman_131
+  - first:
+      213: -6266546409570150531
+    second: gentleman_132
+  - first:
+      213: -6742022961179331487
+    second: gentleman_133
+  - first:
+      213: -1250807815130403636
+    second: gentleman_134
+  - first:
+      213: -238408698766118902
+    second: gentleman_135
+  - first:
+      213: 3963306503043860349
+    second: gentleman_136
+  - first:
+      213: 450821946790942708
+    second: gentleman_137
+  - first:
+      213: -1154918324638203493
+    second: gentleman_138
+  - first:
+      213: -5571106373976796546
+    second: gentleman_139
+  - first:
+      213: -1081124649529120733
+    second: gentleman_140
+  - first:
+      213: -7893909010849299830
+    second: gentleman_141
+  - first:
+      213: -6836723459074712594
+    second: gentleman_142
+  - first:
+      213: 1142221794553799291
+    second: gentleman_143
+  - first:
+      213: 4997304678580799548
+    second: gentleman_144
+  - first:
+      213: 8727424213766361566
+    second: gentleman_145
+  - first:
+      213: -7230279150379304701
+    second: gentleman_146
+  - first:
+      213: -8250621387226039300
+    second: gentleman_147
+  - first:
+      213: 8078823358943646236
+    second: gentleman_148
+  - first:
+      213: 7655863955664710366
+    second: gentleman_149
+  - first:
+      213: 3570549936520668275
+    second: gentleman_150
+  - first:
+      213: -6249078641047461510
+    second: gentleman_151
+  - first:
+      213: 23782477912273368
+    second: gentleman_152
+  - first:
+      213: -7774430907776641079
+    second: gentleman_153
+  - first:
+      213: 322468797121367583
+    second: gentleman_154
+  - first:
+      213: -6873179144237252541
+    second: gentleman_155
+  - first:
+      213: 8159981356514958098
+    second: gentleman_156
+  - first:
+      213: 2968017981882656891
+    second: gentleman_157
+  - first:
+      213: -790739540881280208
+    second: gentleman_158
+  - first:
+      213: 7519187411518579755
+    second: gentleman_159
+  - first:
+      213: 1583603043706909553
+    second: gentleman_160
+  - first:
+      213: -1286264520617390989
+    second: gentleman_161
+  - first:
+      213: -2491211956470797041
+    second: gentleman_162
+  - first:
+      213: 7713794619751105580
+    second: gentleman_163
+  - first:
+      213: 8517356894928341106
+    second: gentleman_164
+  - first:
+      213: 7821248699787965194
+    second: gentleman_165
+  - first:
+      213: 6851950187778049446
+    second: gentleman_166
+  - first:
+      213: -2492471706001344771
+    second: gentleman_167
+  - first:
+      213: 3575114063616256173
+    second: gentleman_168
+  - first:
+      213: 8367342457115743633
+    second: gentleman_169
+  - first:
+      213: 8353002877442912552
+    second: gentleman_170
+  - first:
+      213: 6788831615940118419
+    second: gentleman_171
+  - first:
+      213: -1266494755002760181
+    second: gentleman_172
+  - first:
+      213: -8461259053833883942
+    second: gentleman_173
+  - first:
+      213: -3997137089231603337
+    second: gentleman_174
+  - first:
+      213: 8977269783571215268
+    second: gentleman_175
+  - first:
+      213: 6880349308231714598
+    second: gentleman_176
+  - first:
+      213: 4176395519324450579
+    second: gentleman_177
+  - first:
+      213: -8113802132842000393
+    second: gentleman_178
+  - first:
+      213: 4235392088992104573
+    second: gentleman_179
+  - first:
+      213: 6433358979158149184
+    second: gentleman_180
+  - first:
+      213: -1762643635330474514
+    second: gentleman_181
+  - first:
+      213: 679072921929246748
+    second: gentleman_182
+  - first:
+      213: 8978161741685217882
+    second: gentleman_183
+  - first:
+      213: 6730351923486242412
+    second: gentleman_184
+  - first:
+      213: 1615681036186179731
+    second: gentleman_185
+  - first:
+      213: 1550589227487455888
+    second: gentleman_186
+  - first:
+      213: -8541918209104999055
+    second: gentleman_187
+  - first:
+      213: -6198591393330247752
+    second: gentleman_188
+  - first:
+      213: 3349738569873358322
+    second: gentleman_189
+  - first:
+      213: -3977304555802835853
+    second: gentleman_190
+  - first:
+      213: 296786356437671763
+    second: gentleman_191
+  - first:
+      213: 1926281279465666824
+    second: gentleman_192
+  - first:
+      213: 1719404662184677997
+    second: gentleman_193
+  - first:
+      213: -9173454038101442429
+    second: gentleman_194
+  - first:
+      213: -166176466038165590
+    second: gentleman_195
+  - first:
+      213: -7368132641920997334
+    second: gentleman_196
+  - first:
+      213: -7594827671989322001
+    second: gentleman_197
+  - first:
+      213: 6086829562442923255
+    second: gentleman_198
+  - first:
+      213: -9033714922900433883
+    second: gentleman_199
+  - first:
+      213: 7600291773563658596
+    second: gentleman_200
+  - first:
+      213: 845394853162758571
+    second: gentleman_201
+  - first:
+      213: -90780071350727650
+    second: gentleman_202
+  - first:
+      213: 1821694299007017302
+    second: gentleman_203
+  - first:
+      213: -4022684941034140507
+    second: gentleman_204
+  - first:
+      213: -6907591023894725836
+    second: gentleman_205
+  - first:
+      213: -7732835421938952483
+    second: gentleman_206
+  - first:
+      213: -9146434458780974653
+    second: gentleman_207
+  - first:
+      213: -2652957205098702743
+    second: gentleman_208
+  - first:
+      213: 4710897131951263618
+    second: gentleman_209
+  - first:
+      213: -2434562715883036884
+    second: gentleman_210
+  - first:
+      213: -5977137676985375532
+    second: gentleman_211
+  - first:
+      213: -1513011475054589553
+    second: gentleman_212
+  - first:
+      213: -6389506025624326895
+    second: gentleman_213
+  - first:
+      213: -2626530458803663383
+    second: gentleman_214
+  - first:
+      213: 8013308531040860776
+    second: gentleman_215
+  - first:
+      213: 8048252339374163995
+    second: gentleman_216
+  - first:
+      213: 6631011611319290421
+    second: gentleman_217
+  - first:
+      213: 2319428666603199790
+    second: gentleman_218
+  - first:
+      213: -3170693783987285411
+    second: gentleman_219
+  - first:
+      213: -7385572713388856461
+    second: gentleman_220
+  - first:
+      213: 6734306903194414227
+    second: gentleman_221
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gentleman_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7697295ddc8d4a7e95c9494ecad7908
+      internalID: -5517350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb5cf08ebe6ab4ef98580dac9d69cc7a
+      internalID: 1674849904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 279745e4a10bd4744a039ffafb1447cd
+      internalID: -1840167397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26251a09d18894bfa85d8a794bcb886e
+      internalID: 770815177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5909b2ed97ee34de286b4936edb5d91d
+      internalID: 853070492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e55a8efe575c491b82ba66689777277
+      internalID: 1289160749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b75c5d28f564c4178a90cc9cc0965b8a
+      internalID: 102646308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ff0bbb405e8a4b26b29d67207e0a04f
+      internalID: -498397066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dabb0ee5718474455bfe8bb243a9b09c
+      internalID: -361412765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c4bee985f2e444c1bb60cc002a5a9e0
+      internalID: 2102154912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 944e9e3ef04f44efeb370b6e5fe85b94
+      internalID: 1849923625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15cca7e0d9edf4cd2b0e1d73fc9a1ec0
+      internalID: -1913963835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a40bbae3ac9114bd9bde7139e3551d80
+      internalID: 3761955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d476c07bfa2347b2bdb58b8c96c57b9
+      internalID: -1946377045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e7e20871422940059984c79b20025a4
+      internalID: 1623876467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d4e1d533ef05449f9180ea14ebcc400
+      internalID: 1556788806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b030f4e47e7dc43478d7685b3244b115
+      internalID: -1859468896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5c2718166b614475aa7358f66267fad
+      internalID: 1702928742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc70af5c0706e4eb29b7ffac0e509659
+      internalID: -173394890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28efd84f85ff74dc48700c4b0a22a30c
+      internalID: -1892470170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4928caabace1847c7adf883e905fc2b5
+      internalID: 854933652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0eff57750896449598bb57ac47a7e50
+      internalID: -1160740121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c669c6ca068544e5bf11a20e980e98b
+      internalID: 991069843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98b4964ac8c3f43ff9a5357933602ef5
+      internalID: -385014463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4197f1dec21d64e46b7fae6f0694d9a3
+      internalID: 1548531654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a385e44b156fa474bb08528d0668a434
+      internalID: -533115604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 499c9840f1f6440b9b9cec7c6e0d91e6
+      internalID: 1984674888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cb7b25c6953443f79547618bd88ab0b
+      internalID: 128616658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33e4f12da175046d2811b34a4d982685
+      internalID: -1691539973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3dc266d187464457bcc7dcb3e99e521
+      internalID: 1136241440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 117d5de9bc8dd4bf6b10f46c397f43fd
+      internalID: 1807231387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0684122be6e9f4bdd93c5e04ccc67990
+      internalID: -2069547293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ec66e8789fda479aabca44ca2b072a6
+      internalID: -1729970007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7994638565be5437d9b6ee87d9d8979a
+      internalID: 1240126185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fe507aae13644588a32dacf9f74f0df
+      internalID: -1096018954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6c8b58289025415da882bc39ddaa024
+      internalID: 1842515817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad1e1371816f04d35ad143cbac8c5538
+      internalID: -2057369167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5a766769b8664f289fa9f5441ef9a53
+      internalID: 948377313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cc815bbbae4142afb9784bc3b98d126
+      internalID: 896480238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8f4b81a34c2c46cda6930fe84516bff
+      internalID: -174195583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78a2393268c6645c69dc431685b00b0c
+      internalID: 1656559547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d331b391779014694990c3737737d33f
+      internalID: 264257261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1f514b107876439b848e64f07de3134
+      internalID: -925019573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f42ecfdca53b54fad99c84bc3bc45cad
+      internalID: 1657279371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f755ca68d7ffb4965a39f56f4c026ba7
+      internalID: 46795827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d032078563a8642fe875d73a9dc98d11
+      internalID: -801711712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efdfb05af46c244d99664177f8ee5c27
+      internalID: 1982827411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 816976f92b19c4738bae94e622c9c7bd
+      internalID: -2119000496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bafb3d0a8f92249bea397c92c6d84471
+      internalID: 1419778029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9045b28b2f4374a46b53214872f5e7c4
+      internalID: -1348210642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecacfedfb3e33449bbb3c006f7064dcc
+      internalID: 659047125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02459c6dcb1884560b4906158630e849
+      internalID: 1692022596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e5e1fd1f3e014c269dc71b94c23a483
+      internalID: 933759998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adfe2d25b5d104d37ba4a50e8360e2dd
+      internalID: -203675998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ef1964c0040a49e2afb9fbb4d0d1135
+      internalID: 715063163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e855a74882cf244cebd039e72f86e4aa
+      internalID: 682822698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afd9afb5502da43c39ba0e7a881292dc
+      internalID: -1718633488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gentleman_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a84b829acb014edc828357e923e388b
+      internalID: 565340863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: eaa94e970cde84f80ba0592c901858bc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      gentleman_block_0_0: 1419778029
+      gentleman_block_1_0: -1348210642
+      gentleman_block_2_0: 659047125
+      gentleman_block_3_0: 1692022596
+      gentleman_die_0_0: -1718633488
+      gentleman_die_0_1: 565340863
+      gentleman_hurt_0_0: 933759998
+      gentleman_hurt_1_0: -203675998
+      gentleman_hurt_2_0: 715063163
+      gentleman_hurt_3_0: 682822698
+      gentleman_sword_0_0: -1729970007
+      gentleman_sword_0_1: 1240126185
+      gentleman_sword_0_2: -1096018954
+      gentleman_sword_0_3: 1842515817
+      gentleman_sword_1_0: -2057369167
+      gentleman_sword_1_1: 948377313
+      gentleman_sword_1_2: 896480238
+      gentleman_sword_1_3: -174195583
+      gentleman_sword_2_0: 1656559547
+      gentleman_sword_2_1: 264257261
+      gentleman_sword_2_2: -925019573
+      gentleman_sword_2_3: 1657279371
+      gentleman_sword_3_0: 46795827
+      gentleman_sword_3_1: -801711712
+      gentleman_sword_3_2: 1982827411
+      gentleman_sword_3_3: -2119000496
+      gentleman_walk_0_0: -5517350
+      gentleman_walk_0_1: 1674849904
+      gentleman_walk_0_2: -1840167397
+      gentleman_walk_0_3: 770815177
+      gentleman_walk_0_4: 853070492
+      gentleman_walk_0_5: 1289160749
+      gentleman_walk_0_6: 102646308
+      gentleman_walk_0_7: -498397066
+      gentleman_walk_1_0: -361412765
+      gentleman_walk_1_1: 2102154912
+      gentleman_walk_1_2: 1849923625
+      gentleman_walk_1_3: -1913963835
+      gentleman_walk_1_4: 3761955
+      gentleman_walk_1_5: -1946377045
+      gentleman_walk_1_6: 1623876467
+      gentleman_walk_1_7: 1556788806
+      gentleman_walk_2_0: -1859468896
+      gentleman_walk_2_1: 1702928742
+      gentleman_walk_2_2: -173394890
+      gentleman_walk_2_3: -1892470170
+      gentleman_walk_2_4: 854933652
+      gentleman_walk_2_5: -1160740121
+      gentleman_walk_2_6: 991069843
+      gentleman_walk_2_7: -385014463
+      gentleman_walk_3_0: 1548531654
+      gentleman_walk_3_1: -533115604
+      gentleman_walk_3_2: 1984674888
+      gentleman_walk_3_3: 128616658
+      gentleman_walk_3_4: -1691539973
+      gentleman_walk_3_5: 1136241440
+      gentleman_walk_3_6: 1807231387
+      gentleman_walk_3_7: -2069547293
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

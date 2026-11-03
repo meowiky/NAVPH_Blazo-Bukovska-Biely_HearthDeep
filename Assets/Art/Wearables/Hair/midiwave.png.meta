@@ -1,0 +1,2141 @@
+fileFormatVersion: 2
+guid: 98637a0473107413c972ed89da550bac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3541124577351421479
+    second: midiwave_0
+  - first:
+      213: -423071526478454816
+    second: midiwave_1
+  - first:
+      213: 1775261474905210666
+    second: midiwave_2
+  - first:
+      213: -3804186141495539513
+    second: midiwave_3
+  - first:
+      213: -5589268946417700771
+    second: midiwave_4
+  - first:
+      213: 9044392065125221555
+    second: midiwave_5
+  - first:
+      213: 6736258625765780199
+    second: midiwave_6
+  - first:
+      213: -4717401210698613845
+    second: midiwave_7
+  - first:
+      213: 3629771335492090307
+    second: midiwave_8
+  - first:
+      213: 3269515072211824946
+    second: midiwave_9
+  - first:
+      213: 2761428107670717435
+    second: midiwave_10
+  - first:
+      213: -4104259225696862493
+    second: midiwave_11
+  - first:
+      213: 3220793887358740684
+    second: midiwave_12
+  - first:
+      213: -5667571844474979958
+    second: midiwave_13
+  - first:
+      213: 6662642701903569422
+    second: midiwave_14
+  - first:
+      213: -5136871336443373320
+    second: midiwave_15
+  - first:
+      213: -5519020616949231521
+    second: midiwave_16
+  - first:
+      213: 8446318125666049644
+    second: midiwave_17
+  - first:
+      213: 5771372887967600945
+    second: midiwave_18
+  - first:
+      213: 7205210796486788517
+    second: midiwave_19
+  - first:
+      213: 8970495094079808075
+    second: midiwave_20
+  - first:
+      213: -7085711128754932317
+    second: midiwave_21
+  - first:
+      213: 421594479529130972
+    second: midiwave_22
+  - first:
+      213: 7422793872482212196
+    second: midiwave_23
+  - first:
+      213: 3165519675929656546
+    second: midiwave_24
+  - first:
+      213: -5526892193680592868
+    second: midiwave_25
+  - first:
+      213: -132344704562972888
+    second: midiwave_26
+  - first:
+      213: 8022411679456509069
+    second: midiwave_27
+  - first:
+      213: -8115171250287956028
+    second: midiwave_28
+  - first:
+      213: 6207187801698229887
+    second: midiwave_29
+  - first:
+      213: -7310752408252957441
+    second: midiwave_30
+  - first:
+      213: 6887445544928879175
+    second: midiwave_31
+  - first:
+      213: 783951416163503760
+    second: midiwave_32
+  - first:
+      213: 6050226631742182833
+    second: midiwave_33
+  - first:
+      213: 3742009919956262551
+    second: midiwave_34
+  - first:
+      213: 1347798204030610781
+    second: midiwave_35
+  - first:
+      213: -2777307500300771785
+    second: midiwave_36
+  - first:
+      213: -3192756007929484023
+    second: midiwave_37
+  - first:
+      213: 6832669431971754880
+    second: midiwave_38
+  - first:
+      213: -4640890779173126821
+    second: midiwave_39
+  - first:
+      213: -4036157836355789874
+    second: midiwave_40
+  - first:
+      213: -3301426600277114906
+    second: midiwave_41
+  - first:
+      213: -6417353753589881371
+    second: midiwave_42
+  - first:
+      213: 5648722667754004994
+    second: midiwave_43
+  - first:
+      213: -562828798504979560
+    second: midiwave_44
+  - first:
+      213: 7096876166109418826
+    second: midiwave_45
+  - first:
+      213: -2812534219439816749
+    second: midiwave_46
+  - first:
+      213: -19255978303433539
+    second: midiwave_47
+  - first:
+      213: -4806322623105171352
+    second: midiwave_48
+  - first:
+      213: 3781890873011941246
+    second: midiwave_49
+  - first:
+      213: -6701367904483985097
+    second: midiwave_50
+  - first:
+      213: 6450395108732747551
+    second: midiwave_51
+  - first:
+      213: -7586347941191770490
+    second: midiwave_52
+  - first:
+      213: -6928130297800439423
+    second: midiwave_53
+  - first:
+      213: -1799155749510906333
+    second: midiwave_54
+  - first:
+      213: 1823744847919334854
+    second: midiwave_55
+  - first:
+      213: -5957293539090751987
+    second: midiwave_56
+  - first:
+      213: 601369386853486598
+    second: midiwave_57
+  - first:
+      213: -27751552449891244
+    second: midiwave_58
+  - first:
+      213: 4986329444494208406
+    second: midiwave_59
+  - first:
+      213: 1028818702346109576
+    second: midiwave_60
+  - first:
+      213: 4919174623903386605
+    second: midiwave_61
+  - first:
+      213: -2212269332332018829
+    second: midiwave_62
+  - first:
+      213: 8904991702800310317
+    second: midiwave_63
+  - first:
+      213: 3910397999652148132
+    second: midiwave_64
+  - first:
+      213: 750509613895897991
+    second: midiwave_65
+  - first:
+      213: 535661094667287785
+    second: midiwave_66
+  - first:
+      213: -1344665753314091725
+    second: midiwave_67
+  - first:
+      213: 4883855543827578610
+    second: midiwave_68
+  - first:
+      213: -5660793248061761935
+    second: midiwave_69
+  - first:
+      213: 8887030688687898941
+    second: midiwave_70
+  - first:
+      213: 1698904129263756171
+    second: midiwave_71
+  - first:
+      213: -7190550167256617466
+    second: midiwave_72
+  - first:
+      213: 1887592301122990018
+    second: midiwave_73
+  - first:
+      213: -5906461882401682801
+    second: midiwave_74
+  - first:
+      213: 2224879791482121886
+    second: midiwave_75
+  - first:
+      213: 8976379721266458948
+    second: midiwave_76
+  - first:
+      213: 937877902267478773
+    second: midiwave_77
+  - first:
+      213: 1904398714533283422
+    second: midiwave_78
+  - first:
+      213: 5892040674371938707
+    second: midiwave_79
+  - first:
+      213: 3687627013365519805
+    second: midiwave_80
+  - first:
+      213: 1566537674197793674
+    second: midiwave_81
+  - first:
+      213: 7598262615035573710
+    second: midiwave_82
+  - first:
+      213: 2919430467393067743
+    second: midiwave_83
+  - first:
+      213: -4314420665275844879
+    second: midiwave_84
+  - first:
+      213: 8609269298311531968
+    second: midiwave_85
+  - first:
+      213: -6485261080889228884
+    second: midiwave_86
+  - first:
+      213: -8662620406952115103
+    second: midiwave_87
+  - first:
+      213: 8671375509669834995
+    second: midiwave_88
+  - first:
+      213: 2401828415974773529
+    second: midiwave_89
+  - first:
+      213: -7011415104191169776
+    second: midiwave_90
+  - first:
+      213: 86446547902506261
+    second: midiwave_91
+  - first:
+      213: 1996342691488565830
+    second: midiwave_92
+  - first:
+      213: -8215523757821939566
+    second: midiwave_93
+  - first:
+      213: 5338586758087706260
+    second: midiwave_94
+  - first:
+      213: 3913428849007620189
+    second: midiwave_95
+  - first:
+      213: -1525232161502140048
+    second: midiwave_96
+  - first:
+      213: 492639622065551787
+    second: midiwave_97
+  - first:
+      213: -3102356376549115333
+    second: midiwave_98
+  - first:
+      213: 665049957094039679
+    second: midiwave_99
+  - first:
+      213: 4965308854126978150
+    second: midiwave_100
+  - first:
+      213: -3836820773783386043
+    second: midiwave_101
+  - first:
+      213: -2374295634165254589
+    second: midiwave_102
+  - first:
+      213: 8943704108879588373
+    second: midiwave_103
+  - first:
+      213: 3444998949314054994
+    second: midiwave_104
+  - first:
+      213: -3283800219375391092
+    second: midiwave_105
+  - first:
+      213: 8153636091616711694
+    second: midiwave_106
+  - first:
+      213: -2802968160181401073
+    second: midiwave_107
+  - first:
+      213: -7646524374173105291
+    second: midiwave_108
+  - first:
+      213: 7080272415820444176
+    second: midiwave_109
+  - first:
+      213: 1258459988549224912
+    second: midiwave_110
+  - first:
+      213: -1759732043590724859
+    second: midiwave_111
+  - first:
+      213: 226371444845082473
+    second: midiwave_112
+  - first:
+      213: -5877584743364422118
+    second: midiwave_113
+  - first:
+      213: 5993623078632679166
+    second: midiwave_114
+  - first:
+      213: 5823144628272179419
+    second: midiwave_115
+  - first:
+      213: -6034847656280411206
+    second: midiwave_116
+  - first:
+      213: -4015248514655553161
+    second: midiwave_117
+  - first:
+      213: 730999435893615871
+    second: midiwave_118
+  - first:
+      213: -7183833270718216649
+    second: midiwave_119
+  - first:
+      213: 8740562704187783828
+    second: midiwave_120
+  - first:
+      213: -1890996440579460346
+    second: midiwave_121
+  - first:
+      213: -7798408824432770054
+    second: midiwave_122
+  - first:
+      213: 5512661379062216926
+    second: midiwave_123
+  - first:
+      213: -279795635497414634
+    second: midiwave_124
+  - first:
+      213: 4094466415439617279
+    second: midiwave_125
+  - first:
+      213: -1569866058919318716
+    second: midiwave_126
+  - first:
+      213: 6726627883457043015
+    second: midiwave_127
+  - first:
+      213: 5253209567297402170
+    second: midiwave_128
+  - first:
+      213: -3587050738230487568
+    second: midiwave_129
+  - first:
+      213: -864749480719115898
+    second: midiwave_130
+  - first:
+      213: 1045607202765207858
+    second: midiwave_131
+  - first:
+      213: 1505752022421353742
+    second: midiwave_132
+  - first:
+      213: -34783385587291885
+    second: midiwave_133
+  - first:
+      213: 5684104839230479771
+    second: midiwave_134
+  - first:
+      213: -2606596445379622926
+    second: midiwave_135
+  - first:
+      213: 2045161819590984045
+    second: midiwave_136
+  - first:
+      213: -3229938996455562472
+    second: midiwave_137
+  - first:
+      213: 743989446121731105
+    second: midiwave_138
+  - first:
+      213: -7123741518023205934
+    second: midiwave_139
+  - first:
+      213: -8113925148022545382
+    second: midiwave_140
+  - first:
+      213: 3159104477825929996
+    second: midiwave_141
+  - first:
+      213: 8677522174111906658
+    second: midiwave_142
+  - first:
+      213: -7766973915159592524
+    second: midiwave_143
+  - first:
+      213: -2711976301170435388
+    second: midiwave_144
+  - first:
+      213: 5428076980511838500
+    second: midiwave_145
+  - first:
+      213: 3475944707722276929
+    second: midiwave_146
+  - first:
+      213: 5334724709129679393
+    second: midiwave_147
+  - first:
+      213: -2592740127863039453
+    second: midiwave_148
+  - first:
+      213: -6863886971242809027
+    second: midiwave_149
+  - first:
+      213: -4994025205092134477
+    second: midiwave_150
+  - first:
+      213: -6876554103141117876
+    second: midiwave_151
+  - first:
+      213: -442016431937258640
+    second: midiwave_152
+  - first:
+      213: 8788764062224585251
+    second: midiwave_153
+  - first:
+      213: 7460818128499874836
+    second: midiwave_154
+  - first:
+      213: 7061590291326267787
+    second: midiwave_155
+  - first:
+      213: 447523828123654458
+    second: midiwave_156
+  - first:
+      213: 1617173359127154855
+    second: midiwave_157
+  - first:
+      213: -5556474199449516161
+    second: midiwave_158
+  - first:
+      213: -3215937775833233671
+    second: midiwave_159
+  - first:
+      213: 2728024896120211004
+    second: midiwave_160
+  - first:
+      213: -1707831192220042220
+    second: midiwave_161
+  - first:
+      213: 6441181820109568638
+    second: midiwave_162
+  - first:
+      213: 2962449413049642439
+    second: midiwave_163
+  - first:
+      213: -4242652753029115233
+    second: midiwave_164
+  - first:
+      213: -8915340786728433604
+    second: midiwave_165
+  - first:
+      213: -3780003806547312344
+    second: midiwave_166
+  - first:
+      213: 6058980851591607956
+    second: midiwave_167
+  - first:
+      213: -3627869058087345192
+    second: midiwave_168
+  - first:
+      213: 8881607033422541539
+    second: midiwave_169
+  - first:
+      213: -8600047213772034847
+    second: midiwave_170
+  - first:
+      213: 7370574866312960151
+    second: midiwave_171
+  - first:
+      213: 6819396207943061890
+    second: midiwave_172
+  - first:
+      213: -561084756567849585
+    second: midiwave_173
+  - first:
+      213: -8741486577606308791
+    second: midiwave_174
+  - first:
+      213: 9150157740208652765
+    second: midiwave_175
+  - first:
+      213: -1004329081998602567
+    second: midiwave_176
+  - first:
+      213: 9055171635709565197
+    second: midiwave_177
+  - first:
+      213: 5588977423422435414
+    second: midiwave_178
+  - first:
+      213: 1248239205378746373
+    second: midiwave_179
+  - first:
+      213: 4829900458740727019
+    second: midiwave_180
+  - first:
+      213: -2101013064392573803
+    second: midiwave_181
+  - first:
+      213: -2571923234338067493
+    second: midiwave_182
+  - first:
+      213: -8659942238308528997
+    second: midiwave_183
+  - first:
+      213: 1151499879602470461
+    second: midiwave_184
+  - first:
+      213: 9163999590835915288
+    second: midiwave_185
+  - first:
+      213: -6851092517322116186
+    second: midiwave_186
+  - first:
+      213: 763633293642838420
+    second: midiwave_187
+  - first:
+      213: 4278644469328348707
+    second: midiwave_188
+  - first:
+      213: -5941288079037530396
+    second: midiwave_189
+  - first:
+      213: 5274491908965950036
+    second: midiwave_190
+  - first:
+      213: 3045038189559091183
+    second: midiwave_191
+  - first:
+      213: 3627456008301203304
+    second: midiwave_192
+  - first:
+      213: -6450988557581020341
+    second: midiwave_193
+  - first:
+      213: -790900274247814559
+    second: midiwave_194
+  - first:
+      213: 885260230764617059
+    second: midiwave_195
+  - first:
+      213: 7009163749686668317
+    second: midiwave_196
+  - first:
+      213: -3302097349966956437
+    second: midiwave_197
+  - first:
+      213: -6493494174853350286
+    second: midiwave_198
+  - first:
+      213: 5608361943727649983
+    second: midiwave_199
+  - first:
+      213: 6825374262252051749
+    second: midiwave_200
+  - first:
+      213: 2188158887747201439
+    second: midiwave_201
+  - first:
+      213: 898579505797489429
+    second: midiwave_202
+  - first:
+      213: -2842563401831452120
+    second: midiwave_203
+  - first:
+      213: -7776173058367125816
+    second: midiwave_204
+  - first:
+      213: 4694486642818840594
+    second: midiwave_205
+  - first:
+      213: -7853148875634761643
+    second: midiwave_206
+  - first:
+      213: 2146189128002254076
+    second: midiwave_207
+  - first:
+      213: 5491151781224532601
+    second: midiwave_208
+  - first:
+      213: 4367560926163193437
+    second: midiwave_209
+  - first:
+      213: -4804408995641900837
+    second: midiwave_210
+  - first:
+      213: -6654057152427706641
+    second: midiwave_211
+  - first:
+      213: -834597296357644214
+    second: midiwave_212
+  - first:
+      213: -7055464745820528528
+    second: midiwave_213
+  - first:
+      213: 2624525047926499860
+    second: midiwave_214
+  - first:
+      213: -1440029019411761817
+    second: midiwave_215
+  - first:
+      213: 9133394208325933537
+    second: midiwave_216
+  - first:
+      213: 4551821644821490387
+    second: midiwave_217
+  - first:
+      213: -423737213306150519
+    second: midiwave_218
+  - first:
+      213: -8292596807518259218
+    second: midiwave_219
+  - first:
+      213: -8329558868324140014
+    second: midiwave_220
+  - first:
+      213: 507290483877906541
+    second: midiwave_221
+  - first:
+      213: 4444797373492784009
+    second: midiwave_222
+  - first:
+      213: 5665171720885095545
+    second: midiwave_223
+  - first:
+      213: -5871431277734795847
+    second: midiwave_224
+  - first:
+      213: 9046828766302562236
+    second: midiwave_225
+  - first:
+      213: 5630169209147804302
+    second: midiwave_226
+  - first:
+      213: 3609990690533065621
+    second: midiwave_227
+  - first:
+      213: -4733561465573746081
+    second: midiwave_228
+  - first:
+      213: -972797638610929195
+    second: midiwave_229
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: midiwave_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 727f2d19c7275473699599b891576c64
+      internalID: -565902224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f05f0d97ee6e647079491009b32194e9
+      internalID: 990217341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d517af830e5840c5947e3d82e4bbf07
+      internalID: 1570062333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 734c49a741ea246be92946b466ad0ce0
+      internalID: -724618353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a75a9696e5504194ac753dd486b2fba
+      internalID: -283205955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e341ffef28618425ebdfd53cbb7856f0
+      internalID: -2009326503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f9e860b4b598450d8a62880005fc02c
+      internalID: 613539197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a334c7e2d71a432eb6b7d95177d70d0
+      internalID: -1325397253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65e44d7bb6ea344c8baf4befdc48dbb0
+      internalID: -1560060488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78a1e47f4196847d89613eb277b218dd
+      internalID: 1809539240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7494137555ff48668b7ee8ed60d9c12
+      internalID: -1728944396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 377ca3975d1a9415eb162e90a387f0c6
+      internalID: -912002066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c90a1a035f278488ab45028b50bf5d41
+      internalID: -2104487178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2715452511b1f4f34a03187abb5a65d3
+      internalID: 1120456132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18688acaa704644f183574a52b566d83
+      internalID: -493554384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf31b39c87c9c40a699ba1bbd9e22c92
+      internalID: -523908300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15dd86958b4d048149a1aba273058f1c
+      internalID: -311508794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc1ce39283ad64f07881def8b0d5eba1
+      internalID: 1870628499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 222f9c781e43a415b96c83650901202e
+      internalID: -1055370972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd55581ab61574b8c8053309097d68ed
+      internalID: 402794683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e18b95e2d36348d1812b5321483a9f4
+      internalID: -1192735052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31b092f042b864010823e047c2ce688f
+      internalID: 1274832487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 292868fa0f99d426896d6ffd8c4b0f90
+      internalID: -1111014646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a227f68a5ae744cfeb460ba728bacc63
+      internalID: -759760221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 056290f93fe07478e8fbb09177331c38
+      internalID: 1756794882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d15cc2dca7db14e61a6946d5c9e94ae9
+      internalID: 1337288274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ada3f6c1eb54486dbaf17f47255e32a
+      internalID: -1181443561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb285ca3c794c4ef994b40fdfb9247ac
+      internalID: 1015310573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e00ff7d8863014be3a25eddfdc3228cc
+      internalID: 1977328876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 852223e7ca8574015b5766b6a3d43534
+      internalID: 54337287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b394432e9c214bb696dc77988762727
+      internalID: -1364438346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a2727af913bc47a5af7e4d871cd6821
+      internalID: 504813527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3bc9068ecf634b56aa75131b5a0ab7f
+      internalID: -241735219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 224af5ebd13d24ad0a4a56c7c1545929
+      internalID: 1027312387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6d27e6aa743c4d66abd81726678c339
+      internalID: 83740148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f4109c7666144409a744dd81f240f1d
+      internalID: 61156320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a08bb3d62e2e4b91add466621acf03b
+      internalID: 1361469134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59990fed0d445408592f71feb1f830f8
+      internalID: -593177373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eac5c104fa63477da4a098f6641fc17
+      internalID: -1978492941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e50c49f6ca514f98b1939aabd12e482
+      internalID: 272962795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5745584184a004b95966e8b1084acc81
+      internalID: -2130440784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 345611f4836e34109bb1ebd86dc5be02
+      internalID: 1474483380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98c65a6f348fb46cd8cb90c70afcbcb5
+      internalID: 683722167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9700629e26da04d5e9d78492b09cc62e
+      internalID: -89578550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 358e6e1ad211b472eb22ad3418fb2f51
+      internalID: -1493468163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc3c94dff27a64e07bafea63b1846953
+      internalID: -651954028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c4dae0fcd7cb44f7a8ad0d68df18094
+      internalID: 1154671338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f02b36a250eba4ddd95b208a25fc78a1
+      internalID: 1984434213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58af87bc4058e416599ea613b579ea80
+      internalID: -1719340577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bc8d41c3f0dd48548031fefc63ceb0f
+      internalID: -163710784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff77e1dd6cec5468ab71147d0111b814
+      internalID: 1704066335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e7d2098d0aca40a4a210dcfdea9f8b8
+      internalID: -769762367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e29e7c97d0ad44c2fb1cbf3c8f2b5dcc
+      internalID: 56932568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c7aeb73ff3ff4da0af80773e9455d4c
+      internalID: -1502767535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86e22d56c4c63481d83b77818a1691b2
+      internalID: 2129435981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c34f07fa14c654d90a574795962edc7a
+      internalID: -2064315684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d087b1d508dd49698dc7d0abb47adb6
+      internalID: -2078111323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midiwave_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66cf28198c22d4f55a396e8b7a373edf
+      internalID: 1776736168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a4cc506e6c06e4f8c8fa055f71426f46
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      midiwave_block_0_0: -1719340577
+      midiwave_block_1_0: -163710784
+      midiwave_block_2_0: 1704066335
+      midiwave_block_3_0: -769762367
+      midiwave_die_0_0: -2078111323
+      midiwave_die_0_1: 1776736168
+      midiwave_hurt_0_0: 56932568
+      midiwave_hurt_1_0: -1502767535
+      midiwave_hurt_2_0: 2129435981
+      midiwave_hurt_3_0: -2064315684
+      midiwave_sword_0_0: -241735219
+      midiwave_sword_0_1: 1027312387
+      midiwave_sword_0_2: 83740148
+      midiwave_sword_0_3: 61156320
+      midiwave_sword_1_0: 1361469134
+      midiwave_sword_1_1: -593177373
+      midiwave_sword_1_2: -1978492941
+      midiwave_sword_1_3: 272962795
+      midiwave_sword_2_0: -2130440784
+      midiwave_sword_2_1: 1474483380
+      midiwave_sword_2_2: 683722167
+      midiwave_sword_2_3: -89578550
+      midiwave_sword_3_0: -1493468163
+      midiwave_sword_3_1: -651954028
+      midiwave_sword_3_2: 1154671338
+      midiwave_sword_3_3: 1984434213
+      midiwave_walk_0_0: -565902224
+      midiwave_walk_0_1: 990217341
+      midiwave_walk_0_2: 1570062333
+      midiwave_walk_0_3: -724618353
+      midiwave_walk_0_4: -283205955
+      midiwave_walk_0_5: -2009326503
+      midiwave_walk_0_6: 613539197
+      midiwave_walk_0_7: -1325397253
+      midiwave_walk_1_0: -1560060488
+      midiwave_walk_1_1: 1809539240
+      midiwave_walk_1_2: -1728944396
+      midiwave_walk_1_3: -912002066
+      midiwave_walk_1_4: -2104487178
+      midiwave_walk_1_5: 1120456132
+      midiwave_walk_1_6: -493554384
+      midiwave_walk_1_7: -523908300
+      midiwave_walk_2_0: -311508794
+      midiwave_walk_2_1: 1870628499
+      midiwave_walk_2_2: -1055370972
+      midiwave_walk_2_3: 402794683
+      midiwave_walk_2_4: -1192735052
+      midiwave_walk_2_5: 1274832487
+      midiwave_walk_2_6: -1111014646
+      midiwave_walk_2_7: -759760221
+      midiwave_walk_3_0: 1756794882
+      midiwave_walk_3_1: 1337288274
+      midiwave_walk_3_2: -1181443561
+      midiwave_walk_3_3: 1015310573
+      midiwave_walk_3_4: 1977328876
+      midiwave_walk_3_5: 54337287
+      midiwave_walk_3_6: -1364438346
+      midiwave_walk_3_7: 504813527
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

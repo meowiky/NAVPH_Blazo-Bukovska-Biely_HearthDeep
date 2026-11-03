@@ -1,0 +1,2141 @@
+fileFormatVersion: 2
+guid: 9d74d0572fe2b4fcaaef1e950a0b3e22
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -507730805829082370
+    second: ponytail_0
+  - first:
+      213: -385329856516604285
+    second: ponytail_1
+  - first:
+      213: 4965530074468544005
+    second: ponytail_2
+  - first:
+      213: -7112293631576553524
+    second: ponytail_3
+  - first:
+      213: -1854284024439056343
+    second: ponytail_4
+  - first:
+      213: 6147540002384899542
+    second: ponytail_5
+  - first:
+      213: 8599764548404029139
+    second: ponytail_6
+  - first:
+      213: -2115353893194550804
+    second: ponytail_7
+  - first:
+      213: -6462819973659676919
+    second: ponytail_8
+  - first:
+      213: -3005356589210805225
+    second: ponytail_9
+  - first:
+      213: -987373303989809168
+    second: ponytail_10
+  - first:
+      213: 2257876107062346517
+    second: ponytail_11
+  - first:
+      213: 8062215025664986643
+    second: ponytail_12
+  - first:
+      213: 3322880114273060503
+    second: ponytail_13
+  - first:
+      213: 6259441343493433509
+    second: ponytail_14
+  - first:
+      213: -8671463054056577114
+    second: ponytail_15
+  - first:
+      213: -5685596936428406224
+    second: ponytail_16
+  - first:
+      213: -6175244948155811241
+    second: ponytail_17
+  - first:
+      213: 1184390725146948560
+    second: ponytail_18
+  - first:
+      213: 3852720444243512853
+    second: ponytail_19
+  - first:
+      213: -8084984554103919860
+    second: ponytail_20
+  - first:
+      213: 2849430330501443974
+    second: ponytail_21
+  - first:
+      213: 1241715087858665473
+    second: ponytail_22
+  - first:
+      213: 3764350043421827812
+    second: ponytail_23
+  - first:
+      213: -2298533370385984726
+    second: ponytail_24
+  - first:
+      213: -3315837763481869234
+    second: ponytail_25
+  - first:
+      213: -945204552016580451
+    second: ponytail_26
+  - first:
+      213: -2711088948642217757
+    second: ponytail_27
+  - first:
+      213: 2205011293972242328
+    second: ponytail_28
+  - first:
+      213: 6851884070817466059
+    second: ponytail_29
+  - first:
+      213: -4069340157497910498
+    second: ponytail_30
+  - first:
+      213: -5474535860239296010
+    second: ponytail_31
+  - first:
+      213: 7401378550466256335
+    second: ponytail_32
+  - first:
+      213: 2047071917213181707
+    second: ponytail_33
+  - first:
+      213: -7722084054459134603
+    second: ponytail_34
+  - first:
+      213: 8687266324535313325
+    second: ponytail_35
+  - first:
+      213: 1591370856849298338
+    second: ponytail_36
+  - first:
+      213: -7078019309385613928
+    second: ponytail_37
+  - first:
+      213: -3535091459929342997
+    second: ponytail_38
+  - first:
+      213: 6757361995329385747
+    second: ponytail_39
+  - first:
+      213: 4720234291123360969
+    second: ponytail_40
+  - first:
+      213: -133193245210753157
+    second: ponytail_41
+  - first:
+      213: 772183622092307420
+    second: ponytail_42
+  - first:
+      213: -3424951003092049619
+    second: ponytail_43
+  - first:
+      213: 6300562493111249540
+    second: ponytail_44
+  - first:
+      213: 7511780587657599453
+    second: ponytail_45
+  - first:
+      213: 6019139947614951495
+    second: ponytail_46
+  - first:
+      213: -7697198177451693368
+    second: ponytail_47
+  - first:
+      213: -6491664275835174012
+    second: ponytail_48
+  - first:
+      213: 3705471626361598358
+    second: ponytail_49
+  - first:
+      213: 3897553263188543743
+    second: ponytail_50
+  - first:
+      213: 6368769895751873380
+    second: ponytail_51
+  - first:
+      213: 1541965049969753321
+    second: ponytail_52
+  - first:
+      213: -304232618241640712
+    second: ponytail_53
+  - first:
+      213: 6385373416045040559
+    second: ponytail_54
+  - first:
+      213: 1756007152160344792
+    second: ponytail_55
+  - first:
+      213: 7544198132796846437
+    second: ponytail_56
+  - first:
+      213: 7946677711210323990
+    second: ponytail_57
+  - first:
+      213: -7942460823073802968
+    second: ponytail_58
+  - first:
+      213: 8680947106979981649
+    second: ponytail_59
+  - first:
+      213: 645959334548768549
+    second: ponytail_60
+  - first:
+      213: -6731762294664754571
+    second: ponytail_61
+  - first:
+      213: 1587803499653826990
+    second: ponytail_62
+  - first:
+      213: -7438433209661721165
+    second: ponytail_63
+  - first:
+      213: 1385807900749782343
+    second: ponytail_64
+  - first:
+      213: 778496107442544755
+    second: ponytail_65
+  - first:
+      213: -2851054653880953775
+    second: ponytail_66
+  - first:
+      213: 1564739255668201687
+    second: ponytail_67
+  - first:
+      213: 4613702528852254577
+    second: ponytail_68
+  - first:
+      213: -4628106867993325319
+    second: ponytail_69
+  - first:
+      213: -741002346225811167
+    second: ponytail_70
+  - first:
+      213: -5817369263951982589
+    second: ponytail_71
+  - first:
+      213: 1712901440775941238
+    second: ponytail_72
+  - first:
+      213: 6634505626226449926
+    second: ponytail_73
+  - first:
+      213: -1527925938180066741
+    second: ponytail_74
+  - first:
+      213: 8420563928203306889
+    second: ponytail_75
+  - first:
+      213: -2235936483019292907
+    second: ponytail_76
+  - first:
+      213: 5516555855060081840
+    second: ponytail_77
+  - first:
+      213: 2901345175828709123
+    second: ponytail_78
+  - first:
+      213: 478317313813811081
+    second: ponytail_79
+  - first:
+      213: -6208685831490254208
+    second: ponytail_80
+  - first:
+      213: -7157952105621955604
+    second: ponytail_81
+  - first:
+      213: -8790686832537184018
+    second: ponytail_82
+  - first:
+      213: -4240922835528915587
+    second: ponytail_83
+  - first:
+      213: 8213604784189882342
+    second: ponytail_84
+  - first:
+      213: 1496394409288569855
+    second: ponytail_85
+  - first:
+      213: -7919087901456898933
+    second: ponytail_86
+  - first:
+      213: 8342564363520766135
+    second: ponytail_87
+  - first:
+      213: 5421533806414349358
+    second: ponytail_88
+  - first:
+      213: -3964589472950945501
+    second: ponytail_89
+  - first:
+      213: 2920523936355438754
+    second: ponytail_90
+  - first:
+      213: 3597034335242997276
+    second: ponytail_91
+  - first:
+      213: 1595816866509011547
+    second: ponytail_92
+  - first:
+      213: -8431586002878161480
+    second: ponytail_93
+  - first:
+      213: -3907006271604592928
+    second: ponytail_94
+  - first:
+      213: -7791920434815013319
+    second: ponytail_95
+  - first:
+      213: -3741961824357331931
+    second: ponytail_96
+  - first:
+      213: 1003131222645197580
+    second: ponytail_97
+  - first:
+      213: 4207286023233798745
+    second: ponytail_98
+  - first:
+      213: 1804771501400208836
+    second: ponytail_99
+  - first:
+      213: 4902398929867121349
+    second: ponytail_100
+  - first:
+      213: 2732556248920107550
+    second: ponytail_101
+  - first:
+      213: 7018036507464525881
+    second: ponytail_102
+  - first:
+      213: 5788987733910887754
+    second: ponytail_103
+  - first:
+      213: -8236985580165985209
+    second: ponytail_104
+  - first:
+      213: 3467062066273251548
+    second: ponytail_105
+  - first:
+      213: -2423039414674310140
+    second: ponytail_106
+  - first:
+      213: 6391943789221170234
+    second: ponytail_107
+  - first:
+      213: -3740453583539845401
+    second: ponytail_108
+  - first:
+      213: 4125692183774159280
+    second: ponytail_109
+  - first:
+      213: 2727574685200041390
+    second: ponytail_110
+  - first:
+      213: -4998206500293951669
+    second: ponytail_111
+  - first:
+      213: 901279301441150796
+    second: ponytail_112
+  - first:
+      213: -3782751439811473163
+    second: ponytail_113
+  - first:
+      213: 8889664792399001981
+    second: ponytail_114
+  - first:
+      213: 5101467473031616640
+    second: ponytail_115
+  - first:
+      213: 4046522581746690437
+    second: ponytail_116
+  - first:
+      213: -8861992946397799335
+    second: ponytail_117
+  - first:
+      213: 8750853885823881067
+    second: ponytail_118
+  - first:
+      213: -4430468954098464236
+    second: ponytail_119
+  - first:
+      213: -1126481189365008087
+    second: ponytail_120
+  - first:
+      213: 3318447612289832977
+    second: ponytail_121
+  - first:
+      213: 7024789629685272209
+    second: ponytail_122
+  - first:
+      213: 6743744538470182514
+    second: ponytail_123
+  - first:
+      213: -8946280497587545350
+    second: ponytail_124
+  - first:
+      213: 5806681798103336786
+    second: ponytail_125
+  - first:
+      213: 424363374232435819
+    second: ponytail_126
+  - first:
+      213: 4792907656216984183
+    second: ponytail_127
+  - first:
+      213: 3494108206404988057
+    second: ponytail_128
+  - first:
+      213: -3930465508813383129
+    second: ponytail_129
+  - first:
+      213: -238228586563519905
+    second: ponytail_130
+  - first:
+      213: -7035211786698399947
+    second: ponytail_131
+  - first:
+      213: -5359186651976614413
+    second: ponytail_132
+  - first:
+      213: -8507269843256012663
+    second: ponytail_133
+  - first:
+      213: -3680930846318514470
+    second: ponytail_134
+  - first:
+      213: 7398703102057959374
+    second: ponytail_135
+  - first:
+      213: -7504247947646839297
+    second: ponytail_136
+  - first:
+      213: 1822935136414078335
+    second: ponytail_137
+  - first:
+      213: -4201552811299050332
+    second: ponytail_138
+  - first:
+      213: -1820699376236959634
+    second: ponytail_139
+  - first:
+      213: -4732068238246600915
+    second: ponytail_140
+  - first:
+      213: 5524248562385856467
+    second: ponytail_141
+  - first:
+      213: 2215699529212131747
+    second: ponytail_142
+  - first:
+      213: 1041301217154044949
+    second: ponytail_143
+  - first:
+      213: 998210119767489914
+    second: ponytail_144
+  - first:
+      213: 1947973736163098212
+    second: ponytail_145
+  - first:
+      213: -2577456486321140590
+    second: ponytail_146
+  - first:
+      213: 8592641786856198014
+    second: ponytail_147
+  - first:
+      213: -5212188980366268111
+    second: ponytail_148
+  - first:
+      213: 7642689264649414581
+    second: ponytail_149
+  - first:
+      213: 7662877150891310707
+    second: ponytail_150
+  - first:
+      213: -3743277783208511294
+    second: ponytail_151
+  - first:
+      213: 3116770558617938271
+    second: ponytail_152
+  - first:
+      213: 4711278244324209362
+    second: ponytail_153
+  - first:
+      213: 3170877670103499778
+    second: ponytail_154
+  - first:
+      213: 8406152131953397948
+    second: ponytail_155
+  - first:
+      213: 5032736111727274388
+    second: ponytail_156
+  - first:
+      213: -5208615059627625691
+    second: ponytail_157
+  - first:
+      213: 656053434746612280
+    second: ponytail_158
+  - first:
+      213: 8235756064717410763
+    second: ponytail_159
+  - first:
+      213: -8663137282486196333
+    second: ponytail_160
+  - first:
+      213: 7857439727535703446
+    second: ponytail_161
+  - first:
+      213: 6088658930938309262
+    second: ponytail_162
+  - first:
+      213: -6387431495749257115
+    second: ponytail_163
+  - first:
+      213: -2367154880699184421
+    second: ponytail_164
+  - first:
+      213: 4892570929698924811
+    second: ponytail_165
+  - first:
+      213: 6822137003136203584
+    second: ponytail_166
+  - first:
+      213: -4322403422396017383
+    second: ponytail_167
+  - first:
+      213: 1989604823252392573
+    second: ponytail_168
+  - first:
+      213: -102152073318881236
+    second: ponytail_169
+  - first:
+      213: 1432217511772769384
+    second: ponytail_170
+  - first:
+      213: -2959761424535188560
+    second: ponytail_171
+  - first:
+      213: 3473315049213472759
+    second: ponytail_172
+  - first:
+      213: -8015580275752487448
+    second: ponytail_173
+  - first:
+      213: -1732395284720050186
+    second: ponytail_174
+  - first:
+      213: -1726894740691248092
+    second: ponytail_175
+  - first:
+      213: -9077235405397714761
+    second: ponytail_176
+  - first:
+      213: -5012938434627088804
+    second: ponytail_177
+  - first:
+      213: 8602677537760396654
+    second: ponytail_178
+  - first:
+      213: 3982907969005705454
+    second: ponytail_179
+  - first:
+      213: -7953529887124171742
+    second: ponytail_180
+  - first:
+      213: -7021825468754937911
+    second: ponytail_181
+  - first:
+      213: -9112208234917497814
+    second: ponytail_182
+  - first:
+      213: 5420631174183764796
+    second: ponytail_183
+  - first:
+      213: 2940531038386962472
+    second: ponytail_184
+  - first:
+      213: 6922441547847239270
+    second: ponytail_185
+  - first:
+      213: -6120703677562722856
+    second: ponytail_186
+  - first:
+      213: -178732547860511744
+    second: ponytail_187
+  - first:
+      213: -4197997547807882402
+    second: ponytail_188
+  - first:
+      213: 928189030226283536
+    second: ponytail_189
+  - first:
+      213: -4106149403937946568
+    second: ponytail_190
+  - first:
+      213: -5440943493783355759
+    second: ponytail_191
+  - first:
+      213: 3553771079868236436
+    second: ponytail_192
+  - first:
+      213: 4791533807843575395
+    second: ponytail_193
+  - first:
+      213: -3167297971488909815
+    second: ponytail_194
+  - first:
+      213: -9023389399171808907
+    second: ponytail_195
+  - first:
+      213: -2562676898260850113
+    second: ponytail_196
+  - first:
+      213: -3439977168370982297
+    second: ponytail_197
+  - first:
+      213: 7083515887473985220
+    second: ponytail_198
+  - first:
+      213: -6217194560421881981
+    second: ponytail_199
+  - first:
+      213: -5411334158515630623
+    second: ponytail_200
+  - first:
+      213: 6880778576632739059
+    second: ponytail_201
+  - first:
+      213: -9095493896385675649
+    second: ponytail_202
+  - first:
+      213: 7492547458111135428
+    second: ponytail_203
+  - first:
+      213: 6385769644814509334
+    second: ponytail_204
+  - first:
+      213: 6539790590800286153
+    second: ponytail_205
+  - first:
+      213: -5321127646107252944
+    second: ponytail_206
+  - first:
+      213: 2839934484879795291
+    second: ponytail_207
+  - first:
+      213: -6205483931351014574
+    second: ponytail_208
+  - first:
+      213: -2796890525723420722
+    second: ponytail_209
+  - first:
+      213: 7722479345313884713
+    second: ponytail_210
+  - first:
+      213: 7599907804289195299
+    second: ponytail_211
+  - first:
+      213: 8973376562319152690
+    second: ponytail_212
+  - first:
+      213: 4351615866195168295
+    second: ponytail_213
+  - first:
+      213: -5968300680736309341
+    second: ponytail_214
+  - first:
+      213: -4435380596789409578
+    second: ponytail_215
+  - first:
+      213: -5993920838373644171
+    second: ponytail_216
+  - first:
+      213: -3071520928799302433
+    second: ponytail_217
+  - first:
+      213: 4593906072392484190
+    second: ponytail_218
+  - first:
+      213: -8467967401476134523
+    second: ponytail_219
+  - first:
+      213: -6882839161091890327
+    second: ponytail_220
+  - first:
+      213: 1594256537089222689
+    second: ponytail_221
+  - first:
+      213: 5884007558261459516
+    second: ponytail_222
+  - first:
+      213: 7387293625511288416
+    second: ponytail_223
+  - first:
+      213: 2690506246477974152
+    second: ponytail_224
+  - first:
+      213: 4370679414727328410
+    second: ponytail_225
+  - first:
+      213: 3961764851503876626
+    second: ponytail_226
+  - first:
+      213: -8479358141264102955
+    second: ponytail_227
+  - first:
+      213: 6067359440322421452
+    second: ponytail_228
+  - first:
+      213: 5428703463867056895
+    second: ponytail_229
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ponytail_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f177afb913cf3472fad589cdb38ed2f7
+      internalID: -950607190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38e181115453648409d0b2b1e205f5bc
+      internalID: 1012286028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f926613004a64449f9e1022e91302ab7
+      internalID: -1526735727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fb37d7a8a3c344e896a0d193dc70366
+      internalID: -191403225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55e7f05bde9474843a579d1b9b87ac2c
+      internalID: 1353912282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cad468239dad417fac2ad367e17d49b
+      internalID: 1020990261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c15529a7cc4d4a3f9cb706c78a46417
+      internalID: 1535510667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5321308cd7054e40983038766eaaaa4
+      internalID: -1673856314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b28821f51ba8458e86b22b2af4a1ff8
+      internalID: -15058535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aadb570dc33e348978d6b3ba1db60b84
+      internalID: 1120186076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83b30a47524a64dc4a65fadcb875fb15
+      internalID: -215209774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0f32f53e9da748d0a53cc7f3f005045
+      internalID: -2105851606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13ea502818547438385377bb03b334c4
+      internalID: 914429235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14d6ab6f2948243468c671129650d135
+      internalID: 158333752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c03bd838fea9c48f7b343d3ffd067f90
+      internalID: -1938932289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5298f22dbeb2b48259d3b9487c69f306
+      internalID: 1518181100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b610c08c31c944368922d1193d3cf8b
+      internalID: -1055409762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d74f63c6359984d7fa85edbf9dc7fef8
+      internalID: -597523824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0f796bd41d444ab488870a089a08cf3
+      internalID: -67870329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 570d0617d3de24e588da11767436b104
+      internalID: 1346892035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea15ca7c4e371482ea26f74b92c3d826
+      internalID: 1783372797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ae0c20226b00469cb24df886ec7d39e
+      internalID: 1351178568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f60b755f66180419d872be32ee84bb49
+      internalID: 170494194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45fb9435661b04bda9305da171cb1bb1
+      internalID: -1501979465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f806452bb41244fd93cfe2ff340fc18
+      internalID: -582407072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32d364e3dd9f1408bb8a604b40ab5480
+      internalID: 1109421265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e9d7e30b14a447c4abe6132dc2c6416
+      internalID: 2008444901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44e75af25ba6e47b3b668553bfcc1249
+      internalID: 1619339037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca6ff20633c96460b9a25d584860c8cd
+      internalID: 137515516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00b85498042884be9b67f17a490e79d0
+      internalID: -120335183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 477134617aa05410b9193ce8330711c5
+      internalID: -397884801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a68e4ae1ac664a689a20da344dc14e4
+      internalID: 287566280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32c89bc98729c4ef5b6b27fc2b85886a
+      internalID: -558863108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4835577d4b6cd49e9879f4f9baca83a1
+      internalID: -2059477282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45bf6394086db46188c0f21469613d94
+      internalID: -1430222630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00a3ba70a760b4e8c9943467bcfe528d
+      internalID: -311772643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89de364eaa0684bd3823497b21f1fa43
+      internalID: 1039889607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89696b0bf047e48248cf784b667c15a4
+      internalID: -301357595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da2158d56e37b4d84827a299ebd923ae
+      internalID: -1478247035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 637cb1d23d2604da589e914c8d0d053e
+      internalID: -840251964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3849a13afa444c6ba02f06928e06c14
+      internalID: 1491796868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2524fb1dbfbf44fee9f5015be1b2a9e9
+      internalID: 1836733241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd9af28b2fb5f46f5b1f1fd56c09240c
+      internalID: -1417450370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68168ee31cb5c4a3fa28ba11bea33e3f
+      internalID: 796215063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30ff0070a5abe48fba469b9d3f7d788b
+      internalID: 910221241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c62a2cbc886d24e1095ee46b37cce6b3
+      internalID: -799484393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a4892e1843034f78a68104bc6673570
+      internalID: -1405967499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ea0b50d9201246fdb26f025b1a9d1f4
+      internalID: 1309811609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de49e948d0ce5446f9efbd85a71812be
+      internalID: 723054293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bc558dd209354111ba3d91429c3afeb
+      internalID: 206882226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 383c02ac719b94cc6a8ff63e91ee1cb1
+      internalID: 330798791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5508bd865dec14a13a1cebcddcc56a34
+      internalID: 925900006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc33e2d4fa1554defa233a8894e4750b
+      internalID: -335370550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c66d2dd7a4a3b4b28848a240bff6760c
+      internalID: -610991547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34c2fe50c2cb742f9bbba3d5f7383ca4
+      internalID: -1783711871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06bda769afe1948a7afbc94505232ce2
+      internalID: 687621025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 837e2398fa9cc4cc59fb6348cae1e8bd
+      internalID: -441782486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ponytail_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd85a69cfd54949358d7f49efa76160d
+      internalID: 1812374062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1eaee95fc4ad74a66b6f357aff8308f0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ponytail_block_0_0: 723054293
+      ponytail_block_1_0: 206882226
+      ponytail_block_2_0: 330798791
+      ponytail_block_3_0: 925900006
+      ponytail_die_0_0: -441782486
+      ponytail_die_0_1: 1812374062
+      ponytail_hurt_0_0: -335370550
+      ponytail_hurt_1_0: -610991547
+      ponytail_hurt_2_0: -1783711871
+      ponytail_hurt_3_0: 687621025
+      ponytail_sword_0_0: -558863108
+      ponytail_sword_0_1: -2059477282
+      ponytail_sword_0_2: -1430222630
+      ponytail_sword_0_3: -311772643
+      ponytail_sword_1_0: 1039889607
+      ponytail_sword_1_1: -301357595
+      ponytail_sword_1_2: -1478247035
+      ponytail_sword_1_3: -840251964
+      ponytail_sword_2_0: 1491796868
+      ponytail_sword_2_1: 1836733241
+      ponytail_sword_2_2: -1417450370
+      ponytail_sword_2_3: 796215063
+      ponytail_sword_3_0: 910221241
+      ponytail_sword_3_1: -799484393
+      ponytail_sword_3_2: -1405967499
+      ponytail_sword_3_3: 1309811609
+      ponytail_walk_0_0: -950607190
+      ponytail_walk_0_1: 1012286028
+      ponytail_walk_0_2: -1526735727
+      ponytail_walk_0_3: -191403225
+      ponytail_walk_0_4: 1353912282
+      ponytail_walk_0_5: 1020990261
+      ponytail_walk_0_6: 1535510667
+      ponytail_walk_0_7: -1673856314
+      ponytail_walk_1_0: -15058535
+      ponytail_walk_1_1: 1120186076
+      ponytail_walk_1_2: -215209774
+      ponytail_walk_1_3: -2105851606
+      ponytail_walk_1_4: 914429235
+      ponytail_walk_1_5: 158333752
+      ponytail_walk_1_6: -1938932289
+      ponytail_walk_1_7: 1518181100
+      ponytail_walk_2_0: -1055409762
+      ponytail_walk_2_1: -597523824
+      ponytail_walk_2_2: -67870329
+      ponytail_walk_2_3: 1346892035
+      ponytail_walk_2_4: 1783372797
+      ponytail_walk_2_5: 1351178568
+      ponytail_walk_2_6: 170494194
+      ponytail_walk_2_7: -1501979465
+      ponytail_walk_3_0: -582407072
+      ponytail_walk_3_1: 1109421265
+      ponytail_walk_3_2: 2008444901
+      ponytail_walk_3_3: 1619339037
+      ponytail_walk_3_4: 137515516
+      ponytail_walk_3_5: -120335183
+      ponytail_walk_3_6: -397884801
+      ponytail_walk_3_7: 287566280
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

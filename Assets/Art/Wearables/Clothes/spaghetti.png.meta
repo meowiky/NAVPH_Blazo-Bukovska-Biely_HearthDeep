@@ -1,0 +1,1958 @@
+fileFormatVersion: 2
+guid: edb55f794f7b14b1aab4b8e7a9cc55b6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6806624230246934245
+    second: spaghetti_0
+  - first:
+      213: 7218409963710454917
+    second: spaghetti_1
+  - first:
+      213: 8970060786364757637
+    second: spaghetti_2
+  - first:
+      213: -563913172277397034
+    second: spaghetti_3
+  - first:
+      213: -5724061944517038589
+    second: spaghetti_4
+  - first:
+      213: 5786398787824284746
+    second: spaghetti_5
+  - first:
+      213: -3349737002789055908
+    second: spaghetti_6
+  - first:
+      213: 7528252381731586672
+    second: spaghetti_7
+  - first:
+      213: -1607950006345574814
+    second: spaghetti_8
+  - first:
+      213: 1832034704021598281
+    second: spaghetti_9
+  - first:
+      213: -604193701291662878
+    second: spaghetti_10
+  - first:
+      213: -5902312975282565277
+    second: spaghetti_11
+  - first:
+      213: -9099450630744846870
+    second: spaghetti_12
+  - first:
+      213: -3749899256573669876
+    second: spaghetti_13
+  - first:
+      213: 6788525753966286099
+    second: spaghetti_14
+  - first:
+      213: 93933649166141984
+    second: spaghetti_15
+  - first:
+      213: -9104861279976780914
+    second: spaghetti_16
+  - first:
+      213: -4724235956539548944
+    second: spaghetti_17
+  - first:
+      213: 570479258279153680
+    second: spaghetti_18
+  - first:
+      213: 7362216350347908737
+    second: spaghetti_19
+  - first:
+      213: 6635482698269512191
+    second: spaghetti_20
+  - first:
+      213: 6470189237501559142
+    second: spaghetti_21
+  - first:
+      213: 5387508173720641005
+    second: spaghetti_22
+  - first:
+      213: 2971989028384037693
+    second: spaghetti_23
+  - first:
+      213: 4811074257294979874
+    second: spaghetti_24
+  - first:
+      213: -3934770194601762200
+    second: spaghetti_25
+  - first:
+      213: 610233164089572410
+    second: spaghetti_26
+  - first:
+      213: 3395582608941556155
+    second: spaghetti_27
+  - first:
+      213: -7164852762455494306
+    second: spaghetti_28
+  - first:
+      213: 5707256369512795163
+    second: spaghetti_29
+  - first:
+      213: 8532682708608921177
+    second: spaghetti_30
+  - first:
+      213: 7936622524974703875
+    second: spaghetti_31
+  - first:
+      213: 9211653634418833525
+    second: spaghetti_32
+  - first:
+      213: 94795804582277539
+    second: spaghetti_33
+  - first:
+      213: -6104693583749467462
+    second: spaghetti_34
+  - first:
+      213: 8874522884282558692
+    second: spaghetti_35
+  - first:
+      213: 3642927009526793488
+    second: spaghetti_36
+  - first:
+      213: 7000179398456221897
+    second: spaghetti_37
+  - first:
+      213: -6132765366068011765
+    second: spaghetti_38
+  - first:
+      213: -7334774100809356615
+    second: spaghetti_39
+  - first:
+      213: 4103730418626965128
+    second: spaghetti_40
+  - first:
+      213: 8687855694838047857
+    second: spaghetti_41
+  - first:
+      213: -2571027118281015676
+    second: spaghetti_42
+  - first:
+      213: -8376706824018429805
+    second: spaghetti_43
+  - first:
+      213: 541121138109691975
+    second: spaghetti_44
+  - first:
+      213: 6819565066833097399
+    second: spaghetti_45
+  - first:
+      213: 5650279653040947402
+    second: spaghetti_46
+  - first:
+      213: -5083601805778588307
+    second: spaghetti_47
+  - first:
+      213: -7484649710913501150
+    second: spaghetti_48
+  - first:
+      213: -2604861855147915097
+    second: spaghetti_49
+  - first:
+      213: -1840698256745215313
+    second: spaghetti_50
+  - first:
+      213: -160771710273741568
+    second: spaghetti_51
+  - first:
+      213: -603496172630997311
+    second: spaghetti_52
+  - first:
+      213: 5978520009000971647
+    second: spaghetti_53
+  - first:
+      213: -6149244638817674025
+    second: spaghetti_54
+  - first:
+      213: 7406544336757982815
+    second: spaghetti_55
+  - first:
+      213: 5165511153619612095
+    second: spaghetti_56
+  - first:
+      213: 8848420682886659436
+    second: spaghetti_57
+  - first:
+      213: -8597546551599297719
+    second: spaghetti_58
+  - first:
+      213: -3475330711716738668
+    second: spaghetti_59
+  - first:
+      213: -7990757280972227393
+    second: spaghetti_60
+  - first:
+      213: 3044392733771231584
+    second: spaghetti_61
+  - first:
+      213: 3365399119153203143
+    second: spaghetti_62
+  - first:
+      213: 1758408144530132348
+    second: spaghetti_63
+  - first:
+      213: -8138952399002160964
+    second: spaghetti_64
+  - first:
+      213: 8355279751842444661
+    second: spaghetti_65
+  - first:
+      213: 9018540232324879535
+    second: spaghetti_66
+  - first:
+      213: 8964837546676437987
+    second: spaghetti_67
+  - first:
+      213: 2487468242910290184
+    second: spaghetti_68
+  - first:
+      213: 3690501736196727933
+    second: spaghetti_69
+  - first:
+      213: -5318135483412451437
+    second: spaghetti_70
+  - first:
+      213: -8525755262350050264
+    second: spaghetti_71
+  - first:
+      213: -8630219416428830564
+    second: spaghetti_72
+  - first:
+      213: 4306125622867238376
+    second: spaghetti_73
+  - first:
+      213: -6896462503956815798
+    second: spaghetti_74
+  - first:
+      213: -1295440342699368792
+    second: spaghetti_75
+  - first:
+      213: 1687835609229466091
+    second: spaghetti_76
+  - first:
+      213: -955005130384677055
+    second: spaghetti_77
+  - first:
+      213: 2677281542734597474
+    second: spaghetti_78
+  - first:
+      213: -9149557443703320195
+    second: spaghetti_79
+  - first:
+      213: 6012378944776936232
+    second: spaghetti_80
+  - first:
+      213: 5825695767235808443
+    second: spaghetti_81
+  - first:
+      213: -6213671876769133195
+    second: spaghetti_82
+  - first:
+      213: 4713354117307468172
+    second: spaghetti_83
+  - first:
+      213: -5018340315732906763
+    second: spaghetti_84
+  - first:
+      213: -8752167465074406299
+    second: spaghetti_85
+  - first:
+      213: 3098340734373709943
+    second: spaghetti_86
+  - first:
+      213: -8163861751540939321
+    second: spaghetti_87
+  - first:
+      213: 6239364732841527940
+    second: spaghetti_88
+  - first:
+      213: -6518197869252852451
+    second: spaghetti_89
+  - first:
+      213: 5715306723224203995
+    second: spaghetti_90
+  - first:
+      213: -5056577329201889126
+    second: spaghetti_91
+  - first:
+      213: 1937877017314082173
+    second: spaghetti_92
+  - first:
+      213: -3082737131699501597
+    second: spaghetti_93
+  - first:
+      213: 847762065026689226
+    second: spaghetti_94
+  - first:
+      213: 7380609802088075903
+    second: spaghetti_95
+  - first:
+      213: 1783855683710622227
+    second: spaghetti_96
+  - first:
+      213: 6637358540696229537
+    second: spaghetti_97
+  - first:
+      213: 3320119118181480762
+    second: spaghetti_98
+  - first:
+      213: -1246401145691441013
+    second: spaghetti_99
+  - first:
+      213: 4080535324800030366
+    second: spaghetti_100
+  - first:
+      213: 7037452712146236367
+    second: spaghetti_101
+  - first:
+      213: -5933188548355715968
+    second: spaghetti_102
+  - first:
+      213: -7076948758241748117
+    second: spaghetti_103
+  - first:
+      213: -641233555750669546
+    second: spaghetti_104
+  - first:
+      213: 5930404034724272692
+    second: spaghetti_105
+  - first:
+      213: 8077279824762745106
+    second: spaghetti_106
+  - first:
+      213: 190761480814021475
+    second: spaghetti_107
+  - first:
+      213: 7351644042933322734
+    second: spaghetti_108
+  - first:
+      213: 3167116933835009307
+    second: spaghetti_109
+  - first:
+      213: -1974582056796312116
+    second: spaghetti_110
+  - first:
+      213: -6923288945142801993
+    second: spaghetti_111
+  - first:
+      213: -3013658834097100908
+    second: spaghetti_112
+  - first:
+      213: -8103714627851865977
+    second: spaghetti_113
+  - first:
+      213: -5593120071969258280
+    second: spaghetti_114
+  - first:
+      213: 857617845660125718
+    second: spaghetti_115
+  - first:
+      213: 8220403807062584014
+    second: spaghetti_116
+  - first:
+      213: -8917324965576942038
+    second: spaghetti_117
+  - first:
+      213: 6541806105264450469
+    second: spaghetti_118
+  - first:
+      213: 1553646045158403583
+    second: spaghetti_119
+  - first:
+      213: -6609776847741619215
+    second: spaghetti_120
+  - first:
+      213: 1554269388972022196
+    second: spaghetti_121
+  - first:
+      213: 3206048706776284158
+    second: spaghetti_122
+  - first:
+      213: -1284706979299656484
+    second: spaghetti_123
+  - first:
+      213: 7576265892328010880
+    second: spaghetti_124
+  - first:
+      213: -1098371517240190230
+    second: spaghetti_125
+  - first:
+      213: 6196970100962368214
+    second: spaghetti_126
+  - first:
+      213: 9032165540108882352
+    second: spaghetti_127
+  - first:
+      213: -1588623943045079702
+    second: spaghetti_128
+  - first:
+      213: -7323476940512551770
+    second: spaghetti_129
+  - first:
+      213: -2294509369243203716
+    second: spaghetti_130
+  - first:
+      213: -6268270716683868327
+    second: spaghetti_131
+  - first:
+      213: -3592961951002015487
+    second: spaghetti_132
+  - first:
+      213: 2100771514347613364
+    second: spaghetti_133
+  - first:
+      213: -4467691896586276136
+    second: spaghetti_134
+  - first:
+      213: -913368389815595629
+    second: spaghetti_135
+  - first:
+      213: -7083621546036115831
+    second: spaghetti_136
+  - first:
+      213: 6801135214677648081
+    second: spaghetti_137
+  - first:
+      213: -6207468500178271427
+    second: spaghetti_138
+  - first:
+      213: 4327375049759725178
+    second: spaghetti_139
+  - first:
+      213: 3142433470662597885
+    second: spaghetti_140
+  - first:
+      213: -2141559226050864082
+    second: spaghetti_141
+  - first:
+      213: -6097775815693866685
+    second: spaghetti_142
+  - first:
+      213: -5202909177713938886
+    second: spaghetti_143
+  - first:
+      213: 5456031888199343069
+    second: spaghetti_144
+  - first:
+      213: 5621181586560115843
+    second: spaghetti_145
+  - first:
+      213: 5667799502634546833
+    second: spaghetti_146
+  - first:
+      213: 7631083862360253595
+    second: spaghetti_147
+  - first:
+      213: -6640824424027547866
+    second: spaghetti_148
+  - first:
+      213: -6167243634587368195
+    second: spaghetti_149
+  - first:
+      213: -5276127057291516512
+    second: spaghetti_150
+  - first:
+      213: 5966997102298145985
+    second: spaghetti_151
+  - first:
+      213: 1181726597361930822
+    second: spaghetti_152
+  - first:
+      213: -6453344894936594097
+    second: spaghetti_153
+  - first:
+      213: 6929252722487500998
+    second: spaghetti_154
+  - first:
+      213: 8828135629286100973
+    second: spaghetti_155
+  - first:
+      213: -116983393714857633
+    second: spaghetti_156
+  - first:
+      213: 4218289658884598284
+    second: spaghetti_157
+  - first:
+      213: -1442233277425989845
+    second: spaghetti_158
+  - first:
+      213: -9131006612229258561
+    second: spaghetti_159
+  - first:
+      213: 6556427818637142036
+    second: spaghetti_160
+  - first:
+      213: 7016406674568612955
+    second: spaghetti_161
+  - first:
+      213: 7521123039762885210
+    second: spaghetti_162
+  - first:
+      213: -6012311825431621310
+    second: spaghetti_163
+  - first:
+      213: -3907337911323091326
+    second: spaghetti_164
+  - first:
+      213: -5881957461437262735
+    second: spaghetti_165
+  - first:
+      213: 5417561935771790428
+    second: spaghetti_166
+  - first:
+      213: -2220174467578916384
+    second: spaghetti_167
+  - first:
+      213: 5629849039727394760
+    second: spaghetti_168
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spaghetti_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7897045065034b6eb5470a563eb7e22
+      internalID: -22939214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1c77a849875840abbacd72e69d2e3e1
+      internalID: 477929539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 195aa338da0be4492ba0b66c989ab8d5
+      internalID: -1981756781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73ef92c3efcff4fdbabdcf41e33704c8
+      internalID: 2059797356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1141f5b57f47043d599aea6d17e54233
+      internalID: -518829254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f62e1025f5d8148cc8b39b35ef142ff5
+      internalID: -397759426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8914831838e4e4a0cbba56246e159cc6
+      internalID: 1323805057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f329b402e0c9b455f8d0bd95217be5ad
+      internalID: 818173580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8be80705f7b18436b94d57af416d3503
+      internalID: -1361109644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acfe5097c1d2b4b1baa5ac40e7c638ca
+      internalID: -10108553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0f287367a7d64519a6f12c1dd4f343e
+      internalID: 1748542979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66f9112d29f68404b8096271c677d60a
+      internalID: -1361127241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bfc38a6d3f8c45d493da2048654110d
+      internalID: -554218112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ebbf44dcd9304a9084e643a2a553359
+      internalID: 1400494419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 695a6c4fc8345482980e06379b43d683
+      internalID: -1293629890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f4d52cebe54849ccbfea5cdc618442f
+      internalID: -784720853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2abf7cdc88d04c8e94ca76d32c8c8a9
+      internalID: -716795078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c12b4e1e2f894d92bc8fd6ac8fec86b
+      internalID: -1930470953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c50cab2b67f04a8a8542f6997ac6be2
+      internalID: -1534472040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d68e740c6c5e4482085d20eba9deba38
+      internalID: 585856701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bde8707592804e0794b207b5117c790
+      internalID: 1412245419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cbb55fb8dd0d42638728b6fcba46be1
+      internalID: -2107748821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9616c64b5ee5d47c5947a6bea514d331
+      internalID: 289872763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f7af4b0b136c45e6ba507771bb83fba
+      internalID: 1087981744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3115a35d93ff4e7799de3b2de5c4d14
+      internalID: -1129000283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09562e1f6368c452fad70620a4d63a4a
+      internalID: 69912647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dcd291919c0f490aae97119a7f2849b
+      internalID: 1144701739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86b6add0513c3498db6945ad423049d4
+      internalID: 979167888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c18bfd3bd2454f47b5141eb8d06ee02
+      internalID: 733639847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f1f2aa6bd1be4e54923afe25e20797b
+      internalID: -310184930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6858096661b574122a60c301cb1f512a
+      internalID: -1508369618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e371909b5e2f74dc0bc6f9adcd83a447
+      internalID: -1492436809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c793c90d61e3e41ba8bdb659e0251180
+      internalID: -1859260362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20fc0bb4e1f3544fcbc9e598f881943c
+      internalID: -1238317721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3170fe33da3c54eb9a219fb5bc86d6f3
+      internalID: 545644596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c650f6c0cfc545c98497c99f3c36430
+      internalID: 585510561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4882126382c149ad90097dddc981526
+      internalID: -1086911360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e5bd889780594d2cb3d708ce327da40
+      internalID: 143682661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94635e76cc2a04202953758f31083899
+      internalID: 1061298648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0142498940ed45c9bb5709dd7711df9
+      internalID: 1315309631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cf960d2bd0dd456abc65edc8b88376f
+      internalID: -865478375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7797849e059a4bf4b5316754e73bbbc
+      internalID: -1971272905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 765dfffb6ae2f4bbda5640023125b705
+      internalID: 1307148119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec1be00a04e004605bfaf56314bee543
+      internalID: -1878282162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bc7482dd49b242138daade9f40c0ec2
+      internalID: -1117313844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c8891f757dde48e5af8ea0ea7e5cbec
+      internalID: -1600592165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aba4152f3bbe42aaa5db836ad9fb4e1
+      internalID: 1448487487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a9a640762d404125a8c69087d776a5b
+      internalID: -416891717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a01c83791318747f7852034675b74257
+      internalID: -577766265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76b0c532b86094dd3ac5fa738c5bedde
+      internalID: 346474751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4964a539a3f74e9b8b6daed6d9843f3
+      internalID: -1501181596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 045284e19c08f47bfa611c2a9fee27b8
+      internalID: -2116880661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b1f1f001996c4d5b9a69355f3fbd681
+      internalID: 1221586087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55ce3351c10c5414280a7d7ef401fe46
+      internalID: -830069344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffb556ee05ed444de87f022524be0d91
+      internalID: -95998985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99872ea0025ec4a2e895a87508468bf4
+      internalID: 968510819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b991f31dbb6d4f1cb6d96e83cd7390d
+      internalID: 959599802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spaghetti_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 295f5cbdbb24b48e6a3e1ed92a247dec
+      internalID: -340936355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ea2028dbd74f44f43919a167d790beca
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spaghetti_block_0_0: -577766265
+      spaghetti_block_1_0: 346474751
+      spaghetti_block_2_0: -1501181596
+      spaghetti_block_3_0: -2116880661
+      spaghetti_die_0_0: 959599802
+      spaghetti_die_0_1: -340936355
+      spaghetti_hurt_0_0: 1221586087
+      spaghetti_hurt_1_0: -830069344
+      spaghetti_hurt_2_0: -95998985
+      spaghetti_hurt_3_0: 968510819
+      spaghetti_sword_0_0: -1859260362
+      spaghetti_sword_0_1: -1238317721
+      spaghetti_sword_0_2: 545644596
+      spaghetti_sword_0_3: 585510561
+      spaghetti_sword_1_0: -1086911360
+      spaghetti_sword_1_1: 143682661
+      spaghetti_sword_1_2: 1061298648
+      spaghetti_sword_1_3: 1315309631
+      spaghetti_sword_2_0: -865478375
+      spaghetti_sword_2_1: -1971272905
+      spaghetti_sword_2_2: 1307148119
+      spaghetti_sword_2_3: -1878282162
+      spaghetti_sword_3_0: -1117313844
+      spaghetti_sword_3_1: -1600592165
+      spaghetti_sword_3_2: 1448487487
+      spaghetti_sword_3_3: -416891717
+      spaghetti_walk_0_0: -22939214
+      spaghetti_walk_0_1: 477929539
+      spaghetti_walk_0_2: -1981756781
+      spaghetti_walk_0_3: 2059797356
+      spaghetti_walk_0_4: -518829254
+      spaghetti_walk_0_5: -397759426
+      spaghetti_walk_0_6: 1323805057
+      spaghetti_walk_0_7: 818173580
+      spaghetti_walk_1_0: -1361109644
+      spaghetti_walk_1_1: -10108553
+      spaghetti_walk_1_2: 1748542979
+      spaghetti_walk_1_3: -1361127241
+      spaghetti_walk_1_4: -554218112
+      spaghetti_walk_1_5: 1400494419
+      spaghetti_walk_1_6: -1293629890
+      spaghetti_walk_1_7: -784720853
+      spaghetti_walk_2_0: -716795078
+      spaghetti_walk_2_1: -1930470953
+      spaghetti_walk_2_2: -1534472040
+      spaghetti_walk_2_3: 585856701
+      spaghetti_walk_2_4: 1412245419
+      spaghetti_walk_2_5: -2107748821
+      spaghetti_walk_2_6: 289872763
+      spaghetti_walk_2_7: 1087981744
+      spaghetti_walk_3_0: -1129000283
+      spaghetti_walk_3_1: 69912647
+      spaghetti_walk_3_2: 1144701739
+      spaghetti_walk_3_3: 979167888
+      spaghetti_walk_3_4: 733639847
+      spaghetti_walk_3_5: -310184930
+      spaghetti_walk_3_6: -1508369618
+      spaghetti_walk_3_7: -1492436809
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

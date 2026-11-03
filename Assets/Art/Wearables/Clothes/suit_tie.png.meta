@@ -1,0 +1,2027 @@
+fileFormatVersion: 2
+guid: 2ba10485f1eeb43408b09adccc90070f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4378124822328597252
+    second: suit_tie_0
+  - first:
+      213: -8464594709953664726
+    second: suit_tie_1
+  - first:
+      213: -9029604908140410068
+    second: suit_tie_2
+  - first:
+      213: 2294247454097992755
+    second: suit_tie_3
+  - first:
+      213: 6820654319961302107
+    second: suit_tie_4
+  - first:
+      213: -7854138735550491786
+    second: suit_tie_5
+  - first:
+      213: -916722104521619541
+    second: suit_tie_6
+  - first:
+      213: -8461947211427680497
+    second: suit_tie_7
+  - first:
+      213: -1076101171151523747
+    second: suit_tie_8
+  - first:
+      213: 9158758531598236140
+    second: suit_tie_9
+  - first:
+      213: 4634888338406976116
+    second: suit_tie_10
+  - first:
+      213: -7090455771205240368
+    second: suit_tie_11
+  - first:
+      213: -8719781399774621922
+    second: suit_tie_12
+  - first:
+      213: 5622312897689126383
+    second: suit_tie_13
+  - first:
+      213: 1673301945377661465
+    second: suit_tie_14
+  - first:
+      213: 2087329103193243609
+    second: suit_tie_15
+  - first:
+      213: 1851715278002231122
+    second: suit_tie_16
+  - first:
+      213: -5307763601699668292
+    second: suit_tie_17
+  - first:
+      213: -5547764878185352239
+    second: suit_tie_18
+  - first:
+      213: -3188226826026828502
+    second: suit_tie_19
+  - first:
+      213: 7840099145505431223
+    second: suit_tie_20
+  - first:
+      213: -9075291760799820847
+    second: suit_tie_21
+  - first:
+      213: -1695477312130313211
+    second: suit_tie_22
+  - first:
+      213: 5926741848122533775
+    second: suit_tie_23
+  - first:
+      213: -2078442420482229582
+    second: suit_tie_24
+  - first:
+      213: 7910921598369387751
+    second: suit_tie_25
+  - first:
+      213: 5552402975468240337
+    second: suit_tie_26
+  - first:
+      213: -2696678816030957767
+    second: suit_tie_27
+  - first:
+      213: 1821192727909932158
+    second: suit_tie_28
+  - first:
+      213: -2249163407525982084
+    second: suit_tie_29
+  - first:
+      213: -4885106086647351912
+    second: suit_tie_30
+  - first:
+      213: -8602393164343832529
+    second: suit_tie_31
+  - first:
+      213: -5222292206735820632
+    second: suit_tie_32
+  - first:
+      213: -6785981895050473871
+    second: suit_tie_33
+  - first:
+      213: -8737718188032352043
+    second: suit_tie_34
+  - first:
+      213: 1943924785930928962
+    second: suit_tie_35
+  - first:
+      213: 4677954193273991767
+    second: suit_tie_36
+  - first:
+      213: 3820109365290011517
+    second: suit_tie_37
+  - first:
+      213: -8164079794423804671
+    second: suit_tie_38
+  - first:
+      213: -5956085080422693132
+    second: suit_tie_39
+  - first:
+      213: 7921253096230058748
+    second: suit_tie_40
+  - first:
+      213: -1121862935689664308
+    second: suit_tie_41
+  - first:
+      213: 2649298828963250865
+    second: suit_tie_42
+  - first:
+      213: -1120958050007699483
+    second: suit_tie_43
+  - first:
+      213: -2382439351953609420
+    second: suit_tie_44
+  - first:
+      213: 1685558398996609012
+    second: suit_tie_45
+  - first:
+      213: 47332486892584067
+    second: suit_tie_46
+  - first:
+      213: -727875265351074884
+    second: suit_tie_47
+  - first:
+      213: 7408310315773408493
+    second: suit_tie_48
+  - first:
+      213: -5824103085455307920
+    second: suit_tie_49
+  - first:
+      213: 3102063547875027287
+    second: suit_tie_50
+  - first:
+      213: 7503629365523754043
+    second: suit_tie_51
+  - first:
+      213: -2956919652459691125
+    second: suit_tie_52
+  - first:
+      213: -7197545093458387266
+    second: suit_tie_53
+  - first:
+      213: 9028383981829852240
+    second: suit_tie_54
+  - first:
+      213: -1634196624489701557
+    second: suit_tie_55
+  - first:
+      213: -1703840658375506644
+    second: suit_tie_56
+  - first:
+      213: -1322049162946231986
+    second: suit_tie_57
+  - first:
+      213: 7279103806543241610
+    second: suit_tie_58
+  - first:
+      213: 8339016334596440093
+    second: suit_tie_59
+  - first:
+      213: -3027890358292700277
+    second: suit_tie_60
+  - first:
+      213: 9107962012876981558
+    second: suit_tie_61
+  - first:
+      213: -2704129226243749669
+    second: suit_tie_62
+  - first:
+      213: -8789020223096294086
+    second: suit_tie_63
+  - first:
+      213: 1457800048798057016
+    second: suit_tie_64
+  - first:
+      213: -2193148226764273909
+    second: suit_tie_65
+  - first:
+      213: 9085013445516288036
+    second: suit_tie_66
+  - first:
+      213: -3666477066549427673
+    second: suit_tie_67
+  - first:
+      213: -8816161228530323249
+    second: suit_tie_68
+  - first:
+      213: 602773703510574930
+    second: suit_tie_69
+  - first:
+      213: -2434289892240415659
+    second: suit_tie_70
+  - first:
+      213: -4568779338295268684
+    second: suit_tie_71
+  - first:
+      213: -6621869973657087199
+    second: suit_tie_72
+  - first:
+      213: -4575115297526298473
+    second: suit_tie_73
+  - first:
+      213: 3138146322442128771
+    second: suit_tie_74
+  - first:
+      213: -2377405058026376708
+    second: suit_tie_75
+  - first:
+      213: -8745520322485615397
+    second: suit_tie_76
+  - first:
+      213: 4390340280394097735
+    second: suit_tie_77
+  - first:
+      213: 6522087389937950999
+    second: suit_tie_78
+  - first:
+      213: 7795475705588032014
+    second: suit_tie_79
+  - first:
+      213: -4792103151340068643
+    second: suit_tie_80
+  - first:
+      213: -3211445369837265660
+    second: suit_tie_81
+  - first:
+      213: 2644181484028057143
+    second: suit_tie_82
+  - first:
+      213: -2992422401341581757
+    second: suit_tie_83
+  - first:
+      213: -3508409395588378482
+    second: suit_tie_84
+  - first:
+      213: -2166120279351947399
+    second: suit_tie_85
+  - first:
+      213: -6169585180250756748
+    second: suit_tie_86
+  - first:
+      213: 6701561822771526398
+    second: suit_tie_87
+  - first:
+      213: -7345397786344719670
+    second: suit_tie_88
+  - first:
+      213: 8168728906179856231
+    second: suit_tie_89
+  - first:
+      213: -3922526840003829635
+    second: suit_tie_90
+  - first:
+      213: -6020347041704045194
+    second: suit_tie_91
+  - first:
+      213: -7377419982815273700
+    second: suit_tie_92
+  - first:
+      213: 3122363743881599244
+    second: suit_tie_93
+  - first:
+      213: 8369827939793833440
+    second: suit_tie_94
+  - first:
+      213: 7408463678135575886
+    second: suit_tie_95
+  - first:
+      213: -3639874761140003592
+    second: suit_tie_96
+  - first:
+      213: 4876680612163879666
+    second: suit_tie_97
+  - first:
+      213: 3311377992198634195
+    second: suit_tie_98
+  - first:
+      213: 6263742535508991622
+    second: suit_tie_99
+  - first:
+      213: 1911641574062368726
+    second: suit_tie_100
+  - first:
+      213: 9084351955560316799
+    second: suit_tie_101
+  - first:
+      213: 355568203151608117
+    second: suit_tie_102
+  - first:
+      213: -5741999779929436234
+    second: suit_tie_103
+  - first:
+      213: -3051227152179615822
+    second: suit_tie_104
+  - first:
+      213: 5405945928652438565
+    second: suit_tie_105
+  - first:
+      213: -4708561679348652828
+    second: suit_tie_106
+  - first:
+      213: -3180042970074423287
+    second: suit_tie_107
+  - first:
+      213: -3504534373285304870
+    second: suit_tie_108
+  - first:
+      213: 6354482826153980886
+    second: suit_tie_109
+  - first:
+      213: 1193748944278315763
+    second: suit_tie_110
+  - first:
+      213: 6186470408038968217
+    second: suit_tie_111
+  - first:
+      213: -5028233802383121360
+    second: suit_tie_112
+  - first:
+      213: -1044642008377653440
+    second: suit_tie_113
+  - first:
+      213: -1700109313973458102
+    second: suit_tie_114
+  - first:
+      213: 2866483104418489625
+    second: suit_tie_115
+  - first:
+      213: 6314206561044741840
+    second: suit_tie_116
+  - first:
+      213: -8206364624476198709
+    second: suit_tie_117
+  - first:
+      213: -4292144652870609982
+    second: suit_tie_118
+  - first:
+      213: 8660301217988380697
+    second: suit_tie_119
+  - first:
+      213: -3788192195175037947
+    second: suit_tie_120
+  - first:
+      213: 8031541172266090067
+    second: suit_tie_121
+  - first:
+      213: 8714038270225432961
+    second: suit_tie_122
+  - first:
+      213: -8303609921423027810
+    second: suit_tie_123
+  - first:
+      213: 6112166232973328270
+    second: suit_tie_124
+  - first:
+      213: 3403110237328387259
+    second: suit_tie_125
+  - first:
+      213: 1045033700647204972
+    second: suit_tie_126
+  - first:
+      213: -2405260359165608501
+    second: suit_tie_127
+  - first:
+      213: -51832414720877136
+    second: suit_tie_128
+  - first:
+      213: -6097836472759490828
+    second: suit_tie_129
+  - first:
+      213: -3188261345010283346
+    second: suit_tie_130
+  - first:
+      213: -5860752911524190246
+    second: suit_tie_131
+  - first:
+      213: -7631542150426946194
+    second: suit_tie_132
+  - first:
+      213: -1280257942589211163
+    second: suit_tie_133
+  - first:
+      213: -2613061206277448018
+    second: suit_tie_134
+  - first:
+      213: -5963518722313462855
+    second: suit_tie_135
+  - first:
+      213: 4778997396271308656
+    second: suit_tie_136
+  - first:
+      213: 2158003438091144284
+    second: suit_tie_137
+  - first:
+      213: -8471511769460497946
+    second: suit_tie_138
+  - first:
+      213: -1260708015164389031
+    second: suit_tie_139
+  - first:
+      213: 107379885257417600
+    second: suit_tie_140
+  - first:
+      213: 2005724126787032891
+    second: suit_tie_141
+  - first:
+      213: 7268783093504638612
+    second: suit_tie_142
+  - first:
+      213: 5344816179027489295
+    second: suit_tie_143
+  - first:
+      213: -8202483234374730848
+    second: suit_tie_144
+  - first:
+      213: 8971008410292871943
+    second: suit_tie_145
+  - first:
+      213: 8482291379589500414
+    second: suit_tie_146
+  - first:
+      213: -1897129640127903123
+    second: suit_tie_147
+  - first:
+      213: 8201832039927532486
+    second: suit_tie_148
+  - first:
+      213: -3252557671288359987
+    second: suit_tie_149
+  - first:
+      213: 8981273766195914224
+    second: suit_tie_150
+  - first:
+      213: 9033370233460348256
+    second: suit_tie_151
+  - first:
+      213: -7227056233670990654
+    second: suit_tie_152
+  - first:
+      213: -7895676545572297254
+    second: suit_tie_153
+  - first:
+      213: 2829168050012992499
+    second: suit_tie_154
+  - first:
+      213: -5304216419910721705
+    second: suit_tie_155
+  - first:
+      213: 3686792798759126443
+    second: suit_tie_156
+  - first:
+      213: -8575651451408978848
+    second: suit_tie_157
+  - first:
+      213: -6099244273653434710
+    second: suit_tie_158
+  - first:
+      213: -6829211583381202636
+    second: suit_tie_159
+  - first:
+      213: 5426251662859498003
+    second: suit_tie_160
+  - first:
+      213: -3773813004689282762
+    second: suit_tie_161
+  - first:
+      213: -2797392097917128925
+    second: suit_tie_162
+  - first:
+      213: -1565076282827661972
+    second: suit_tie_163
+  - first:
+      213: 498531918020802970
+    second: suit_tie_164
+  - first:
+      213: -6619534228245051217
+    second: suit_tie_165
+  - first:
+      213: 3651298960769834751
+    second: suit_tie_166
+  - first:
+      213: 5759701933836336641
+    second: suit_tie_167
+  - first:
+      213: 7979549213837705699
+    second: suit_tie_168
+  - first:
+      213: 6636114044552743536
+    second: suit_tie_169
+  - first:
+      213: 106760974625679107
+    second: suit_tie_170
+  - first:
+      213: 2547462917453751316
+    second: suit_tie_171
+  - first:
+      213: 7029535349345094504
+    second: suit_tie_172
+  - first:
+      213: -5412341222706632121
+    second: suit_tie_173
+  - first:
+      213: -7334101408936069086
+    second: suit_tie_174
+  - first:
+      213: -3150266215144331788
+    second: suit_tie_175
+  - first:
+      213: -3667132354022685383
+    second: suit_tie_176
+  - first:
+      213: -799260118488973550
+    second: suit_tie_177
+  - first:
+      213: -6806456940791668822
+    second: suit_tie_178
+  - first:
+      213: -7376492271849082587
+    second: suit_tie_179
+  - first:
+      213: -1818757417821724194
+    second: suit_tie_180
+  - first:
+      213: 7232491083907424427
+    second: suit_tie_181
+  - first:
+      213: 5615264549459182881
+    second: suit_tie_182
+  - first:
+      213: 7293682192800560694
+    second: suit_tie_183
+  - first:
+      213: -9137075809257150995
+    second: suit_tie_184
+  - first:
+      213: -8011281308994428162
+    second: suit_tie_185
+  - first:
+      213: 2443211299282592478
+    second: suit_tie_186
+  - first:
+      213: 2251327234960145746
+    second: suit_tie_187
+  - first:
+      213: 3073739776829258435
+    second: suit_tie_188
+  - first:
+      213: -6582061746598986379
+    second: suit_tie_189
+  - first:
+      213: -8352048024687403494
+    second: suit_tie_190
+  - first:
+      213: -1728831989072935737
+    second: suit_tie_191
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: suit_tie_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfa9e9d77437a4a938f690421ccd89a9
+      internalID: -2114995363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b33e9df99fcc43d2b08ab0289c452cb
+      internalID: -2064976467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bbbc6f1c662d4cc190d484fa9d605b0
+      internalID: -1735884602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ed7a9b5f6e394587b484b3fb82b083c
+      internalID: 1496036700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0184fcb624aa14a7f94942d13ae7c14d
+      internalID: 1558213970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 075a6a495348040718c8b42fe0f93855
+      internalID: -946025778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6be94d2a208fc46a2a967117f270253f
+      internalID: -618520839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e644ac6d583f942f88d8b1f4d2116582
+      internalID: 830810974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a023215465d64438f94398910ec6fde2
+      internalID: -2133579265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 968dbccb3ec1745d7a82d63f6ff5efe6
+      internalID: -1550302157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1c824c510d1a408eba2934f3b6e9b5a
+      internalID: -1668538531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9661620acad6b427d862ba638db1c328
+      internalID: -525081648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d295254c8e0544a6483ba63a91ab7e13
+      internalID: 775519756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 917a9d23279f74a598878feed172ca2d
+      internalID: 1685680711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 191c60ed3e22d40038afc912ebe6b5c6
+      internalID: -1842714017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3322c6374edff4ca2bfad5d666b636c2
+      internalID: 2044565703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 234de19e9a9824811b69633e693edcb1
+      internalID: -734497048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46dc4efbe956c436482154453b3e641b
+      internalID: 1836322685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b46f9d290fc14779bfaa1edd2e8422d
+      internalID: -328137452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7b28c2e6107e4df9a21ccb0910d21c7
+      internalID: 88207040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91c302eb810e24e458f5170191bd763c
+      internalID: -1262130411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3074012c8007c4cdc8c4539ee4aeb6c5
+      internalID: 477442797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2a405906304a413f82f7dd326e5e9d0
+      internalID: 908289517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6d98e5af30154b9581d578e8a4877b2
+      internalID: -711298089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69d0e03e0b95e4e4a8df8d7b017dbd3f
+      internalID: -675354564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 384a028a6fdd04e38ab761dfe99fa8f8
+      internalID: -507363281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f5bfcf6484fa4992bef772fc355a752
+      internalID: -131104862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6214ebb0026e54a19895f4ba70e0135d
+      internalID: -156962188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c63de52f1b7824509aeb91491d73451f
+      internalID: -1855580015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ba57844eb6b94e8580a0931443e75b4
+      internalID: -747976812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1083a6c6de914fb990adcd6fb487040
+      internalID: -882756406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8888b96c36ec84ca1917c147cff26eac
+      internalID: 1309499258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f64639f4cce5d4f86b53c9d94e5df4fd
+      internalID: 1745312885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a4ed012e2cfb45a99dd924d86fbd5ec
+      internalID: -34269085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9338792dab56f4f14912ee7c38373208
+      internalID: -1324022888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52333ee16dc3f432bb185c625a21fd60
+      internalID: 1014356245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a67a0a500c184536a9e3e95dffea445
+      internalID: 1481782110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e83f580df7a714d90bc016476139675f
+      internalID: -752262313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffba58c8ad5904271ae9a8779afb7d64
+      internalID: 900996493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a1bdf4dd91f542fabf9db97d8e00f84
+      internalID: 1159580450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aca5372ddc4d441079630b54baa90346
+      internalID: -224261393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e11a4a9382c8746a19fdf0b078f2fc4a
+      internalID: 1380304540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cb6d23d47eef4f149e9539db312ec1f
+      internalID: 1677958371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06120d5592c53485eb58caaebd9f74ee
+      internalID: -183649324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fcc11567a57f43bcb57d8ec6e5705d6
+      internalID: -339647258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c95ffc19f721a4412a9711af1f184039
+      internalID: 1198220320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4348aaa90554b454bac61e3b1d86793e
+      internalID: -2005559086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a68941e12b404cf197cdaf49d3354d0
+      internalID: -1863191111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4c7e2e61f2b24c0c84c0bee0f4a0483
+      internalID: 2091051092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 551d65960e21c4699a2578c66ccb7133
+      internalID: 1682170242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9c401935b0074ab985cba1a1cd3e313
+      internalID: -1726348217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d7efe2ef8dad4e339025b5a4474d146
+      internalID: 98540939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a91d5e6308aa4b6aa497defff1b39d6
+      internalID: 69085557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bce7ae9d76744d3287093951fa6a773
+      internalID: 804374909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7304065a4517d40b5a6c5cd3d55e8af1
+      internalID: 1644613987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58aa234d0778848db982204bf147a553
+      internalID: 618754097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86b4e8b1d400746d78558eb94d360486
+      internalID: -211221158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suit_tie_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40faf0ed2081d4a478b1d2337d16ee43
+      internalID: 2056554162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 81cddb814d5354569a01a667c00f7ee0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      suit_tie_block_0_0: 2091051092
+      suit_tie_block_1_0: 1682170242
+      suit_tie_block_2_0: -1726348217
+      suit_tie_block_3_0: 98540939
+      suit_tie_die_0_0: -211221158
+      suit_tie_die_0_1: 2056554162
+      suit_tie_hurt_0_0: 69085557
+      suit_tie_hurt_1_0: 804374909
+      suit_tie_hurt_2_0: 1644613987
+      suit_tie_hurt_3_0: 618754097
+      suit_tie_sword_0_0: 1745312885
+      suit_tie_sword_0_1: -34269085
+      suit_tie_sword_0_2: -1324022888
+      suit_tie_sword_0_3: 1014356245
+      suit_tie_sword_1_0: 1481782110
+      suit_tie_sword_1_1: -752262313
+      suit_tie_sword_1_2: 900996493
+      suit_tie_sword_1_3: 1159580450
+      suit_tie_sword_2_0: -224261393
+      suit_tie_sword_2_1: 1380304540
+      suit_tie_sword_2_2: 1677958371
+      suit_tie_sword_2_3: -183649324
+      suit_tie_sword_3_0: -339647258
+      suit_tie_sword_3_1: 1198220320
+      suit_tie_sword_3_2: -2005559086
+      suit_tie_sword_3_3: -1863191111
+      suit_tie_walk_0_0: -2114995363
+      suit_tie_walk_0_1: -2064976467
+      suit_tie_walk_0_2: -1735884602
+      suit_tie_walk_0_3: 1496036700
+      suit_tie_walk_0_4: 1558213970
+      suit_tie_walk_0_5: -946025778
+      suit_tie_walk_0_6: -618520839
+      suit_tie_walk_0_7: 830810974
+      suit_tie_walk_1_0: -2133579265
+      suit_tie_walk_1_1: -1550302157
+      suit_tie_walk_1_2: -1668538531
+      suit_tie_walk_1_3: -525081648
+      suit_tie_walk_1_4: 775519756
+      suit_tie_walk_1_5: 1685680711
+      suit_tie_walk_1_6: -1842714017
+      suit_tie_walk_1_7: 2044565703
+      suit_tie_walk_2_0: -734497048
+      suit_tie_walk_2_1: 1836322685
+      suit_tie_walk_2_2: -328137452
+      suit_tie_walk_2_3: 88207040
+      suit_tie_walk_2_4: -1262130411
+      suit_tie_walk_2_5: 477442797
+      suit_tie_walk_2_6: 908289517
+      suit_tie_walk_2_7: -711298089
+      suit_tie_walk_3_0: -675354564
+      suit_tie_walk_3_1: -507363281
+      suit_tie_walk_3_2: -131104862
+      suit_tie_walk_3_3: -156962188
+      suit_tie_walk_3_4: -1855580015
+      suit_tie_walk_3_5: -747976812
+      suit_tie_walk_3_6: -882756406
+      suit_tie_walk_3_7: 1309499258
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

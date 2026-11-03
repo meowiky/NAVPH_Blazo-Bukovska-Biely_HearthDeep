@@ -1,0 +1,2039 @@
+fileFormatVersion: 2
+guid: abea35fbfbe694268a900eb690dc9daa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3075013669801425616
+    second: sailor_0
+  - first:
+      213: 2477463673400087777
+    second: sailor_1
+  - first:
+      213: -6904723381970232645
+    second: sailor_2
+  - first:
+      213: -8446225604324682529
+    second: sailor_3
+  - first:
+      213: -285112028055869114
+    second: sailor_4
+  - first:
+      213: 5837713458632983132
+    second: sailor_5
+  - first:
+      213: 8295951899592077774
+    second: sailor_6
+  - first:
+      213: -1702474042016355818
+    second: sailor_7
+  - first:
+      213: -6821684707647908789
+    second: sailor_8
+  - first:
+      213: 2539393729468738402
+    second: sailor_9
+  - first:
+      213: -7868669568284216774
+    second: sailor_10
+  - first:
+      213: -6983146270852563907
+    second: sailor_11
+  - first:
+      213: 1422622666883833229
+    second: sailor_12
+  - first:
+      213: -5561418598870105575
+    second: sailor_13
+  - first:
+      213: 8235597099583333128
+    second: sailor_14
+  - first:
+      213: 8750844334194807214
+    second: sailor_15
+  - first:
+      213: -6424741979709021819
+    second: sailor_16
+  - first:
+      213: 5116484388907211561
+    second: sailor_17
+  - first:
+      213: 305175573289157594
+    second: sailor_18
+  - first:
+      213: 390925980231187428
+    second: sailor_19
+  - first:
+      213: -7900468320906622853
+    second: sailor_20
+  - first:
+      213: 8428654427438210331
+    second: sailor_21
+  - first:
+      213: -8372724223233247547
+    second: sailor_22
+  - first:
+      213: -2676925634269343861
+    second: sailor_23
+  - first:
+      213: 2823000632766128732
+    second: sailor_24
+  - first:
+      213: 1749119934064721184
+    second: sailor_25
+  - first:
+      213: 7549810586899947667
+    second: sailor_26
+  - first:
+      213: -3796585456868627377
+    second: sailor_27
+  - first:
+      213: -5580808369627286223
+    second: sailor_28
+  - first:
+      213: -7585071519698353744
+    second: sailor_29
+  - first:
+      213: 4478719551868057224
+    second: sailor_30
+  - first:
+      213: -4427581889168488585
+    second: sailor_31
+  - first:
+      213: 6608939735809653798
+    second: sailor_32
+  - first:
+      213: -2252315691832240087
+    second: sailor_33
+  - first:
+      213: 2749400095272464954
+    second: sailor_34
+  - first:
+      213: 3949474649540952098
+    second: sailor_35
+  - first:
+      213: -6214336160972790858
+    second: sailor_36
+  - first:
+      213: -5158879503211084925
+    second: sailor_37
+  - first:
+      213: -2283298232222717023
+    second: sailor_38
+  - first:
+      213: -2202434385756215775
+    second: sailor_39
+  - first:
+      213: 8918864016424035632
+    second: sailor_40
+  - first:
+      213: -7460273895406916954
+    second: sailor_41
+  - first:
+      213: 1146933639296703935
+    second: sailor_42
+  - first:
+      213: 517119891341911916
+    second: sailor_43
+  - first:
+      213: -4608993770367143417
+    second: sailor_44
+  - first:
+      213: 6395688194648228901
+    second: sailor_45
+  - first:
+      213: 1590755946297689359
+    second: sailor_46
+  - first:
+      213: 6008486692847823885
+    second: sailor_47
+  - first:
+      213: -3503348929649743965
+    second: sailor_48
+  - first:
+      213: 6851622682742686419
+    second: sailor_49
+  - first:
+      213: -7941616697448001829
+    second: sailor_50
+  - first:
+      213: -878244379024468917
+    second: sailor_51
+  - first:
+      213: 2027084800301988849
+    second: sailor_52
+  - first:
+      213: 3393220890708708597
+    second: sailor_53
+  - first:
+      213: 2207782441525157877
+    second: sailor_54
+  - first:
+      213: -4273761645037722882
+    second: sailor_55
+  - first:
+      213: -2709963690329297431
+    second: sailor_56
+  - first:
+      213: 1005694130767478232
+    second: sailor_57
+  - first:
+      213: -4981338372035293129
+    second: sailor_58
+  - first:
+      213: 5585515820769070293
+    second: sailor_59
+  - first:
+      213: -4058524958757451452
+    second: sailor_60
+  - first:
+      213: 4167955357377466843
+    second: sailor_61
+  - first:
+      213: -854594671180012637
+    second: sailor_62
+  - first:
+      213: 3135904886377753132
+    second: sailor_63
+  - first:
+      213: 7901649675232795455
+    second: sailor_64
+  - first:
+      213: 6299498607379008420
+    second: sailor_65
+  - first:
+      213: -8699703158756023313
+    second: sailor_66
+  - first:
+      213: -5283111522644139529
+    second: sailor_67
+  - first:
+      213: 1905301778771346158
+    second: sailor_68
+  - first:
+      213: 7568042648570833360
+    second: sailor_69
+  - first:
+      213: -1342150416685563988
+    second: sailor_70
+  - first:
+      213: 4494031553267014469
+    second: sailor_71
+  - first:
+      213: -8155025887088566790
+    second: sailor_72
+  - first:
+      213: -2469107040083873495
+    second: sailor_73
+  - first:
+      213: -8386184199114195454
+    second: sailor_74
+  - first:
+      213: -986349738455271330
+    second: sailor_75
+  - first:
+      213: -653193527958247433
+    second: sailor_76
+  - first:
+      213: 7994382797873805973
+    second: sailor_77
+  - first:
+      213: -8246378730838642722
+    second: sailor_78
+  - first:
+      213: 757658095625664565
+    second: sailor_79
+  - first:
+      213: -7101253455717305691
+    second: sailor_80
+  - first:
+      213: 932925776449384201
+    second: sailor_81
+  - first:
+      213: -1856162769459479120
+    second: sailor_82
+  - first:
+      213: 1585678765978173249
+    second: sailor_83
+  - first:
+      213: 5776769979443180490
+    second: sailor_84
+  - first:
+      213: -4577359505860048962
+    second: sailor_85
+  - first:
+      213: -3407878940898101353
+    second: sailor_86
+  - first:
+      213: 8806324218357846810
+    second: sailor_87
+  - first:
+      213: 3658290538425992651
+    second: sailor_88
+  - first:
+      213: 8532398311746389162
+    second: sailor_89
+  - first:
+      213: 6829424736238865069
+    second: sailor_90
+  - first:
+      213: 7450405946792234483
+    second: sailor_91
+  - first:
+      213: -8652725401140884557
+    second: sailor_92
+  - first:
+      213: -4652275672739086734
+    second: sailor_93
+  - first:
+      213: 1346891154306631059
+    second: sailor_94
+  - first:
+      213: 1252236705090501292
+    second: sailor_95
+  - first:
+      213: 1770213129783997972
+    second: sailor_96
+  - first:
+      213: 8392768957067448096
+    second: sailor_97
+  - first:
+      213: 3939516886961007382
+    second: sailor_98
+  - first:
+      213: 1827178633551168931
+    second: sailor_99
+  - first:
+      213: 5173593144602005934
+    second: sailor_100
+  - first:
+      213: -2076263514936542867
+    second: sailor_101
+  - first:
+      213: 8797208707328552441
+    second: sailor_102
+  - first:
+      213: -6530240378196185814
+    second: sailor_103
+  - first:
+      213: -2889716422889938514
+    second: sailor_104
+  - first:
+      213: -8268915896680203631
+    second: sailor_105
+  - first:
+      213: -9091371467042817281
+    second: sailor_106
+  - first:
+      213: 1580833537902548311
+    second: sailor_107
+  - first:
+      213: -4384358634928529045
+    second: sailor_108
+  - first:
+      213: -1046815143990341208
+    second: sailor_109
+  - first:
+      213: -1409884256249698129
+    second: sailor_110
+  - first:
+      213: -2381131660579722816
+    second: sailor_111
+  - first:
+      213: -2820141756952958256
+    second: sailor_112
+  - first:
+      213: -5892798990214815420
+    second: sailor_113
+  - first:
+      213: -8714885987761732843
+    second: sailor_114
+  - first:
+      213: 178120007267257116
+    second: sailor_115
+  - first:
+      213: -556452475561424129
+    second: sailor_116
+  - first:
+      213: 4761787106436136130
+    second: sailor_117
+  - first:
+      213: 1719856481443884692
+    second: sailor_118
+  - first:
+      213: 567764297513286856
+    second: sailor_119
+  - first:
+      213: -3684484526033554023
+    second: sailor_120
+  - first:
+      213: -4319353102469585269
+    second: sailor_121
+  - first:
+      213: -2461683556420987399
+    second: sailor_122
+  - first:
+      213: -5362353078355808475
+    second: sailor_123
+  - first:
+      213: -5839021178822420814
+    second: sailor_124
+  - first:
+      213: -5693321773926025842
+    second: sailor_125
+  - first:
+      213: 4775425274354339184
+    second: sailor_126
+  - first:
+      213: -8916217803972242099
+    second: sailor_127
+  - first:
+      213: 5788349531377650239
+    second: sailor_128
+  - first:
+      213: 3780007082861316458
+    second: sailor_129
+  - first:
+      213: 3976673892922332976
+    second: sailor_130
+  - first:
+      213: 1519320988738167185
+    second: sailor_131
+  - first:
+      213: -8196325287242125118
+    second: sailor_132
+  - first:
+      213: -3961228152315730210
+    second: sailor_133
+  - first:
+      213: -4262179330346385964
+    second: sailor_134
+  - first:
+      213: -56052335609357120
+    second: sailor_135
+  - first:
+      213: -8862381769877155595
+    second: sailor_136
+  - first:
+      213: -2255598642484753326
+    second: sailor_137
+  - first:
+      213: -4616800192334098394
+    second: sailor_138
+  - first:
+      213: 9039413539223925356
+    second: sailor_139
+  - first:
+      213: 6065261677723327574
+    second: sailor_140
+  - first:
+      213: 7266279326112782934
+    second: sailor_141
+  - first:
+      213: -8707844516907533967
+    second: sailor_142
+  - first:
+      213: 4670381537424492004
+    second: sailor_143
+  - first:
+      213: -7208360419409294887
+    second: sailor_144
+  - first:
+      213: -7163604839544721669
+    second: sailor_145
+  - first:
+      213: 1868475302524880146
+    second: sailor_146
+  - first:
+      213: -9185598688009583801
+    second: sailor_147
+  - first:
+      213: -4404273469539303777
+    second: sailor_148
+  - first:
+      213: 1544934920590697104
+    second: sailor_149
+  - first:
+      213: -6307145231944692666
+    second: sailor_150
+  - first:
+      213: 1118407828056113106
+    second: sailor_151
+  - first:
+      213: 3918432897548176892
+    second: sailor_152
+  - first:
+      213: 3039960352736294937
+    second: sailor_153
+  - first:
+      213: -5970666130256507097
+    second: sailor_154
+  - first:
+      213: 7556650932265304402
+    second: sailor_155
+  - first:
+      213: -5156221810175324558
+    second: sailor_156
+  - first:
+      213: -1120061922116156628
+    second: sailor_157
+  - first:
+      213: -2086695294715937919
+    second: sailor_158
+  - first:
+      213: 5302044870953912214
+    second: sailor_159
+  - first:
+      213: -7327070725505556669
+    second: sailor_160
+  - first:
+      213: -2365191276579608153
+    second: sailor_161
+  - first:
+      213: 4739180906772639608
+    second: sailor_162
+  - first:
+      213: -8841655460115919784
+    second: sailor_163
+  - first:
+      213: 306623353275822768
+    second: sailor_164
+  - first:
+      213: 2339203520390398605
+    second: sailor_165
+  - first:
+      213: 9065799840755338843
+    second: sailor_166
+  - first:
+      213: -3776262044554800969
+    second: sailor_167
+  - first:
+      213: -510477974560155976
+    second: sailor_168
+  - first:
+      213: 5270081660026186473
+    second: sailor_169
+  - first:
+      213: -989533204854764414
+    second: sailor_170
+  - first:
+      213: 2099015865357418784
+    second: sailor_171
+  - first:
+      213: -7760788927768768733
+    second: sailor_172
+  - first:
+      213: 275246060999353786
+    second: sailor_173
+  - first:
+      213: 5228041512131145832
+    second: sailor_174
+  - first:
+      213: 7671810405051973868
+    second: sailor_175
+  - first:
+      213: -5130976871346026743
+    second: sailor_176
+  - first:
+      213: -1637855312419197804
+    second: sailor_177
+  - first:
+      213: 3618911762952392997
+    second: sailor_178
+  - first:
+      213: 2585441370462465800
+    second: sailor_179
+  - first:
+      213: 9017034187184984615
+    second: sailor_180
+  - first:
+      213: 3130135579228387278
+    second: sailor_181
+  - first:
+      213: 2969928558101467522
+    second: sailor_182
+  - first:
+      213: 2950159280597591913
+    second: sailor_183
+  - first:
+      213: 3182924315072051170
+    second: sailor_184
+  - first:
+      213: 7385973694601605337
+    second: sailor_185
+  - first:
+      213: 5344467629848017672
+    second: sailor_186
+  - first:
+      213: -2089399264018062638
+    second: sailor_187
+  - first:
+      213: 4110688216868817259
+    second: sailor_188
+  - first:
+      213: -622478316939964152
+    second: sailor_189
+  - first:
+      213: -455117733435474045
+    second: sailor_190
+  - first:
+      213: 2153661351859040706
+    second: sailor_191
+  - first:
+      213: 261842622138370764
+    second: sailor_192
+  - first:
+      213: 6713014314797029405
+    second: sailor_193
+  - first:
+      213: 4866162391297679652
+    second: sailor_194
+  - first:
+      213: 6657649818803954883
+    second: sailor_195
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sailor_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 663653f88d63340319623b547107525e
+      internalID: -1277334348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29cc9d107db34429395d623ed6aff54c
+      internalID: -668985489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ac6a22c2c81240e894d19757fcd52ae
+      internalID: -305571849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bd017f0f4ed54bd080d58de33e96990
+      internalID: -1984142307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08a57747f6e784485adcea289c9feecb
+      internalID: -86529145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a464cba2075ae4865934b2bbfbb8c699
+      internalID: -1156071636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dbc92f8da54149048270c0ab2961cbc
+      internalID: -1139115465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c5ab863e529c4a00aa4cc6025a071ee
+      internalID: -1740015544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f45e5d25c7f148079d279ed74c5fffd
+      internalID: 1909754217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3edda9545b3746f7976cba8d580e112
+      internalID: -1288313346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20fc2affe0c6b48248e797f44429be35
+      internalID: 1820240836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40471b60cb6ed4580a0f9880c814a452
+      internalID: -203672540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea817786403724f499b24472c16d7e99
+      internalID: -647921397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fe0d9de683d5494f9fa13e934c2a398
+      internalID: 1807320153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64d5e75787db04c2ea3ee00388376bfa
+      internalID: 828298008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88b066ec36bf84d5bba342d90c33f07d
+      internalID: 1482880100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8b8242c6b20749759522929dcc299e4
+      internalID: 1919806044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6ba181a4057745748c13e65b9c09d8b
+      internalID: -1421842825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9267cad4586a94eec9cfdf844f66d8a5
+      internalID: 510026280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3bcc7df4ab2d4c359fd93850fc78511
+      internalID: -1289114189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c79ac8c93f66f43059bf363e5fcf81dd
+      internalID: 900630939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08f75e1aa777141e8ac8b52c19b560e5
+      internalID: 1653850819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e9bec3577b884b24a9230cf4f4f0e71
+      internalID: 1248800473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6a07b78d62b5428db270d80dcaa2795
+      internalID: -2123186003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4413b102eea0d4e70afabc06f0d647a2
+      internalID: 1113545925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12235de4c0d6040baa3cd547201cdaa2
+      internalID: -1979969447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48ce442f4b5c446fdbcd4557a4febb5d
+      internalID: 1994455379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 487c3430c64464a11ba1079bb9d72ec5
+      internalID: 522275246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e8e46fa701fd4df0a4b0f5ca34ba414
+      internalID: -816040219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c77c14ade9549470fb5d9b73770c662f
+      internalID: -1230018842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28f582517b2f2434f9f4100d006e34b0
+      internalID: -266440866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5fff6a49fabf47bc8bc5b5b623b7247
+      internalID: 1340149397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ff476bea4f294d01afb5ff533abb00e
+      internalID: -966747662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48a61f19a44454d7282678f44a018805
+      internalID: 2136473776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feaa8bbbce4b14163836bc5f08f9a18b
+      internalID: -1457276288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc00dcdb03b694491a61f6ef0c0418cc
+      internalID: 410463082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0910363ab44c24afa9e4138aac205464
+      internalID: 121691339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db76d9c64a260499aa9ce60235e6aeae
+      internalID: -2020639292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecde6ba8b45f94eaea53ac345a7cf25f
+      internalID: -758388498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d67a7b79748d849a1b5884204cb4ee2a
+      internalID: 1704816863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ac4da302a2ea4712b4e7089692c8b02
+      internalID: 836723988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2854b8dc990d74e6da2acef05cf512b2
+      internalID: 1524771911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 779c1f1ad297145bb8c89b7c32a3ed10
+      internalID: 1391518210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cabc3a8c87da54da895abb7a9809209b
+      internalID: -2146732555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5aecbf76988448f3ba6b302760bb3f8
+      internalID: -2130990688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12aa189e328114a6f92c555be3146103
+      internalID: -1989539157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86f9380af96a94de1acf799eadecb3a6
+      internalID: -1992210792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab4f7f6e5f4da4ee1a21d7cdc42a1363
+      internalID: -1754597122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a92f5773ea38d4f1487cae888b0b6448
+      internalID: -1612579184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a793f1bd14f74a428ebd2fbf03218ad
+      internalID: 1997978820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f43a5e163c3f14aaa828759d3efc0d29
+      internalID: -550300767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b0d209e09fa34547bf0ee16a9cadfdd
+      internalID: 681977788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 868f1cf6ed73e47bd8890c27f271a0b5
+      internalID: -1704100776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fc9a5e2006134f689abea76d1bd2177
+      internalID: 1624144508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 590683d331f864c6f82cb2168a617bfa
+      internalID: -412898631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 378103c7fac214c499a019e9f60314ae
+      internalID: -824146462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34e3f0440813042faad6682d78103a41
+      internalID: -1005147686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sailor_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45bf479de8aae4b62ae4d60506f52642
+      internalID: 1497421312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 26a698faf4737401baac9bcb422c872e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sailor_block_0_0: -1612579184
+      sailor_block_1_0: 1997978820
+      sailor_block_2_0: -550300767
+      sailor_block_3_0: 681977788
+      sailor_die_0_0: -1005147686
+      sailor_die_0_1: 1497421312
+      sailor_hurt_0_0: -1704100776
+      sailor_hurt_1_0: 1624144508
+      sailor_hurt_2_0: -412898631
+      sailor_hurt_3_0: -824146462
+      sailor_sword_0_0: -966747662
+      sailor_sword_0_1: 2136473776
+      sailor_sword_0_2: -1457276288
+      sailor_sword_0_3: 410463082
+      sailor_sword_1_0: 121691339
+      sailor_sword_1_1: -2020639292
+      sailor_sword_1_2: -758388498
+      sailor_sword_1_3: 1704816863
+      sailor_sword_2_0: 836723988
+      sailor_sword_2_1: 1524771911
+      sailor_sword_2_2: 1391518210
+      sailor_sword_2_3: -2146732555
+      sailor_sword_3_0: -2130990688
+      sailor_sword_3_1: -1989539157
+      sailor_sword_3_2: -1992210792
+      sailor_sword_3_3: -1754597122
+      sailor_walk_0_0: -1277334348
+      sailor_walk_0_1: -668985489
+      sailor_walk_0_2: -305571849
+      sailor_walk_0_3: -1984142307
+      sailor_walk_0_4: -86529145
+      sailor_walk_0_5: -1156071636
+      sailor_walk_0_6: -1139115465
+      sailor_walk_0_7: -1740015544
+      sailor_walk_1_0: 1909754217
+      sailor_walk_1_1: -1288313346
+      sailor_walk_1_2: 1820240836
+      sailor_walk_1_3: -203672540
+      sailor_walk_1_4: -647921397
+      sailor_walk_1_5: 1807320153
+      sailor_walk_1_6: 828298008
+      sailor_walk_1_7: 1482880100
+      sailor_walk_2_0: 1919806044
+      sailor_walk_2_1: -1421842825
+      sailor_walk_2_2: 510026280
+      sailor_walk_2_3: -1289114189
+      sailor_walk_2_4: 900630939
+      sailor_walk_2_5: 1653850819
+      sailor_walk_2_6: 1248800473
+      sailor_walk_2_7: -2123186003
+      sailor_walk_3_0: 1113545925
+      sailor_walk_3_1: -1979969447
+      sailor_walk_3_2: 1994455379
+      sailor_walk_3_3: 522275246
+      sailor_walk_3_4: -816040219
+      sailor_walk_3_5: -1230018842
+      sailor_walk_3_6: -266440866
+      sailor_walk_3_7: 1340149397
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

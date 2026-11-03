@@ -1,0 +1,2135 @@
+fileFormatVersion: 2
+guid: 3504f37bf18924de69da1a02d30e19a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -36753530946763253
+    second: emo_0
+  - first:
+      213: -119033024109412466
+    second: emo_1
+  - first:
+      213: -8081884388550589065
+    second: emo_2
+  - first:
+      213: 345157589758407170
+    second: emo_3
+  - first:
+      213: -7445689651407719311
+    second: emo_4
+  - first:
+      213: 2074356536863949692
+    second: emo_5
+  - first:
+      213: -2158668592633740544
+    second: emo_6
+  - first:
+      213: 7425236490446048951
+    second: emo_7
+  - first:
+      213: -7323487472547026645
+    second: emo_8
+  - first:
+      213: -4679534822688682427
+    second: emo_9
+  - first:
+      213: -7043050114552572418
+    second: emo_10
+  - first:
+      213: 8343478483670296706
+    second: emo_11
+  - first:
+      213: -3012659080720059652
+    second: emo_12
+  - first:
+      213: -2552225964059716522
+    second: emo_13
+  - first:
+      213: 8123330682308607996
+    second: emo_14
+  - first:
+      213: 5970974230679417160
+    second: emo_15
+  - first:
+      213: 889571620701392828
+    second: emo_16
+  - first:
+      213: 6819222046493892516
+    second: emo_17
+  - first:
+      213: -6455666633306260366
+    second: emo_18
+  - first:
+      213: -988601847758578390
+    second: emo_19
+  - first:
+      213: 2287501106221914528
+    second: emo_20
+  - first:
+      213: -1534505301452038984
+    second: emo_21
+  - first:
+      213: -7665810069581220686
+    second: emo_22
+  - first:
+      213: -7442281414075243549
+    second: emo_23
+  - first:
+      213: -3840607467890422678
+    second: emo_24
+  - first:
+      213: 2017531955769083832
+    second: emo_25
+  - first:
+      213: 8823363600271692565
+    second: emo_26
+  - first:
+      213: -1554560966885073872
+    second: emo_27
+  - first:
+      213: -6564819764249846310
+    second: emo_28
+  - first:
+      213: -6532150554794212083
+    second: emo_29
+  - first:
+      213: 574073649456521457
+    second: emo_30
+  - first:
+      213: -5961473778874975580
+    second: emo_31
+  - first:
+      213: -5681285448316126110
+    second: emo_32
+  - first:
+      213: -679057582625828046
+    second: emo_33
+  - first:
+      213: 787494581267516993
+    second: emo_34
+  - first:
+      213: 8174641607477315378
+    second: emo_35
+  - first:
+      213: 1509679663925806714
+    second: emo_36
+  - first:
+      213: 9214487730528484940
+    second: emo_37
+  - first:
+      213: -1488823528080935570
+    second: emo_38
+  - first:
+      213: 3620538023241091087
+    second: emo_39
+  - first:
+      213: -914183044898582454
+    second: emo_40
+  - first:
+      213: 2376535952150004669
+    second: emo_41
+  - first:
+      213: 8078225464741035485
+    second: emo_42
+  - first:
+      213: 8194344408114110928
+    second: emo_43
+  - first:
+      213: 4902003046300328762
+    second: emo_44
+  - first:
+      213: 1517610385876971838
+    second: emo_45
+  - first:
+      213: -1729392593360842777
+    second: emo_46
+  - first:
+      213: 3510883582388537564
+    second: emo_47
+  - first:
+      213: -710389540582731914
+    second: emo_48
+  - first:
+      213: -4242116871060853995
+    second: emo_49
+  - first:
+      213: 1181423511348076152
+    second: emo_50
+  - first:
+      213: -5435478140811439941
+    second: emo_51
+  - first:
+      213: 1332616842742113169
+    second: emo_52
+  - first:
+      213: 4308102816567182952
+    second: emo_53
+  - first:
+      213: 430575032145076902
+    second: emo_54
+  - first:
+      213: -8023833268934718567
+    second: emo_55
+  - first:
+      213: 4800648667162769450
+    second: emo_56
+  - first:
+      213: -8855748098613082140
+    second: emo_57
+  - first:
+      213: -8059471290855569173
+    second: emo_58
+  - first:
+      213: -3138039489366008443
+    second: emo_59
+  - first:
+      213: 659462621734126205
+    second: emo_60
+  - first:
+      213: 6502888881906225252
+    second: emo_61
+  - first:
+      213: 4861149182258326274
+    second: emo_62
+  - first:
+      213: 1713765210686004316
+    second: emo_63
+  - first:
+      213: 2323833139513936439
+    second: emo_64
+  - first:
+      213: 4287489722826524224
+    second: emo_65
+  - first:
+      213: -2277552364344616083
+    second: emo_66
+  - first:
+      213: 6292395755102901231
+    second: emo_67
+  - first:
+      213: -1343500357789934161
+    second: emo_68
+  - first:
+      213: -6703706509262632362
+    second: emo_69
+  - first:
+      213: 8426717105853408987
+    second: emo_70
+  - first:
+      213: -4131023905381340826
+    second: emo_71
+  - first:
+      213: -3105958580707515958
+    second: emo_72
+  - first:
+      213: 5527349000479198795
+    second: emo_73
+  - first:
+      213: 1609154297921982280
+    second: emo_74
+  - first:
+      213: -4460334757530480838
+    second: emo_75
+  - first:
+      213: -8898266337435860366
+    second: emo_76
+  - first:
+      213: -4566289730951243864
+    second: emo_77
+  - first:
+      213: -8487602917747687478
+    second: emo_78
+  - first:
+      213: -6807483853552135555
+    second: emo_79
+  - first:
+      213: -1366827850043280744
+    second: emo_80
+  - first:
+      213: -2698994380561839689
+    second: emo_81
+  - first:
+      213: 4366978907720817780
+    second: emo_82
+  - first:
+      213: -1195359888863167534
+    second: emo_83
+  - first:
+      213: 1951279516591934048
+    second: emo_84
+  - first:
+      213: 1659551786415303449
+    second: emo_85
+  - first:
+      213: 6879343166813881989
+    second: emo_86
+  - first:
+      213: 4483698587872843487
+    second: emo_87
+  - first:
+      213: 8682645928111081800
+    second: emo_88
+  - first:
+      213: 4468289761143951725
+    second: emo_89
+  - first:
+      213: 109854349371093266
+    second: emo_90
+  - first:
+      213: 870018015171765579
+    second: emo_91
+  - first:
+      213: -7975642810124583350
+    second: emo_92
+  - first:
+      213: 973003966532337150
+    second: emo_93
+  - first:
+      213: 2163805481991685395
+    second: emo_94
+  - first:
+      213: -3798575485638487596
+    second: emo_95
+  - first:
+      213: -7803240076395519975
+    second: emo_96
+  - first:
+      213: -5284201224834948918
+    second: emo_97
+  - first:
+      213: -2011046881701054295
+    second: emo_98
+  - first:
+      213: 6229751334003088866
+    second: emo_99
+  - first:
+      213: 3241949287017171903
+    second: emo_100
+  - first:
+      213: -8915943459471974430
+    second: emo_101
+  - first:
+      213: -4783655646139557699
+    second: emo_102
+  - first:
+      213: 1458509948107434426
+    second: emo_103
+  - first:
+      213: -5723584056363735288
+    second: emo_104
+  - first:
+      213: -2504171323988065507
+    second: emo_105
+  - first:
+      213: 4819284723224319821
+    second: emo_106
+  - first:
+      213: 1578727712220377870
+    second: emo_107
+  - first:
+      213: -4539632258294733148
+    second: emo_108
+  - first:
+      213: 8226966804955107688
+    second: emo_109
+  - first:
+      213: -8947166478062090109
+    second: emo_110
+  - first:
+      213: -2211959939003094939
+    second: emo_111
+  - first:
+      213: 7241067372411497641
+    second: emo_112
+  - first:
+      213: -1410224087826277819
+    second: emo_113
+  - first:
+      213: 3768231884259948515
+    second: emo_114
+  - first:
+      213: 5453408043573679371
+    second: emo_115
+  - first:
+      213: 1847902789187041428
+    second: emo_116
+  - first:
+      213: 3773561231851091822
+    second: emo_117
+  - first:
+      213: -901569741002905780
+    second: emo_118
+  - first:
+      213: -8086362757951975965
+    second: emo_119
+  - first:
+      213: -9169367740178309148
+    second: emo_120
+  - first:
+      213: -484219758199212370
+    second: emo_121
+  - first:
+      213: -7494422749066324058
+    second: emo_122
+  - first:
+      213: -1272900739335748426
+    second: emo_123
+  - first:
+      213: -5114031215893946144
+    second: emo_124
+  - first:
+      213: -7935123939740755523
+    second: emo_125
+  - first:
+      213: -7287349250037388884
+    second: emo_126
+  - first:
+      213: 6857776129672955395
+    second: emo_127
+  - first:
+      213: -158001528408207217
+    second: emo_128
+  - first:
+      213: -2415901053161290559
+    second: emo_129
+  - first:
+      213: -8032663918370561377
+    second: emo_130
+  - first:
+      213: -2067858870688955729
+    second: emo_131
+  - first:
+      213: 6386118139115609969
+    second: emo_132
+  - first:
+      213: -3140086720410902034
+    second: emo_133
+  - first:
+      213: 1178371104282672870
+    second: emo_134
+  - first:
+      213: -4276347887944979577
+    second: emo_135
+  - first:
+      213: -4196103208905572117
+    second: emo_136
+  - first:
+      213: -3621281844747503790
+    second: emo_137
+  - first:
+      213: 2084411805432255992
+    second: emo_138
+  - first:
+      213: -4722885554547999556
+    second: emo_139
+  - first:
+      213: 3263048625172826172
+    second: emo_140
+  - first:
+      213: -4266158940042213095
+    second: emo_141
+  - first:
+      213: -1776884576747284521
+    second: emo_142
+  - first:
+      213: 8514420440740651478
+    second: emo_143
+  - first:
+      213: 8103749205138425140
+    second: emo_144
+  - first:
+      213: -8106864881555740548
+    second: emo_145
+  - first:
+      213: -6244346931794716376
+    second: emo_146
+  - first:
+      213: 689119430272464431
+    second: emo_147
+  - first:
+      213: 2833804444533963439
+    second: emo_148
+  - first:
+      213: 1117463486651684624
+    second: emo_149
+  - first:
+      213: -1720729297609249915
+    second: emo_150
+  - first:
+      213: 7338026174195547608
+    second: emo_151
+  - first:
+      213: -503321526425050830
+    second: emo_152
+  - first:
+      213: 2523561078755882524
+    second: emo_153
+  - first:
+      213: 812701647549002571
+    second: emo_154
+  - first:
+      213: -1792184872342734061
+    second: emo_155
+  - first:
+      213: 719811609889225925
+    second: emo_156
+  - first:
+      213: -7496184984887779426
+    second: emo_157
+  - first:
+      213: 4920673136773609114
+    second: emo_158
+  - first:
+      213: -2822090803341182893
+    second: emo_159
+  - first:
+      213: 6803047129539115336
+    second: emo_160
+  - first:
+      213: 9083623178632015976
+    second: emo_161
+  - first:
+      213: -9064326945862062930
+    second: emo_162
+  - first:
+      213: -6344403442007394146
+    second: emo_163
+  - first:
+      213: -1312624849362708811
+    second: emo_164
+  - first:
+      213: 6123981934293338248
+    second: emo_165
+  - first:
+      213: -2611941795041458496
+    second: emo_166
+  - first:
+      213: -7376350200670804270
+    second: emo_167
+  - first:
+      213: 2632866024950559979
+    second: emo_168
+  - first:
+      213: -8306277564320919600
+    second: emo_169
+  - first:
+      213: 6048883743523097626
+    second: emo_170
+  - first:
+      213: -2581745437417673015
+    second: emo_171
+  - first:
+      213: 6115788933958935396
+    second: emo_172
+  - first:
+      213: -690075932315619439
+    second: emo_173
+  - first:
+      213: -7627855466012929141
+    second: emo_174
+  - first:
+      213: -8544193240049887014
+    second: emo_175
+  - first:
+      213: -8764287460041220481
+    second: emo_176
+  - first:
+      213: 5008961487895970273
+    second: emo_177
+  - first:
+      213: -2732287401151854457
+    second: emo_178
+  - first:
+      213: 1726644467709521862
+    second: emo_179
+  - first:
+      213: 8665860235340265442
+    second: emo_180
+  - first:
+      213: -5633754790753301806
+    second: emo_181
+  - first:
+      213: -7452349785427956240
+    second: emo_182
+  - first:
+      213: 363556958518136809
+    second: emo_183
+  - first:
+      213: 3272245761587043450
+    second: emo_184
+  - first:
+      213: 1247080355087613432
+    second: emo_185
+  - first:
+      213: 5155476450010833638
+    second: emo_186
+  - first:
+      213: -132469793914971136
+    second: emo_187
+  - first:
+      213: -5240291278567684739
+    second: emo_188
+  - first:
+      213: 1442240002608295324
+    second: emo_189
+  - first:
+      213: 7193470162838911476
+    second: emo_190
+  - first:
+      213: 4877701706720853190
+    second: emo_191
+  - first:
+      213: -1824119736312040522
+    second: emo_192
+  - first:
+      213: 2934203612805016159
+    second: emo_193
+  - first:
+      213: 5618063998367217684
+    second: emo_194
+  - first:
+      213: 8816990990658322859
+    second: emo_195
+  - first:
+      213: 5447134804919664172
+    second: emo_196
+  - first:
+      213: -6951995911547473992
+    second: emo_197
+  - first:
+      213: 3757192975752295164
+    second: emo_198
+  - first:
+      213: -3935763591524474549
+    second: emo_199
+  - first:
+      213: 449723581994854382
+    second: emo_200
+  - first:
+      213: 3698551463840700575
+    second: emo_201
+  - first:
+      213: 3204253260341139038
+    second: emo_202
+  - first:
+      213: -3612268625484718387
+    second: emo_203
+  - first:
+      213: -8566106950193850872
+    second: emo_204
+  - first:
+      213: -205598389206163884
+    second: emo_205
+  - first:
+      213: 2003796237297724608
+    second: emo_206
+  - first:
+      213: 1457967839911025483
+    second: emo_207
+  - first:
+      213: -1838146791778928652
+    second: emo_208
+  - first:
+      213: 840162911072898908
+    second: emo_209
+  - first:
+      213: -4868617890478274680
+    second: emo_210
+  - first:
+      213: 8851281854022294364
+    second: emo_211
+  - first:
+      213: 7213149346711442755
+    second: emo_212
+  - first:
+      213: 2744987639591145823
+    second: emo_213
+  - first:
+      213: 7460289083827142675
+    second: emo_214
+  - first:
+      213: 5110191289589721613
+    second: emo_215
+  - first:
+      213: -4659285581799990798
+    second: emo_216
+  - first:
+      213: 7970626336705100076
+    second: emo_217
+  - first:
+      213: -8319585240387846053
+    second: emo_218
+  - first:
+      213: -7563634892616597291
+    second: emo_219
+  - first:
+      213: 3985540015126390200
+    second: emo_220
+  - first:
+      213: 7526324065142095673
+    second: emo_221
+  - first:
+      213: -6927579282114028624
+    second: emo_222
+  - first:
+      213: -9219940072808713907
+    second: emo_223
+  - first:
+      213: 7969439734166786704
+    second: emo_224
+  - first:
+      213: 7692911810186754602
+    second: emo_225
+  - first:
+      213: -9042546437419778600
+    second: emo_226
+  - first:
+      213: -6211526689265971644
+    second: emo_227
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: emo_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7ca0779c3674492e89b4775942a1618
+      internalID: -91071377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 160e18c6e01a3456a82f72e02e593e77
+      internalID: -738752565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91b19185bbed14e10b39a0fd3e82e974
+      internalID: 76095549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88fee226f222841a1b84f5e92b5d91f8
+      internalID: 1506867600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1885f60df348d4be3a8d702e514425bc
+      internalID: 325959808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 245af64eb33df45889319440a35b17d3
+      internalID: -942684725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83c62f385d8ec4464aec2822e1c452cb
+      internalID: -607039817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a943ea63cbaa34b99a46f17874f99c98
+      internalID: -880766732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12631ffe260134b40b63566de5e6cb15
+      internalID: -1341750711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 215391a9da88f4651bba742311668726
+      internalID: -610018637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e570e5c8c6c89405da4aa39b9d3e48b4
+      internalID: -268395110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 467e921b6acc84b70b180dca11e3ecab
+      internalID: 1744397667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1768bcfbf01034a7793122f27ee480de
+      internalID: -750493666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 243cb1931f39f4f4e94a8430c9ba9d0c
+      internalID: 807578337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a08cef16c7ae402788af669a817f824
+      internalID: 752616195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1672654ebfdc4d88b3fd8f340f5a6f4
+      internalID: -775846428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d93bc0920bc314108b648b3964615516
+      internalID: 222575983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9c0509b71d544aef92d0df040a17070
+      internalID: -1654996495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1808358c6dad9432e9338788f1cfcfb6
+      internalID: 2110180242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b9bf5f12109f47e1bc11a34726863f8
+      internalID: -1732589592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94a2af2fcfda44b62b7f0b003e37fc99
+      internalID: 1832705848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eef1c5e37c5c4218814342364a434db
+      internalID: 1296040913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dab342783ddef476bab7bed07ed111fd
+      internalID: 1330932546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 967605de1ad374fcaa5bddf3ab6bf6e5
+      internalID: -159657908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0420a75fc75942d1b5d8c2d06dab2f9
+      internalID: -534752983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 570644691f80f48dfb6d131ac869e62f
+      internalID: 829300799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fe849a8836194c0f8ec7033f4d1a62a
+      internalID: -638578767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e827b5fa7bb74a51aaae06602cc2b54
+      internalID: -1775649651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 572c800cf84dd468ab28ae657684c801
+      internalID: -550373173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f8090662bf994bd18ffa78288a64e24
+      internalID: -772623539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6699692a1dad2461ca32d8063cf63800
+      internalID: -1041432816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bc940e912c34420a89b417246f7e7ff
+      internalID: 1227155008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17c58b57af19e4c0c948f7a5f5084d24
+      internalID: -936127356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df01c6e7bdda24d2f87f6076703af29f
+      internalID: -282449258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 408070f6047b247a396f2dc7478dafcf
+      internalID: -1285884161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57a2b5c3ffa54485a992eb79071b0372
+      internalID: 576223180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 514c4a8226e824a01b26f596fbf33353
+      internalID: 534288785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 398f4466f4bea4ee596a829d7cf4f720
+      internalID: 1086604078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcbecb03f43e04feea8d2d5c5a3f78ad
+      internalID: 689841765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50e05ca1e4a4a4d8a95763058ffd4a4d
+      internalID: 1959386365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22dac6ef23f3641938732957a0e594ef
+      internalID: 199547621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 107e447bd832742a28eca71c1c1a9c52
+      internalID: 1044849499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09abac4de38774849a368fa640c02806
+      internalID: -1173814857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fcc1bc52f8634751bf55d9980e04455
+      internalID: 1289490241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cedb4937c320743adae94e6cab2342c7
+      internalID: 2018943667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adbcfc99d0e574607828e870d02298ff
+      internalID: -1103581047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e18ec89bd145e47a3b3fe36273ff1a56
+      internalID: 22089163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fae1f561b956b4cd6b2239db974c80de
+      internalID: 2144302383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fdf43965b816462d976aad652105e5d
+      internalID: -826644134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bd36689ec09d44fa87915e9d18a44ad
+      internalID: -1888832939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6e94b1252ff2432b9f5f0be19c9d94b
+      internalID: -1345570287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31e6a653f697d42b585baaee0c9765cc
+      internalID: 1549055705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dd06483b94ad4f4e94f755bf241d6b0
+      internalID: -1372498702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 986c87bb7180a48a9844a772a8c69abd
+      internalID: 1129326557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf8a2928038fe4f27a2936b0b76116ba
+      internalID: 412505492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a00982347155a492c951715f6ba1d12b
+      internalID: 11156511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7df11f5e2aa6a4ec3a77387d88c4899f
+      internalID: -303901546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: emo_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5bf0ed967f644ef6b844d01eac03437
+      internalID: -606418391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c4c5406d90509417eaf7fcaf6cda826d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      emo_block_0_0: -826644134
+      emo_block_1_0: -1888832939
+      emo_block_2_0: -1345570287
+      emo_block_3_0: 1549055705
+      emo_die_0_0: -303901546
+      emo_die_0_1: -606418391
+      emo_hurt_0_0: -1372498702
+      emo_hurt_1_0: 1129326557
+      emo_hurt_2_0: 412505492
+      emo_hurt_3_0: 11156511
+      emo_sword_0_0: -936127356
+      emo_sword_0_1: -282449258
+      emo_sword_0_2: -1285884161
+      emo_sword_0_3: 576223180
+      emo_sword_1_0: 534288785
+      emo_sword_1_1: 1086604078
+      emo_sword_1_2: 689841765
+      emo_sword_1_3: 1959386365
+      emo_sword_2_0: 199547621
+      emo_sword_2_1: 1044849499
+      emo_sword_2_2: -1173814857
+      emo_sword_2_3: 1289490241
+      emo_sword_3_0: 2018943667
+      emo_sword_3_1: -1103581047
+      emo_sword_3_2: 22089163
+      emo_sword_3_3: 2144302383
+      emo_walk_0_0: -91071377
+      emo_walk_0_1: -738752565
+      emo_walk_0_2: 76095549
+      emo_walk_0_3: 1506867600
+      emo_walk_0_4: 325959808
+      emo_walk_0_5: -942684725
+      emo_walk_0_6: -607039817
+      emo_walk_0_7: -880766732
+      emo_walk_1_0: -1341750711
+      emo_walk_1_1: -610018637
+      emo_walk_1_2: -268395110
+      emo_walk_1_3: 1744397667
+      emo_walk_1_4: -750493666
+      emo_walk_1_5: 807578337
+      emo_walk_1_6: 752616195
+      emo_walk_1_7: -775846428
+      emo_walk_2_0: 222575983
+      emo_walk_2_1: -1654996495
+      emo_walk_2_2: 2110180242
+      emo_walk_2_3: -1732589592
+      emo_walk_2_4: 1832705848
+      emo_walk_2_5: 1296040913
+      emo_walk_2_6: 1330932546
+      emo_walk_2_7: -159657908
+      emo_walk_3_0: -534752983
+      emo_walk_3_1: 829300799
+      emo_walk_3_2: -638578767
+      emo_walk_3_3: -1775649651
+      emo_walk_3_4: -550373173
+      emo_walk_3_5: -772623539
+      emo_walk_3_6: -1041432816
+      emo_walk_3_7: 1227155008
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

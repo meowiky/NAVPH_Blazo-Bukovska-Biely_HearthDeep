@@ -1,0 +1,2105 @@
+fileFormatVersion: 2
+guid: e70a00031d56c497387da2beb1a75a68
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -295119754352382598
+    second: clown_red_0
+  - first:
+      213: 7750551039190196532
+    second: clown_red_1
+  - first:
+      213: -2836071603294863062
+    second: clown_red_2
+  - first:
+      213: 7813644269215822939
+    second: clown_red_3
+  - first:
+      213: -2468694591201837921
+    second: clown_red_4
+  - first:
+      213: -8753288139283696008
+    second: clown_red_5
+  - first:
+      213: 3391810923612960578
+    second: clown_red_6
+  - first:
+      213: -6022574852399299064
+    second: clown_red_7
+  - first:
+      213: -7267125344830720977
+    second: clown_red_8
+  - first:
+      213: -6333806459484719968
+    second: clown_red_9
+  - first:
+      213: -7796677273365170004
+    second: clown_red_10
+  - first:
+      213: -9092110010589896573
+    second: clown_red_11
+  - first:
+      213: 3757666643119037926
+    second: clown_red_12
+  - first:
+      213: 4625587534978219891
+    second: clown_red_13
+  - first:
+      213: 2354164699053235733
+    second: clown_red_14
+  - first:
+      213: -710491010312608004
+    second: clown_red_15
+  - first:
+      213: -21611951936259021
+    second: clown_red_16
+  - first:
+      213: -2850525521215245693
+    second: clown_red_17
+  - first:
+      213: 3625020478431573202
+    second: clown_red_18
+  - first:
+      213: 840999064004995451
+    second: clown_red_19
+  - first:
+      213: 817737975511404510
+    second: clown_red_20
+  - first:
+      213: 8423110510932611988
+    second: clown_red_21
+  - first:
+      213: -3882507257070455736
+    second: clown_red_22
+  - first:
+      213: -7424507053883807311
+    second: clown_red_23
+  - first:
+      213: -5590330239481186341
+    second: clown_red_24
+  - first:
+      213: -7390204410577565667
+    second: clown_red_25
+  - first:
+      213: 6640737964494915508
+    second: clown_red_26
+  - first:
+      213: -190822947735569782
+    second: clown_red_27
+  - first:
+      213: 3324900436573860154
+    second: clown_red_28
+  - first:
+      213: 6849721011461256860
+    second: clown_red_29
+  - first:
+      213: -4295978995959941257
+    second: clown_red_30
+  - first:
+      213: -932429444139815419
+    second: clown_red_31
+  - first:
+      213: -6785818755805579517
+    second: clown_red_32
+  - first:
+      213: -2506507547521594725
+    second: clown_red_33
+  - first:
+      213: 2778756596012897631
+    second: clown_red_34
+  - first:
+      213: -6628448905104398342
+    second: clown_red_35
+  - first:
+      213: -4972520050406243925
+    second: clown_red_36
+  - first:
+      213: -1612326329802320907
+    second: clown_red_37
+  - first:
+      213: -8544436229110753532
+    second: clown_red_38
+  - first:
+      213: 8775563873363314710
+    second: clown_red_39
+  - first:
+      213: -4271437310159925869
+    second: clown_red_40
+  - first:
+      213: -2027707133217943737
+    second: clown_red_41
+  - first:
+      213: -7508785836054196230
+    second: clown_red_42
+  - first:
+      213: 6736041430154832432
+    second: clown_red_43
+  - first:
+      213: 6789961870705141070
+    second: clown_red_44
+  - first:
+      213: 4620760334415055586
+    second: clown_red_45
+  - first:
+      213: -4546042124367768462
+    second: clown_red_46
+  - first:
+      213: 2058100852623525174
+    second: clown_red_47
+  - first:
+      213: 4589590165179779556
+    second: clown_red_48
+  - first:
+      213: 2305224358788414472
+    second: clown_red_49
+  - first:
+      213: -7567259787024590753
+    second: clown_red_50
+  - first:
+      213: 8862778131832002323
+    second: clown_red_51
+  - first:
+      213: -5742261737412225752
+    second: clown_red_52
+  - first:
+      213: 8469119712267426404
+    second: clown_red_53
+  - first:
+      213: -3953448235816540135
+    second: clown_red_54
+  - first:
+      213: 744866323800092970
+    second: clown_red_55
+  - first:
+      213: -3021699526683010545
+    second: clown_red_56
+  - first:
+      213: 1317227408454404331
+    second: clown_red_57
+  - first:
+      213: -4510547992653451217
+    second: clown_red_58
+  - first:
+      213: -7238353739575369914
+    second: clown_red_59
+  - first:
+      213: -8970698790342694244
+    second: clown_red_60
+  - first:
+      213: 3634889524570307670
+    second: clown_red_61
+  - first:
+      213: -2390732198266171306
+    second: clown_red_62
+  - first:
+      213: -186089674578702403
+    second: clown_red_63
+  - first:
+      213: -102967895915769277
+    second: clown_red_64
+  - first:
+      213: -5908912379851937125
+    second: clown_red_65
+  - first:
+      213: 7932837978572536516
+    second: clown_red_66
+  - first:
+      213: 3183918274792303243
+    second: clown_red_67
+  - first:
+      213: -6823097064792221328
+    second: clown_red_68
+  - first:
+      213: 1322811177511733782
+    second: clown_red_69
+  - first:
+      213: 3179028972993331885
+    second: clown_red_70
+  - first:
+      213: -3579562376845126192
+    second: clown_red_71
+  - first:
+      213: 897971474032373807
+    second: clown_red_72
+  - first:
+      213: -8589286425130903945
+    second: clown_red_73
+  - first:
+      213: 5748333797268093492
+    second: clown_red_74
+  - first:
+      213: 4655236114139810892
+    second: clown_red_75
+  - first:
+      213: 931015745405942749
+    second: clown_red_76
+  - first:
+      213: 1932759204278851290
+    second: clown_red_77
+  - first:
+      213: -2059090406872641522
+    second: clown_red_78
+  - first:
+      213: -3023506337312718182
+    second: clown_red_79
+  - first:
+      213: -9129126811495652806
+    second: clown_red_80
+  - first:
+      213: -2406966743632431712
+    second: clown_red_81
+  - first:
+      213: -3672120650011494322
+    second: clown_red_82
+  - first:
+      213: -5504668409226775
+    second: clown_red_83
+  - first:
+      213: -1760650533154469530
+    second: clown_red_84
+  - first:
+      213: 6465290678664796946
+    second: clown_red_85
+  - first:
+      213: 1998263977319626354
+    second: clown_red_86
+  - first:
+      213: 3705894845013453748
+    second: clown_red_87
+  - first:
+      213: -7150461795315066499
+    second: clown_red_88
+  - first:
+      213: 7570761730932521907
+    second: clown_red_89
+  - first:
+      213: 448041589394404599
+    second: clown_red_90
+  - first:
+      213: 2534570310603085326
+    second: clown_red_91
+  - first:
+      213: -201531492286927556
+    second: clown_red_92
+  - first:
+      213: 5500905257639824716
+    second: clown_red_93
+  - first:
+      213: 50334004985474488
+    second: clown_red_94
+  - first:
+      213: 2100496138605610360
+    second: clown_red_95
+  - first:
+      213: 8930437609846930876
+    second: clown_red_96
+  - first:
+      213: -5513259296269203731
+    second: clown_red_97
+  - first:
+      213: -3077542440579192392
+    second: clown_red_98
+  - first:
+      213: -5818253431358012829
+    second: clown_red_99
+  - first:
+      213: 8524905948994169803
+    second: clown_red_100
+  - first:
+      213: 8521083199376319893
+    second: clown_red_101
+  - first:
+      213: -5897814068372084239
+    second: clown_red_102
+  - first:
+      213: 6944195862905444580
+    second: clown_red_103
+  - first:
+      213: 3613601349068095194
+    second: clown_red_104
+  - first:
+      213: -5644036848467358059
+    second: clown_red_105
+  - first:
+      213: 6601033502482466379
+    second: clown_red_106
+  - first:
+      213: -8373935109169653305
+    second: clown_red_107
+  - first:
+      213: 138962705809392845
+    second: clown_red_108
+  - first:
+      213: -759364439249427300
+    second: clown_red_109
+  - first:
+      213: 1152879216051008442
+    second: clown_red_110
+  - first:
+      213: -3479317718274077232
+    second: clown_red_111
+  - first:
+      213: -816488607554370773
+    second: clown_red_112
+  - first:
+      213: 2869170796407382158
+    second: clown_red_113
+  - first:
+      213: -7995324122232818334
+    second: clown_red_114
+  - first:
+      213: -1773316832466372043
+    second: clown_red_115
+  - first:
+      213: 3310427694982394621
+    second: clown_red_116
+  - first:
+      213: -9102609232175453543
+    second: clown_red_117
+  - first:
+      213: 3350008980888534534
+    second: clown_red_118
+  - first:
+      213: -1189374910687972720
+    second: clown_red_119
+  - first:
+      213: -7955541809382156778
+    second: clown_red_120
+  - first:
+      213: 3359514908741289162
+    second: clown_red_121
+  - first:
+      213: -5229262841563857952
+    second: clown_red_122
+  - first:
+      213: -2593690854050806262
+    second: clown_red_123
+  - first:
+      213: -7611171809577544807
+    second: clown_red_124
+  - first:
+      213: -359700108562223166
+    second: clown_red_125
+  - first:
+      213: -8278742174102856330
+    second: clown_red_126
+  - first:
+      213: -6344108365828304713
+    second: clown_red_127
+  - first:
+      213: 3503520518453429786
+    second: clown_red_128
+  - first:
+      213: 177656514128549832
+    second: clown_red_129
+  - first:
+      213: 8467074329520753725
+    second: clown_red_130
+  - first:
+      213: 3069394006526913825
+    second: clown_red_131
+  - first:
+      213: 7983566101728329591
+    second: clown_red_132
+  - first:
+      213: -887896579986490658
+    second: clown_red_133
+  - first:
+      213: 1034170623635612391
+    second: clown_red_134
+  - first:
+      213: -1896714189027312528
+    second: clown_red_135
+  - first:
+      213: -6072177395065731397
+    second: clown_red_136
+  - first:
+      213: 1500727352379900514
+    second: clown_red_137
+  - first:
+      213: -4863537809470775319
+    second: clown_red_138
+  - first:
+      213: -986218359050974903
+    second: clown_red_139
+  - first:
+      213: -8051035982954687521
+    second: clown_red_140
+  - first:
+      213: -6661897571627282589
+    second: clown_red_141
+  - first:
+      213: -9068584152089804005
+    second: clown_red_142
+  - first:
+      213: -2694846391079532728
+    second: clown_red_143
+  - first:
+      213: -2384082328400566168
+    second: clown_red_144
+  - first:
+      213: 7171444225282771624
+    second: clown_red_145
+  - first:
+      213: -2556966420946065512
+    second: clown_red_146
+  - first:
+      213: 1975519623868258777
+    second: clown_red_147
+  - first:
+      213: 3525279839733467535
+    second: clown_red_148
+  - first:
+      213: -8078814149300420860
+    second: clown_red_149
+  - first:
+      213: 3417829827701408369
+    second: clown_red_150
+  - first:
+      213: -4129339767437526194
+    second: clown_red_151
+  - first:
+      213: -3782190713277890869
+    second: clown_red_152
+  - first:
+      213: 3029192117221878395
+    second: clown_red_153
+  - first:
+      213: -992185363854256663
+    second: clown_red_154
+  - first:
+      213: 3112675063828103919
+    second: clown_red_155
+  - first:
+      213: 3194280493604299338
+    second: clown_red_156
+  - first:
+      213: -5263840013030425984
+    second: clown_red_157
+  - first:
+      213: -6839694356087819729
+    second: clown_red_158
+  - first:
+      213: -5442974968610031744
+    second: clown_red_159
+  - first:
+      213: -7254161116233905297
+    second: clown_red_160
+  - first:
+      213: -1592245681120449915
+    second: clown_red_161
+  - first:
+      213: -123955285878082199
+    second: clown_red_162
+  - first:
+      213: -3291707177885745391
+    second: clown_red_163
+  - first:
+      213: -548263857466936400
+    second: clown_red_164
+  - first:
+      213: -6700932826350352631
+    second: clown_red_165
+  - first:
+      213: -8103401403593322317
+    second: clown_red_166
+  - first:
+      213: 4910353037215953390
+    second: clown_red_167
+  - first:
+      213: -9121273446963141270
+    second: clown_red_168
+  - first:
+      213: 2976028301372370071
+    second: clown_red_169
+  - first:
+      213: 2789311946143222433
+    second: clown_red_170
+  - first:
+      213: -2161059546316977385
+    second: clown_red_171
+  - first:
+      213: -7474410694612865238
+    second: clown_red_172
+  - first:
+      213: -3113103586123270448
+    second: clown_red_173
+  - first:
+      213: 3333231885489001793
+    second: clown_red_174
+  - first:
+      213: 8349042295824469213
+    second: clown_red_175
+  - first:
+      213: -3030488171790181164
+    second: clown_red_176
+  - first:
+      213: -3922135727212970271
+    second: clown_red_177
+  - first:
+      213: 5390451626014359453
+    second: clown_red_178
+  - first:
+      213: -2502861913696817047
+    second: clown_red_179
+  - first:
+      213: -8056600017146096909
+    second: clown_red_180
+  - first:
+      213: 5837336380056105802
+    second: clown_red_181
+  - first:
+      213: 6065920045274872266
+    second: clown_red_182
+  - first:
+      213: -3393000630571353244
+    second: clown_red_183
+  - first:
+      213: 6163128872452498712
+    second: clown_red_184
+  - first:
+      213: 8301757213700136287
+    second: clown_red_185
+  - first:
+      213: 7684347335959876631
+    second: clown_red_186
+  - first:
+      213: 2407298907432176896
+    second: clown_red_187
+  - first:
+      213: 5873264175108918274
+    second: clown_red_188
+  - first:
+      213: 5463214238792676059
+    second: clown_red_189
+  - first:
+      213: 6378130533536004697
+    second: clown_red_190
+  - first:
+      213: -3443008183333251551
+    second: clown_red_191
+  - first:
+      213: 8949798177534122869
+    second: clown_red_192
+  - first:
+      213: -5709347695309712477
+    second: clown_red_193
+  - first:
+      213: 4263454362764608243
+    second: clown_red_194
+  - first:
+      213: -8464673516047757648
+    second: clown_red_195
+  - first:
+      213: 3504526950483822050
+    second: clown_red_196
+  - first:
+      213: -8038337737014312054
+    second: clown_red_197
+  - first:
+      213: -9155841541483208530
+    second: clown_red_198
+  - first:
+      213: -6775903303620317262
+    second: clown_red_199
+  - first:
+      213: -6529034809835102669
+    second: clown_red_200
+  - first:
+      213: 6410211359429698940
+    second: clown_red_201
+  - first:
+      213: -4401153207108946641
+    second: clown_red_202
+  - first:
+      213: -7411420142514745557
+    second: clown_red_203
+  - first:
+      213: 6761526301115862448
+    second: clown_red_204
+  - first:
+      213: -643957695831376195
+    second: clown_red_205
+  - first:
+      213: -7419927963408339856
+    second: clown_red_206
+  - first:
+      213: -146178470153769390
+    second: clown_red_207
+  - first:
+      213: 7960758376691701998
+    second: clown_red_208
+  - first:
+      213: 2542846248300963721
+    second: clown_red_209
+  - first:
+      213: 8955085520317090337
+    second: clown_red_210
+  - first:
+      213: 5586668487845773254
+    second: clown_red_211
+  - first:
+      213: 3291373635549569020
+    second: clown_red_212
+  - first:
+      213: 955913182772966546
+    second: clown_red_213
+  - first:
+      213: 8933025495916350764
+    second: clown_red_214
+  - first:
+      213: -7871005989671057372
+    second: clown_red_215
+  - first:
+      213: -4040297424520792910
+    second: clown_red_216
+  - first:
+      213: 2246158801060136992
+    second: clown_red_217
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: clown_red_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fa770298991f4c218a03ef33e19e505
+      internalID: -477731764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1010150a59f4b47fcb8fa5fc6ee38486
+      internalID: 1569517650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d62bf69baf20476c9c8242dd30004e4
+      internalID: 308117774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aae05aad71c244b74b96cffadb9085ec
+      internalID: -151127428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5f11572277b243b0b72ba2073a53698
+      internalID: 1173106642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 023bdb48b9fc24d0788ae50c244eb5d0
+      internalID: -165649702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08d1fd392511d4f5c8cd00c193369a18
+      internalID: -991578409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d997884eedf234010a7de08d36115ef0
+      internalID: -1547121028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7b1ba97987a143d8b6ea6dd8c6278a5
+      internalID: -1767645779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f6670c03612a47c9babddb601e74a55
+      internalID: 1984325598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cee6671eae0324bb8aeb45bc51f05ed8
+      internalID: -715359701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d397f15a65d3348c8ba1aeee8258dd7a
+      internalID: 2100330455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63194e0dcec944d64881716f768778e8
+      internalID: -1060295503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 669b6b33452414100969975a28fa9de7
+      internalID: 1963346104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a75c3108fd03840018d261bdcafdb5b0
+      internalID: 2024647620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ed1e005c75f54a7fa86116502311c98
+      internalID: 655384786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 533004ae189534880ba79a8583051f5a
+      internalID: -608340616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d861b82781f084ad48a8529c4a77aca5
+      internalID: 211933825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da8525bb4d3a74d9da93649e35b4f569
+      internalID: 949778583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21d5e6d7622ea4cb990c1a72355ebb04
+      internalID: 258229970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d85b6303d90b464a9e7bc3dcf3883e4
+      internalID: -836530865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6c7e8ec71e8c486ba35637c74470f36
+      internalID: -1750047740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9a6a531449f94ef9a38e256bdcc03c1
+      internalID: -1920852735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da064fe86705b4aa6a1b1624f9154298
+      internalID: 1582210318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55368eaac25f24ab0a693b70e94e7af4
+      internalID: -2070253637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79a5ab43b43df4ceda8cfcb10f9f4fce
+      internalID: -2067934311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f92076c96a3c4551899a8fbe52a54b8
+      internalID: -1727622442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b7efe65a5761480babdb06a193e0271
+      internalID: 1732417390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c462ca9ee4a3743e9858dab0c4388f62
+      internalID: -889398965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31b993170eef446969a9aa9427c48f84
+      internalID: 1277224811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cae2b500f6a2f4084b3f519e36f4a819
+      internalID: 1272132164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7f0613028f5e4cf8970e5c190826e55
+      internalID: -613268193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b97126b1ca72442b0a56375097782f8f
+      internalID: 1618584306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5c1e7460904a4f68bd1f6b5dca73ffb
+      internalID: -1452690044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 506ad5bc5784041a1b0ad6f306341e30
+      internalID: -1274743695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 741b243d4eccc46bc8ce9a2177039362
+      internalID: 1322147076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 175338f1cd8d24df28b1b19ce927f4e9
+      internalID: -1242890819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc5cdffe91e1f46b7bf1e189ebc1282a
+      internalID: -382894875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 236e5508616f14f749d85f816b1e7257
+      internalID: 429982894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05635b415785e4b22a08f7f71904376a
+      internalID: -223780298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e70ffa95f11ea4617875c7529ee2b077
+      internalID: -356036525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6967ae46c4f794cd28c6b1ddf0f13f06
+      internalID: 1777791751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 560324633854a4f82a6b8915adceca9c
+      internalID: 2027492578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c76d5b83e326244fa8a3a01113f08e7c
+      internalID: -1749746063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b38a8c30b88f4b0096c25f117c0e0d3
+      internalID: -1942167521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca990c88642af4f63b638c79dbfb26fc
+      internalID: -946516944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d146afca8b3ee485eb94af13b0f7e7bf
+      internalID: -719269028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f5dc380adba44a2ba3e31595b680c40
+      internalID: -350432209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a60472b97b5642358be340ff2b8f474
+      internalID: -634467268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b1aed2b976534af09035735f3455eb7
+      internalID: 1018577511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c1f15b3d76eb4693a090dacc9bbbb6c
+      internalID: 660830497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd60ff54100474ef7ab1410e4736d4e0
+      internalID: -531040542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 061787a293cdc44ccb221c28c9be01d9
+      internalID: -616653575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab13e0033f74143c883cb98b2e90cd6e
+      internalID: 1931156131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89e35d9d348a048a2a445f234d0d93d9
+      internalID: 518166957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebdd4626bb0b34e5a8ca4d4e16414558
+      internalID: -1256936138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1c2de5aa6efa4b8ea971499dd72d6f5
+      internalID: -2091662898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_red_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fb30d871b72a4430bef056a51b3e1b0
+      internalID: -1842384689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8b3576688ddfc41f583df650dda53acc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      clown_red_block_0_0: -634467268
+      clown_red_block_1_0: 1018577511
+      clown_red_block_2_0: 660830497
+      clown_red_block_3_0: -531040542
+      clown_red_die_0_0: -2091662898
+      clown_red_die_0_1: -1842384689
+      clown_red_hurt_0_0: -616653575
+      clown_red_hurt_1_0: 1931156131
+      clown_red_hurt_2_0: 518166957
+      clown_red_hurt_3_0: -1256936138
+      clown_red_sword_0_0: 1618584306
+      clown_red_sword_0_1: -1452690044
+      clown_red_sword_0_2: -1274743695
+      clown_red_sword_0_3: 1322147076
+      clown_red_sword_1_0: -1242890819
+      clown_red_sword_1_1: -382894875
+      clown_red_sword_1_2: 429982894
+      clown_red_sword_1_3: -223780298
+      clown_red_sword_2_0: -356036525
+      clown_red_sword_2_1: 1777791751
+      clown_red_sword_2_2: 2027492578
+      clown_red_sword_2_3: -1749746063
+      clown_red_sword_3_0: -1942167521
+      clown_red_sword_3_1: -946516944
+      clown_red_sword_3_2: -719269028
+      clown_red_sword_3_3: -350432209
+      clown_red_walk_0_0: -477731764
+      clown_red_walk_0_1: 1569517650
+      clown_red_walk_0_2: 308117774
+      clown_red_walk_0_3: -151127428
+      clown_red_walk_0_4: 1173106642
+      clown_red_walk_0_5: -165649702
+      clown_red_walk_0_6: -991578409
+      clown_red_walk_0_7: -1547121028
+      clown_red_walk_1_0: -1767645779
+      clown_red_walk_1_1: 1984325598
+      clown_red_walk_1_2: -715359701
+      clown_red_walk_1_3: 2100330455
+      clown_red_walk_1_4: -1060295503
+      clown_red_walk_1_5: 1963346104
+      clown_red_walk_1_6: 2024647620
+      clown_red_walk_1_7: 655384786
+      clown_red_walk_2_0: -608340616
+      clown_red_walk_2_1: 211933825
+      clown_red_walk_2_2: 949778583
+      clown_red_walk_2_3: 258229970
+      clown_red_walk_2_4: -836530865
+      clown_red_walk_2_5: -1750047740
+      clown_red_walk_2_6: -1920852735
+      clown_red_walk_2_7: 1582210318
+      clown_red_walk_3_0: -2070253637
+      clown_red_walk_3_1: -2067934311
+      clown_red_walk_3_2: -1727622442
+      clown_red_walk_3_3: 1732417390
+      clown_red_walk_3_4: -889398965
+      clown_red_walk_3_5: 1277224811
+      clown_red_walk_3_6: 1272132164
+      clown_red_walk_3_7: -613268193
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

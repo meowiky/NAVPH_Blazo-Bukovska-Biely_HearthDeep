@@ -1,0 +1,2147 @@
+fileFormatVersion: 2
+guid: 288a4b58e72b448318bdff85e6f079ad
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1687012259287712406
+    second: spacebuns_0
+  - first:
+      213: 5114918651229944816
+    second: spacebuns_1
+  - first:
+      213: 6194434183894579938
+    second: spacebuns_2
+  - first:
+      213: 6026640053500285359
+    second: spacebuns_3
+  - first:
+      213: -5132844501850085604
+    second: spacebuns_4
+  - first:
+      213: 8796448797324948922
+    second: spacebuns_5
+  - first:
+      213: 6715777113332313467
+    second: spacebuns_6
+  - first:
+      213: -8276716073876170378
+    second: spacebuns_7
+  - first:
+      213: 4172601640096371351
+    second: spacebuns_8
+  - first:
+      213: 345954010947638324
+    second: spacebuns_9
+  - first:
+      213: -3163551225974400038
+    second: spacebuns_10
+  - first:
+      213: -3442797861746694861
+    second: spacebuns_11
+  - first:
+      213: -2472392239159372487
+    second: spacebuns_12
+  - first:
+      213: -7352448943959353401
+    second: spacebuns_13
+  - first:
+      213: 7064352022328594991
+    second: spacebuns_14
+  - first:
+      213: -688173282577498279
+    second: spacebuns_15
+  - first:
+      213: 8951044931514933825
+    second: spacebuns_16
+  - first:
+      213: 5264167070319449344
+    second: spacebuns_17
+  - first:
+      213: -2176156549915421846
+    second: spacebuns_18
+  - first:
+      213: 2587221755982044059
+    second: spacebuns_19
+  - first:
+      213: 1496202693683476300
+    second: spacebuns_20
+  - first:
+      213: -4050633816389776938
+    second: spacebuns_21
+  - first:
+      213: -6077042838405441053
+    second: spacebuns_22
+  - first:
+      213: 8270396989432537759
+    second: spacebuns_23
+  - first:
+      213: 6901502403500063071
+    second: spacebuns_24
+  - first:
+      213: 4060937737027321899
+    second: spacebuns_25
+  - first:
+      213: 1798622158119695037
+    second: spacebuns_26
+  - first:
+      213: -8573360403526151059
+    second: spacebuns_27
+  - first:
+      213: 3850837426102145915
+    second: spacebuns_28
+  - first:
+      213: 315893916707148876
+    second: spacebuns_29
+  - first:
+      213: -7839420559951216478
+    second: spacebuns_30
+  - first:
+      213: -1447643367676737155
+    second: spacebuns_31
+  - first:
+      213: 460153534138839346
+    second: spacebuns_32
+  - first:
+      213: 1226106275507285186
+    second: spacebuns_33
+  - first:
+      213: -3952032574163160467
+    second: spacebuns_34
+  - first:
+      213: 3306715827314764312
+    second: spacebuns_35
+  - first:
+      213: -1457434073246875275
+    second: spacebuns_36
+  - first:
+      213: 7714731607900547076
+    second: spacebuns_37
+  - first:
+      213: 775406679694468481
+    second: spacebuns_38
+  - first:
+      213: -78059285025299880
+    second: spacebuns_39
+  - first:
+      213: 469293084594135296
+    second: spacebuns_40
+  - first:
+      213: -649290117487570018
+    second: spacebuns_41
+  - first:
+      213: 8915656629384138954
+    second: spacebuns_42
+  - first:
+      213: 1575875541271654855
+    second: spacebuns_43
+  - first:
+      213: -8549908303347421915
+    second: spacebuns_44
+  - first:
+      213: 2828626367029615396
+    second: spacebuns_45
+  - first:
+      213: -1418871061843415548
+    second: spacebuns_46
+  - first:
+      213: -7501463851653656329
+    second: spacebuns_47
+  - first:
+      213: 8750790228633103609
+    second: spacebuns_48
+  - first:
+      213: 9158638483688712320
+    second: spacebuns_49
+  - first:
+      213: 6911617785934061839
+    second: spacebuns_50
+  - first:
+      213: 8657114390129283280
+    second: spacebuns_51
+  - first:
+      213: -7528066155010366057
+    second: spacebuns_52
+  - first:
+      213: -2119797383024855883
+    second: spacebuns_53
+  - first:
+      213: -4167480438174795181
+    second: spacebuns_54
+  - first:
+      213: -3287324326885888897
+    second: spacebuns_55
+  - first:
+      213: 1641677093237747778
+    second: spacebuns_56
+  - first:
+      213: -5751790119262869802
+    second: spacebuns_57
+  - first:
+      213: 6316781819112610156
+    second: spacebuns_58
+  - first:
+      213: -3641139120954322041
+    second: spacebuns_59
+  - first:
+      213: 4454274103508497164
+    second: spacebuns_60
+  - first:
+      213: 4432224711859402109
+    second: spacebuns_61
+  - first:
+      213: -6690833243642372740
+    second: spacebuns_62
+  - first:
+      213: -4013414489613706054
+    second: spacebuns_63
+  - first:
+      213: -3216496229773307342
+    second: spacebuns_64
+  - first:
+      213: 5033874446108878015
+    second: spacebuns_65
+  - first:
+      213: 2809769267104388533
+    second: spacebuns_66
+  - first:
+      213: -4384403714566067813
+    second: spacebuns_67
+  - first:
+      213: -1096240061918221377
+    second: spacebuns_68
+  - first:
+      213: -8969594782778358020
+    second: spacebuns_69
+  - first:
+      213: 7166025769244030026
+    second: spacebuns_70
+  - first:
+      213: -5589508315759085467
+    second: spacebuns_71
+  - first:
+      213: -3368571329966280355
+    second: spacebuns_72
+  - first:
+      213: 2986974192496295568
+    second: spacebuns_73
+  - first:
+      213: -6344998565117046686
+    second: spacebuns_74
+  - first:
+      213: 3970030706520620229
+    second: spacebuns_75
+  - first:
+      213: -6253957431749379009
+    second: spacebuns_76
+  - first:
+      213: 6694926473725439670
+    second: spacebuns_77
+  - first:
+      213: -5063662813334091175
+    second: spacebuns_78
+  - first:
+      213: -5361585204953346342
+    second: spacebuns_79
+  - first:
+      213: -7045760549948807408
+    second: spacebuns_80
+  - first:
+      213: -7561935393521193716
+    second: spacebuns_81
+  - first:
+      213: -7766210986442380417
+    second: spacebuns_82
+  - first:
+      213: 5177948235282550304
+    second: spacebuns_83
+  - first:
+      213: 2930867644559437186
+    second: spacebuns_84
+  - first:
+      213: -1834428477375498559
+    second: spacebuns_85
+  - first:
+      213: -7817919042137979032
+    second: spacebuns_86
+  - first:
+      213: -6894186748551676308
+    second: spacebuns_87
+  - first:
+      213: 6192950406489380207
+    second: spacebuns_88
+  - first:
+      213: -1609358942470776566
+    second: spacebuns_89
+  - first:
+      213: 8969659114867600735
+    second: spacebuns_90
+  - first:
+      213: -4530446091143298169
+    second: spacebuns_91
+  - first:
+      213: 1591230352071033930
+    second: spacebuns_92
+  - first:
+      213: -3805346789911383490
+    second: spacebuns_93
+  - first:
+      213: -211809308292441439
+    second: spacebuns_94
+  - first:
+      213: -1203915388318601779
+    second: spacebuns_95
+  - first:
+      213: -8731517828744228165
+    second: spacebuns_96
+  - first:
+      213: -5556344528703045844
+    second: spacebuns_97
+  - first:
+      213: -6055965755284499377
+    second: spacebuns_98
+  - first:
+      213: -8440067989270301062
+    second: spacebuns_99
+  - first:
+      213: 4189578801055460458
+    second: spacebuns_100
+  - first:
+      213: -1105121531548386409
+    second: spacebuns_101
+  - first:
+      213: -5896199666953535545
+    second: spacebuns_102
+  - first:
+      213: 6512091370129276662
+    second: spacebuns_103
+  - first:
+      213: -178322102335531611
+    second: spacebuns_104
+  - first:
+      213: -3919368288523319974
+    second: spacebuns_105
+  - first:
+      213: -7518707356410161917
+    second: spacebuns_106
+  - first:
+      213: 6537880487038390706
+    second: spacebuns_107
+  - first:
+      213: 5227279038894067433
+    second: spacebuns_108
+  - first:
+      213: -3001286929169443567
+    second: spacebuns_109
+  - first:
+      213: -5980799436433661549
+    second: spacebuns_110
+  - first:
+      213: -1524551441376803631
+    second: spacebuns_111
+  - first:
+      213: -6362169885610343545
+    second: spacebuns_112
+  - first:
+      213: -5290628239539626232
+    second: spacebuns_113
+  - first:
+      213: 7493010083291030140
+    second: spacebuns_114
+  - first:
+      213: -6455447901972132923
+    second: spacebuns_115
+  - first:
+      213: -2972785927178137199
+    second: spacebuns_116
+  - first:
+      213: -5257204215533521877
+    second: spacebuns_117
+  - first:
+      213: -2194482104418832694
+    second: spacebuns_118
+  - first:
+      213: -4977674258865340046
+    second: spacebuns_119
+  - first:
+      213: 5996004576167700825
+    second: spacebuns_120
+  - first:
+      213: -7063481520927495960
+    second: spacebuns_121
+  - first:
+      213: 2039076642249907394
+    second: spacebuns_122
+  - first:
+      213: 8127535349683370583
+    second: spacebuns_123
+  - first:
+      213: -9118992864463673111
+    second: spacebuns_124
+  - first:
+      213: 1939760207066715683
+    second: spacebuns_125
+  - first:
+      213: -4642435931047610067
+    second: spacebuns_126
+  - first:
+      213: 8191883004677200591
+    second: spacebuns_127
+  - first:
+      213: -91302275086750675
+    second: spacebuns_128
+  - first:
+      213: 3006766242251646276
+    second: spacebuns_129
+  - first:
+      213: -3757522214412659709
+    second: spacebuns_130
+  - first:
+      213: -5252102983392458132
+    second: spacebuns_131
+  - first:
+      213: -3158640267877775703
+    second: spacebuns_132
+  - first:
+      213: 5384753083297989832
+    second: spacebuns_133
+  - first:
+      213: -6119138993488311400
+    second: spacebuns_134
+  - first:
+      213: -7128419371312561007
+    second: spacebuns_135
+  - first:
+      213: -4954934038429227304
+    second: spacebuns_136
+  - first:
+      213: -8572277772625651021
+    second: spacebuns_137
+  - first:
+      213: 6435500774111297538
+    second: spacebuns_138
+  - first:
+      213: -2861056643950596689
+    second: spacebuns_139
+  - first:
+      213: -8765955852133275172
+    second: spacebuns_140
+  - first:
+      213: -1377277157027110502
+    second: spacebuns_141
+  - first:
+      213: -2739599032848305048
+    second: spacebuns_142
+  - first:
+      213: 5633589985901250285
+    second: spacebuns_143
+  - first:
+      213: 911342541008534057
+    second: spacebuns_144
+  - first:
+      213: -3215300950920295475
+    second: spacebuns_145
+  - first:
+      213: -4277074029804327533
+    second: spacebuns_146
+  - first:
+      213: -2591078350980674654
+    second: spacebuns_147
+  - first:
+      213: -316607507128596306
+    second: spacebuns_148
+  - first:
+      213: -8291573141815241203
+    second: spacebuns_149
+  - first:
+      213: -3943002374201025328
+    second: spacebuns_150
+  - first:
+      213: -2037769905878150101
+    second: spacebuns_151
+  - first:
+      213: -4492375884605453920
+    second: spacebuns_152
+  - first:
+      213: 983394127581866857
+    second: spacebuns_153
+  - first:
+      213: -8851955813450447986
+    second: spacebuns_154
+  - first:
+      213: 1691415144228370635
+    second: spacebuns_155
+  - first:
+      213: -7433901943920806867
+    second: spacebuns_156
+  - first:
+      213: 2548044893931823034
+    second: spacebuns_157
+  - first:
+      213: 4681585576190002294
+    second: spacebuns_158
+  - first:
+      213: -8583092980241636750
+    second: spacebuns_159
+  - first:
+      213: -8742175173867584037
+    second: spacebuns_160
+  - first:
+      213: -8167285295723492062
+    second: spacebuns_161
+  - first:
+      213: -7182380334709006933
+    second: spacebuns_162
+  - first:
+      213: -5195950817976409344
+    second: spacebuns_163
+  - first:
+      213: -9167348499377498170
+    second: spacebuns_164
+  - first:
+      213: -6167242500472742782
+    second: spacebuns_165
+  - first:
+      213: 3604581805578475699
+    second: spacebuns_166
+  - first:
+      213: 8872231940122690645
+    second: spacebuns_167
+  - first:
+      213: -7160823844903717768
+    second: spacebuns_168
+  - first:
+      213: -4611779450717982219
+    second: spacebuns_169
+  - first:
+      213: 6390571316653237187
+    second: spacebuns_170
+  - first:
+      213: 7127548363733690449
+    second: spacebuns_171
+  - first:
+      213: -8751314998650936985
+    second: spacebuns_172
+  - first:
+      213: -1781033056953491051
+    second: spacebuns_173
+  - first:
+      213: 2754782263767036058
+    second: spacebuns_174
+  - first:
+      213: -1662640611781722701
+    second: spacebuns_175
+  - first:
+      213: -8642238853725428408
+    second: spacebuns_176
+  - first:
+      213: -6747649527857762339
+    second: spacebuns_177
+  - first:
+      213: 8508329586343316650
+    second: spacebuns_178
+  - first:
+      213: -7648124773158042054
+    second: spacebuns_179
+  - first:
+      213: -1450263507132807905
+    second: spacebuns_180
+  - first:
+      213: -827045023099814430
+    second: spacebuns_181
+  - first:
+      213: 4161383237965388584
+    second: spacebuns_182
+  - first:
+      213: -3497579273049809306
+    second: spacebuns_183
+  - first:
+      213: 1312912282531539456
+    second: spacebuns_184
+  - first:
+      213: 8602939608999373899
+    second: spacebuns_185
+  - first:
+      213: -8365572470175537245
+    second: spacebuns_186
+  - first:
+      213: 2277704657132059589
+    second: spacebuns_187
+  - first:
+      213: 822432850563547819
+    second: spacebuns_188
+  - first:
+      213: 9143596609501665640
+    second: spacebuns_189
+  - first:
+      213: -8539526274615637914
+    second: spacebuns_190
+  - first:
+      213: 7672598008257043293
+    second: spacebuns_191
+  - first:
+      213: 1500940801598951630
+    second: spacebuns_192
+  - first:
+      213: -1412241329596571505
+    second: spacebuns_193
+  - first:
+      213: 9065007215396520240
+    second: spacebuns_194
+  - first:
+      213: 6495949861660547297
+    second: spacebuns_195
+  - first:
+      213: 8564463323321089908
+    second: spacebuns_196
+  - first:
+      213: -2576308172753150815
+    second: spacebuns_197
+  - first:
+      213: -5294928263715575778
+    second: spacebuns_198
+  - first:
+      213: -6289456573616156451
+    second: spacebuns_199
+  - first:
+      213: 8831495971222820857
+    second: spacebuns_200
+  - first:
+      213: 9139872668756102661
+    second: spacebuns_201
+  - first:
+      213: 5462862182410458910
+    second: spacebuns_202
+  - first:
+      213: 2513408337563961813
+    second: spacebuns_203
+  - first:
+      213: 423766915932187643
+    second: spacebuns_204
+  - first:
+      213: 7484404826023972859
+    second: spacebuns_205
+  - first:
+      213: -2867053790117882657
+    second: spacebuns_206
+  - first:
+      213: -1391027591180194439
+    second: spacebuns_207
+  - first:
+      213: -3169089209949325340
+    second: spacebuns_208
+  - first:
+      213: -5530917615041238253
+    second: spacebuns_209
+  - first:
+      213: 8383284117093226912
+    second: spacebuns_210
+  - first:
+      213: -8602464079390831815
+    second: spacebuns_211
+  - first:
+      213: 4568904838099790071
+    second: spacebuns_212
+  - first:
+      213: 2296375135207768480
+    second: spacebuns_213
+  - first:
+      213: -6232115375027276346
+    second: spacebuns_214
+  - first:
+      213: -2343248763864228972
+    second: spacebuns_215
+  - first:
+      213: -1958993969931238079
+    second: spacebuns_216
+  - first:
+      213: 6028817893751774291
+    second: spacebuns_217
+  - first:
+      213: -8354531790991925882
+    second: spacebuns_218
+  - first:
+      213: -196651399984138411
+    second: spacebuns_219
+  - first:
+      213: 6543606391245968048
+    second: spacebuns_220
+  - first:
+      213: 7755373716160714139
+    second: spacebuns_221
+  - first:
+      213: -2897405872413910850
+    second: spacebuns_222
+  - first:
+      213: 1282192844236883181
+    second: spacebuns_223
+  - first:
+      213: 5079683283230923629
+    second: spacebuns_224
+  - first:
+      213: -5995106962173753986
+    second: spacebuns_225
+  - first:
+      213: -6047128748087409867
+    second: spacebuns_226
+  - first:
+      213: -8703390124082187151
+    second: spacebuns_227
+  - first:
+      213: -8960341701222392005
+    second: spacebuns_228
+  - first:
+      213: -1102529234686929652
+    second: spacebuns_229
+  - first:
+      213: -6119665105537084818
+    second: spacebuns_230
+  - first:
+      213: -7962421959094779701
+    second: spacebuns_231
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spacebuns_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87ea6ee9a74a54902bbfb9b05c23ef18
+      internalID: 2051874157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52088cccb45d846798a3f3635b36c54e
+      internalID: -2052585574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 010c46a8627fa4b47bfd916b70422d13
+      internalID: 1096240818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ada9e657569d344ed8a5046a5ed2ea5d
+      internalID: -1449626197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e78e13856c2154641b495b19634a76ce
+      internalID: 1759662571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f235888f5c1984f33bd61a8d89ceefc5
+      internalID: 527058337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 324ce9c93f3854bbea8eb0521089236d
+      internalID: 674451971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a231c011c7b4f467986bd1ef23d15897
+      internalID: -54534735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f82b25234a69a42d98eeb143211d53d3
+      internalID: -1241512296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dec36f70c6a64752b3b9b387b70a2d5
+      internalID: 1833609760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8266bb1bef8e459d9ab396bc24ab56a
+      internalID: 1021010354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e33acb511aa44e05be3c70e1910cc53
+      internalID: -171955266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b96b19fa994f43a8a9353891d0f49e9
+      internalID: -379235290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67a22d3a55cb145939110a36011292f4
+      internalID: 70295196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77d127d64903343d09fe701370f4c333
+      internalID: 646527520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a8ccdde728874c6f81f41ea0edf6296
+      internalID: -862214882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 257d330f908254c99a1df95936cebcaf
+      internalID: -1721347467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5edd9912460141d48a4bc49bfa2f97d
+      internalID: -137413749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17086b7c5b1ff43358af3f656a801482
+      internalID: 1483090863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bf27f2c8dd784f399d745101f980f3d
+      internalID: 330045229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97f1ee57d081a428e8b32a940dcbb983
+      internalID: -561433954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f93bec87000824d3b8d10b2d407eaee0
+      internalID: -344917432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca46ba53380834549b5b69d43acaa832
+      internalID: 656282913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8590e68257c0348589428730137f125f
+      internalID: -956206004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec64d5705ec25446aa8bb77001489fa0
+      internalID: -45261783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 420f01ce62817486a99f003fac60209a
+      internalID: -924041382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21b4b5aaa2b4b499295aa313ecc9cc80
+      internalID: -1487156508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d933bd416f4f74a7ba7b59de0959419a
+      internalID: 622530776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dd92ed2a9c8e486789ee7933d9a4978
+      internalID: 197374424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23cc403293a7e41298166d795c80482d
+      internalID: 1176108867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 001d19be5d7a64421998536bb9a11933
+      internalID: 1463369819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6daa3bacc3094a6081c0b100e45a63b
+      internalID: 1760939856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63855609043474cb98439a506781b4ff
+      internalID: 1754903893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf6552d7a30484a29b9f90d31c252457
+      internalID: -1544136743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c65b31697276a4de5942bb74cd94f36b
+      internalID: 2141299678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0bcb1eb94fb44584bf4acb7a6090f8d
+      internalID: -1452088620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 310ddf6c7c92542beb7ed25c359ae239
+      internalID: -1066264923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f0390782630c4d8dbe49a4ea943bb96
+      internalID: -2145933480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2788722b46e524c629dde1c3fa9d225f
+      internalID: -745820453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3058e89334cc2451ebc3c3ce9a0e7af6
+      internalID: -686177397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbd0f2101b4d543a4a6c773b20b57619
+      internalID: 1990560808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5f0397f71cef4072be193240966d3ab
+      internalID: 901564034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 171761fa24ab74772a86c02aaee0612e
+      internalID: -2060373641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ac84d95d0cc944fd9e8ddd111d8a4fe
+      internalID: -1990133738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b9443b5be0244d4293b75b9a6756f2d
+      internalID: 1009722125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 494749c14ba6e4178b1b28b2ebe7c448
+      internalID: -1982715754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baf6b804814554b039610b781237d034
+      internalID: -730956071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d076b5db6c63a4fe58fe284cc2df8190
+      internalID: -2008830014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e06cf3e2386434759b054dcbe8225ab2
+      internalID: 834124646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5de8229df70c344669ec603ef67d04a3
+      internalID: -1780512337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53c9fc67d0bb24c4083128a010c54fb5
+      internalID: -1806770659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c991a250d08546df898e3c38c7d976c
+      internalID: -745010307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f12b8dbc7d234cf19114f5df71b8431
+      internalID: 1416001875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9e876b566c6e4508acd798642b48ecd
+      internalID: -827719475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc9e19649dded43999718f73b01fb452
+      internalID: -314672546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9e777187e6c9456585b493090b1ff20
+      internalID: -1298195100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce68fb32809ce4fd899fb9de8fd6574f
+      internalID: 410546740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spacebuns_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b4c7460a9e9b4f03b9580d01c7dfbab
+      internalID: -836049978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0ce41e78825ce4ae991bed58d76ea1ee
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spacebuns_block_0_0: 834124646
+      spacebuns_block_1_0: -1780512337
+      spacebuns_block_2_0: -1806770659
+      spacebuns_block_3_0: -745010307
+      spacebuns_die_0_0: 410546740
+      spacebuns_die_0_1: -836049978
+      spacebuns_hurt_0_0: 1416001875
+      spacebuns_hurt_1_0: -827719475
+      spacebuns_hurt_2_0: -314672546
+      spacebuns_hurt_3_0: -1298195100
+      spacebuns_sword_0_0: 1754903893
+      spacebuns_sword_0_1: -1544136743
+      spacebuns_sword_0_2: 2141299678
+      spacebuns_sword_0_3: -1452088620
+      spacebuns_sword_1_0: -1066264923
+      spacebuns_sword_1_1: -2145933480
+      spacebuns_sword_1_2: -745820453
+      spacebuns_sword_1_3: -686177397
+      spacebuns_sword_2_0: 1990560808
+      spacebuns_sword_2_1: 901564034
+      spacebuns_sword_2_2: -2060373641
+      spacebuns_sword_2_3: -1990133738
+      spacebuns_sword_3_0: 1009722125
+      spacebuns_sword_3_1: -1982715754
+      spacebuns_sword_3_2: -730956071
+      spacebuns_sword_3_3: -2008830014
+      spacebuns_walk_0_0: 2051874157
+      spacebuns_walk_0_1: -2052585574
+      spacebuns_walk_0_2: 1096240818
+      spacebuns_walk_0_3: -1449626197
+      spacebuns_walk_0_4: 1759662571
+      spacebuns_walk_0_5: 527058337
+      spacebuns_walk_0_6: 674451971
+      spacebuns_walk_0_7: -54534735
+      spacebuns_walk_1_0: -1241512296
+      spacebuns_walk_1_1: 1833609760
+      spacebuns_walk_1_2: 1021010354
+      spacebuns_walk_1_3: -171955266
+      spacebuns_walk_1_4: -379235290
+      spacebuns_walk_1_5: 70295196
+      spacebuns_walk_1_6: 646527520
+      spacebuns_walk_1_7: -862214882
+      spacebuns_walk_2_0: -1721347467
+      spacebuns_walk_2_1: -137413749
+      spacebuns_walk_2_2: 1483090863
+      spacebuns_walk_2_3: 330045229
+      spacebuns_walk_2_4: -561433954
+      spacebuns_walk_2_5: -344917432
+      spacebuns_walk_2_6: 656282913
+      spacebuns_walk_2_7: -956206004
+      spacebuns_walk_3_0: -45261783
+      spacebuns_walk_3_1: -924041382
+      spacebuns_walk_3_2: -1487156508
+      spacebuns_walk_3_3: 622530776
+      spacebuns_walk_3_4: 197374424
+      spacebuns_walk_3_5: 1176108867
+      spacebuns_walk_3_6: 1463369819
+      spacebuns_walk_3_7: 1760939856
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

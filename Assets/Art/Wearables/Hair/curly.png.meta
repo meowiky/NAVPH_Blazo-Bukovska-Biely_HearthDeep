@@ -1,0 +1,2126 @@
+fileFormatVersion: 2
+guid: 44a876f05705944a48d29cb55c8bc224
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6830848412651080740
+    second: curly_0
+  - first:
+      213: 6202910016314558567
+    second: curly_1
+  - first:
+      213: -5679912361777590722
+    second: curly_2
+  - first:
+      213: -1702136712732292319
+    second: curly_3
+  - first:
+      213: 9000304908861068590
+    second: curly_4
+  - first:
+      213: 3432670121169070263
+    second: curly_5
+  - first:
+      213: 2320777644109062808
+    second: curly_6
+  - first:
+      213: 4318857989842439752
+    second: curly_7
+  - first:
+      213: 344247187157948621
+    second: curly_8
+  - first:
+      213: 3585786956908348121
+    second: curly_9
+  - first:
+      213: -8545681646263110769
+    second: curly_10
+  - first:
+      213: 8379133826006259900
+    second: curly_11
+  - first:
+      213: -2294202562027570484
+    second: curly_12
+  - first:
+      213: -4909395129898965868
+    second: curly_13
+  - first:
+      213: -335690503900426615
+    second: curly_14
+  - first:
+      213: -3456858214084552365
+    second: curly_15
+  - first:
+      213: 8296186314137344313
+    second: curly_16
+  - first:
+      213: 5824531408292701852
+    second: curly_17
+  - first:
+      213: 8295443794041918453
+    second: curly_18
+  - first:
+      213: 923412960001216344
+    second: curly_19
+  - first:
+      213: -4546179034060454005
+    second: curly_20
+  - first:
+      213: -2555129116054450901
+    second: curly_21
+  - first:
+      213: -4298055566382349773
+    second: curly_22
+  - first:
+      213: 2923586221944938585
+    second: curly_23
+  - first:
+      213: 8004132689209914396
+    second: curly_24
+  - first:
+      213: -9109162039001237840
+    second: curly_25
+  - first:
+      213: -16028035600226239
+    second: curly_26
+  - first:
+      213: 4403519131013883767
+    second: curly_27
+  - first:
+      213: -7957927619335072373
+    second: curly_28
+  - first:
+      213: 2542195273482974573
+    second: curly_29
+  - first:
+      213: -3122675073299451306
+    second: curly_30
+  - first:
+      213: 6523609664529037319
+    second: curly_31
+  - first:
+      213: 2057799794775505095
+    second: curly_32
+  - first:
+      213: 7781304955017436136
+    second: curly_33
+  - first:
+      213: -5074924791282221419
+    second: curly_34
+  - first:
+      213: -4152346479282343422
+    second: curly_35
+  - first:
+      213: -3806817373882019486
+    second: curly_36
+  - first:
+      213: 2839105480827018324
+    second: curly_37
+  - first:
+      213: -1505315026985955525
+    second: curly_38
+  - first:
+      213: 1872823542045837065
+    second: curly_39
+  - first:
+      213: 6856074946071971390
+    second: curly_40
+  - first:
+      213: -5797568289660485155
+    second: curly_41
+  - first:
+      213: 4009138115062645875
+    second: curly_42
+  - first:
+      213: -3618639865225780098
+    second: curly_43
+  - first:
+      213: -4138183384189259694
+    second: curly_44
+  - first:
+      213: 2568924898337384893
+    second: curly_45
+  - first:
+      213: -6163736683825090495
+    second: curly_46
+  - first:
+      213: 3735468869470910608
+    second: curly_47
+  - first:
+      213: 6919498561735051445
+    second: curly_48
+  - first:
+      213: -7764652223261956854
+    second: curly_49
+  - first:
+      213: -2370926427640011400
+    second: curly_50
+  - first:
+      213: -6873580725070741035
+    second: curly_51
+  - first:
+      213: -5138035843149763276
+    second: curly_52
+  - first:
+      213: 7793957449330247477
+    second: curly_53
+  - first:
+      213: 5130922212453786471
+    second: curly_54
+  - first:
+      213: 1634830598042415876
+    second: curly_55
+  - first:
+      213: -3951778078331695344
+    second: curly_56
+  - first:
+      213: 4931657560734054495
+    second: curly_57
+  - first:
+      213: -1537988123445244958
+    second: curly_58
+  - first:
+      213: 95647402226982105
+    second: curly_59
+  - first:
+      213: -7762679797793912312
+    second: curly_60
+  - first:
+      213: -8862902539250572525
+    second: curly_61
+  - first:
+      213: -4639302065586692177
+    second: curly_62
+  - first:
+      213: -2315902065517476199
+    second: curly_63
+  - first:
+      213: 8672909831563218940
+    second: curly_64
+  - first:
+      213: 5719362933193207276
+    second: curly_65
+  - first:
+      213: -2864720185574069507
+    second: curly_66
+  - first:
+      213: -2414877645118800428
+    second: curly_67
+  - first:
+      213: -7641495826769389008
+    second: curly_68
+  - first:
+      213: -3756096926691341818
+    second: curly_69
+  - first:
+      213: -2526664414784359322
+    second: curly_70
+  - first:
+      213: 6290681472433372756
+    second: curly_71
+  - first:
+      213: -6820943154681165280
+    second: curly_72
+  - first:
+      213: 44879490232199964
+    second: curly_73
+  - first:
+      213: -1298542780965675076
+    second: curly_74
+  - first:
+      213: 1104412895505982545
+    second: curly_75
+  - first:
+      213: 4057834685409255373
+    second: curly_76
+  - first:
+      213: -4971298889586912868
+    second: curly_77
+  - first:
+      213: -8221354726423534096
+    second: curly_78
+  - first:
+      213: 2843615952524087442
+    second: curly_79
+  - first:
+      213: -1542175599667407639
+    second: curly_80
+  - first:
+      213: 5997743483093641647
+    second: curly_81
+  - first:
+      213: 1165062403497070933
+    second: curly_82
+  - first:
+      213: -180113268558696393
+    second: curly_83
+  - first:
+      213: -1111487048086335953
+    second: curly_84
+  - first:
+      213: 6414311537212643675
+    second: curly_85
+  - first:
+      213: -1080314587117868013
+    second: curly_86
+  - first:
+      213: -6796842500397256777
+    second: curly_87
+  - first:
+      213: 6323687701642261623
+    second: curly_88
+  - first:
+      213: 8730915996535232738
+    second: curly_89
+  - first:
+      213: -3373310647775987750
+    second: curly_90
+  - first:
+      213: -3978710346638607265
+    second: curly_91
+  - first:
+      213: -725672307357592297
+    second: curly_92
+  - first:
+      213: 1583130647690010826
+    second: curly_93
+  - first:
+      213: 5049441168031866657
+    second: curly_94
+  - first:
+      213: -1754254804993961302
+    second: curly_95
+  - first:
+      213: 7674947591166705971
+    second: curly_96
+  - first:
+      213: -6382716840334599796
+    second: curly_97
+  - first:
+      213: 7320088793387123982
+    second: curly_98
+  - first:
+      213: 5528680082832877669
+    second: curly_99
+  - first:
+      213: 578163945220787478
+    second: curly_100
+  - first:
+      213: -5690510224483011769
+    second: curly_101
+  - first:
+      213: 54911357317316659
+    second: curly_102
+  - first:
+      213: -8852797429509953182
+    second: curly_103
+  - first:
+      213: -2071513710111476361
+    second: curly_104
+  - first:
+      213: 585596682595350098
+    second: curly_105
+  - first:
+      213: -4923683698661235804
+    second: curly_106
+  - first:
+      213: 3049956456807746909
+    second: curly_107
+  - first:
+      213: -7512041426312000444
+    second: curly_108
+  - first:
+      213: 2629802111947566650
+    second: curly_109
+  - first:
+      213: -2081801970566984221
+    second: curly_110
+  - first:
+      213: 6863881065777842872
+    second: curly_111
+  - first:
+      213: -8366401930075774892
+    second: curly_112
+  - first:
+      213: -8749261586673969917
+    second: curly_113
+  - first:
+      213: 1849738020112491209
+    second: curly_114
+  - first:
+      213: 7477558901283409231
+    second: curly_115
+  - first:
+      213: -7038677465342836727
+    second: curly_116
+  - first:
+      213: 7490085560306319495
+    second: curly_117
+  - first:
+      213: -7933727006974871887
+    second: curly_118
+  - first:
+      213: -6558431527548881961
+    second: curly_119
+  - first:
+      213: 980054776048623565
+    second: curly_120
+  - first:
+      213: 3067674431149199352
+    second: curly_121
+  - first:
+      213: 4349956641145895732
+    second: curly_122
+  - first:
+      213: -7739727469718834730
+    second: curly_123
+  - first:
+      213: -6555994935681564156
+    second: curly_124
+  - first:
+      213: 2717869261575934030
+    second: curly_125
+  - first:
+      213: 7942805822027783350
+    second: curly_126
+  - first:
+      213: 5147570736166430082
+    second: curly_127
+  - first:
+      213: -5492068342539622952
+    second: curly_128
+  - first:
+      213: -2257857620657324706
+    second: curly_129
+  - first:
+      213: 5770262412924378821
+    second: curly_130
+  - first:
+      213: 2154399467567153401
+    second: curly_131
+  - first:
+      213: 8151653753196072247
+    second: curly_132
+  - first:
+      213: -954715916312484001
+    second: curly_133
+  - first:
+      213: 3754355133109707330
+    second: curly_134
+  - first:
+      213: 6333443764723371238
+    second: curly_135
+  - first:
+      213: -2724736566892512243
+    second: curly_136
+  - first:
+      213: -6333291171396252788
+    second: curly_137
+  - first:
+      213: 1606266420476983302
+    second: curly_138
+  - first:
+      213: -5478304351364241026
+    second: curly_139
+  - first:
+      213: 2173484499977873829
+    second: curly_140
+  - first:
+      213: -1874238354790834053
+    second: curly_141
+  - first:
+      213: 7007225331790796960
+    second: curly_142
+  - first:
+      213: 3339051115431224423
+    second: curly_143
+  - first:
+      213: -5279471791186730822
+    second: curly_144
+  - first:
+      213: 546099572715002685
+    second: curly_145
+  - first:
+      213: 2078931638368382431
+    second: curly_146
+  - first:
+      213: -6546144476594138762
+    second: curly_147
+  - first:
+      213: -6183773755575647423
+    second: curly_148
+  - first:
+      213: 7746123942442037958
+    second: curly_149
+  - first:
+      213: 8552062932448670385
+    second: curly_150
+  - first:
+      213: 5202124590331124974
+    second: curly_151
+  - first:
+      213: 8825220713316214870
+    second: curly_152
+  - first:
+      213: 7582393379736240695
+    second: curly_153
+  - first:
+      213: -220482179461747152
+    second: curly_154
+  - first:
+      213: -6590534220514061259
+    second: curly_155
+  - first:
+      213: 8893442408613348269
+    second: curly_156
+  - first:
+      213: 8586186370554367480
+    second: curly_157
+  - first:
+      213: 2607641370089910416
+    second: curly_158
+  - first:
+      213: 4543981442243630831
+    second: curly_159
+  - first:
+      213: 5385001852487176196
+    second: curly_160
+  - first:
+      213: 5164782757339618694
+    second: curly_161
+  - first:
+      213: 7233216290371951916
+    second: curly_162
+  - first:
+      213: -5920101798352317139
+    second: curly_163
+  - first:
+      213: -4132949480000595386
+    second: curly_164
+  - first:
+      213: -2244044983203850150
+    second: curly_165
+  - first:
+      213: -4380347725983895974
+    second: curly_166
+  - first:
+      213: 8403110172894967384
+    second: curly_167
+  - first:
+      213: 878968511052082281
+    second: curly_168
+  - first:
+      213: 1275644044769785385
+    second: curly_169
+  - first:
+      213: -7792199295892857876
+    second: curly_170
+  - first:
+      213: -6036411001629850868
+    second: curly_171
+  - first:
+      213: -6914126032764203631
+    second: curly_172
+  - first:
+      213: -8739789312198868654
+    second: curly_173
+  - first:
+      213: 6182725222098065184
+    second: curly_174
+  - first:
+      213: -3950436439999319563
+    second: curly_175
+  - first:
+      213: -2922800422388387303
+    second: curly_176
+  - first:
+      213: 2669901219207917644
+    second: curly_177
+  - first:
+      213: 5541806076028551407
+    second: curly_178
+  - first:
+      213: -6456544785153243027
+    second: curly_179
+  - first:
+      213: 7794204726198878297
+    second: curly_180
+  - first:
+      213: 9218205158933178780
+    second: curly_181
+  - first:
+      213: -944879309312591709
+    second: curly_182
+  - first:
+      213: 3522981242074478510
+    second: curly_183
+  - first:
+      213: -9086568568842420702
+    second: curly_184
+  - first:
+      213: 1683671667133932957
+    second: curly_185
+  - first:
+      213: 2966670029964677304
+    second: curly_186
+  - first:
+      213: -8619105460051732439
+    second: curly_187
+  - first:
+      213: 7610117177124004467
+    second: curly_188
+  - first:
+      213: 4155477582557785557
+    second: curly_189
+  - first:
+      213: 4328548121406132123
+    second: curly_190
+  - first:
+      213: 2803783903107763645
+    second: curly_191
+  - first:
+      213: -514181634040321236
+    second: curly_192
+  - first:
+      213: 8622380548358191687
+    second: curly_193
+  - first:
+      213: 2158182543326217258
+    second: curly_194
+  - first:
+      213: 3503882664187228498
+    second: curly_195
+  - first:
+      213: -3145550440384833733
+    second: curly_196
+  - first:
+      213: 7000884313323833603
+    second: curly_197
+  - first:
+      213: -1436283642316951904
+    second: curly_198
+  - first:
+      213: -3487370148490760952
+    second: curly_199
+  - first:
+      213: -4227486821724327136
+    second: curly_200
+  - first:
+      213: 4267490962298945243
+    second: curly_201
+  - first:
+      213: -2411275179534633695
+    second: curly_202
+  - first:
+      213: -8466076456531603586
+    second: curly_203
+  - first:
+      213: 2639753186214474511
+    second: curly_204
+  - first:
+      213: 7088568548243167728
+    second: curly_205
+  - first:
+      213: 7292921287163391223
+    second: curly_206
+  - first:
+      213: -8446732875272301435
+    second: curly_207
+  - first:
+      213: 6230572238599123499
+    second: curly_208
+  - first:
+      213: 5573235093636950669
+    second: curly_209
+  - first:
+      213: -4797584567771178612
+    second: curly_210
+  - first:
+      213: -3219089276736559493
+    second: curly_211
+  - first:
+      213: 6854306022593010440
+    second: curly_212
+  - first:
+      213: 2970440679965274274
+    second: curly_213
+  - first:
+      213: -8545876129195180355
+    second: curly_214
+  - first:
+      213: 7437968470611951334
+    second: curly_215
+  - first:
+      213: 1129492990425400956
+    second: curly_216
+  - first:
+      213: 6977184721334624075
+    second: curly_217
+  - first:
+      213: 5761540922127650170
+    second: curly_218
+  - first:
+      213: -337017126055661372
+    second: curly_219
+  - first:
+      213: -1013422766617303063
+    second: curly_220
+  - first:
+      213: 2404688905513266090
+    second: curly_221
+  - first:
+      213: 985162837675134076
+    second: curly_222
+  - first:
+      213: 7497790185170892982
+    second: curly_223
+  - first:
+      213: 7239766210315263153
+    second: curly_224
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: curly_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c02c284a97d554dc58048143fee7449a
+      internalID: 704078011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2c014423d805479d9aa13cfdc7f753a
+      internalID: -621381663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9068594812047459ebf16e8b113f31b7
+      internalID: -424417757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 721ff895db6ee435690340490b814a79
+      internalID: -154996472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db9982650c5014788a4823d399901d01
+      internalID: -1836033712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af3a0a54dcee64fe7a354f388a6c1c99
+      internalID: -1990584340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e84d763ff35a2474e96fea2f0fbf9f6f
+      internalID: 305104415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41b82d81a269a4c54ac071e36afdb160
+      internalID: 486552044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1088133311d2848479b66af8c0f49e1f
+      internalID: 223132595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2ceb1e7adca0402d9641e7f53de296c
+      internalID: -1516153032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ddc5fe28e8ff4fd0a643b9a6a3911ef
+      internalID: 1132443466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a1d66151d1b64fe9b6fa7d9a4761689
+      internalID: -2116435969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cd414aa2d65949b3b42599789fa84a3
+      internalID: 2136202992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35854d64574a84dd2ae8dee0fd42e138
+      internalID: -1765655353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dc52c9545b5b4528b29985362e533ca
+      internalID: 1903190522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2866c09129f164a00b31678ab00ae74f
+      internalID: 1841842675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6156bc1da8ae040efb3bc3e244ce0163
+      internalID: 1518337083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7827ef845a5a46a7b5698d34f97f40c
+      internalID: -409909071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c71420cc7f6f646bd91d254463f8734b
+      internalID: 763173836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 433b629aa2af34b83b7f017582346822
+      internalID: 1586023273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13e469add8e074473b2f9bee23a4549a
+      internalID: -1024224107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27e94f68876044961a53aa1cdfb632b9
+      internalID: -1478922798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2431a0a99ab74ab6922da351ca64141
+      internalID: -1579886128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 085cc0666c3bf4076bda1879f8fc6ea7
+      internalID: -571023273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d970675bb4a6344ba941e20b192d2ba9
+      internalID: -811852991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0955bc0a71e2473d8981f47f4a83789
+      internalID: 49874002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23ab6caa7b0e042a9a5a3a0678aece27
+      internalID: 198026487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95fd37b38b77844fba0d1af584166d1e
+      internalID: -684761534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d02785a9bbca747e686718d2357b7159
+      internalID: -2093758289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf01962ce65e4437a8864b3eb473b2a4
+      internalID: 124450235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8fc7ec5152514f9cac2a602de254b24
+      internalID: 224947308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecd54c58579dc4d8f90974098ec045ee
+      internalID: 64786224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4913df9a936a64067b654e76abfd4b15
+      internalID: 2145898348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b83e175d571b414d8f2e18661a2a4c1
+      internalID: 1220698570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67215cdd352a34255b82cb6a2127c3f3
+      internalID: -1532408098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67129281b5334415b9e43310e79c71ed
+      internalID: -2084584628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2cb3f9274737473da99ba2c1867f850
+      internalID: 2077724011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a452c57846e047f583e6ee29caffab7
+      internalID: 397797785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a12e27132d52e42ea935b419ea970b90
+      internalID: -1336964100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 783312e7a15bd428b9d234423f50dcc3
+      internalID: -1085640531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9143942fe470429e9af68b70898a62d
+      internalID: -1267280874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6b7b0a9cf3254a969c126c479b4f4c9
+      internalID: -850247737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53c734848e56d4877a1fe4cc50e5884d
+      internalID: -2026257217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 115c7cf871b904a1b9497f92f9b5242d
+      internalID: 1301701530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51424bdf3f34441d78db6950c21fca5d
+      internalID: 1788044789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ec90b1d07c7c4d08b60d1c55bd2aeeb
+      internalID: 568522430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33a6e68b4a28540f5a668ec0a76aeeb7
+      internalID: 575449584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbfa13f3c061c41c0b276aefba7c8a33
+      internalID: 1218071308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c6bae8fddac4464fb91e4c84e0181c9
+      internalID: 1546327065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 456eacbe2f31e451ea53abbd17f21029
+      internalID: 943721505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8682a0aa8e21a4a199323cd53571a6bb
+      internalID: 1039070646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa2d817b71fa14e4a8fd6283df1a9959
+      internalID: -1586183829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 056eefdd589654197a9b3ac7e319da65
+      internalID: 1384068096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 398c27d65c8f04cbaa7b9e8a112b6c7a
+      internalID: -1031693647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ac4abcd0e5524107b4ffd31f7edcf97
+      internalID: -167204623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d9f878693efc4693a9e34a1e5474c8f
+      internalID: -369022746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c08d6b990f6b4eef8b21504bc2ae6e8
+      internalID: -1897247431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curly_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85806732e20df481a9df077a155336b4
+      internalID: 1146360485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4ad335416ac1048868a24bf918b38665
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      curly_block_0_0: 1546327065
+      curly_block_1_0: 943721505
+      curly_block_2_0: 1039070646
+      curly_block_3_0: -1586183829
+      curly_die_0_0: -1897247431
+      curly_die_0_1: 1146360485
+      curly_hurt_0_0: 1384068096
+      curly_hurt_1_0: -1031693647
+      curly_hurt_2_0: -167204623
+      curly_hurt_3_0: -369022746
+      curly_sword_0_0: 2145898348
+      curly_sword_0_1: 1220698570
+      curly_sword_0_2: -1532408098
+      curly_sword_0_3: -2084584628
+      curly_sword_1_0: 2077724011
+      curly_sword_1_1: 397797785
+      curly_sword_1_2: -1336964100
+      curly_sword_1_3: -1085640531
+      curly_sword_2_0: -1267280874
+      curly_sword_2_1: -850247737
+      curly_sword_2_2: -2026257217
+      curly_sword_2_3: 1301701530
+      curly_sword_3_0: 1788044789
+      curly_sword_3_1: 568522430
+      curly_sword_3_2: 575449584
+      curly_sword_3_3: 1218071308
+      curly_walk_0_0: 704078011
+      curly_walk_0_1: -621381663
+      curly_walk_0_2: -424417757
+      curly_walk_0_3: -154996472
+      curly_walk_0_4: -1836033712
+      curly_walk_0_5: -1990584340
+      curly_walk_0_6: 305104415
+      curly_walk_0_7: 486552044
+      curly_walk_1_0: 223132595
+      curly_walk_1_1: -1516153032
+      curly_walk_1_2: 1132443466
+      curly_walk_1_3: -2116435969
+      curly_walk_1_4: 2136202992
+      curly_walk_1_5: -1765655353
+      curly_walk_1_6: 1903190522
+      curly_walk_1_7: 1841842675
+      curly_walk_2_0: 1518337083
+      curly_walk_2_1: -409909071
+      curly_walk_2_2: 763173836
+      curly_walk_2_3: 1586023273
+      curly_walk_2_4: -1024224107
+      curly_walk_2_5: -1478922798
+      curly_walk_2_6: -1579886128
+      curly_walk_2_7: -571023273
+      curly_walk_3_0: -811852991
+      curly_walk_3_1: 49874002
+      curly_walk_3_2: 198026487
+      curly_walk_3_3: -684761534
+      curly_walk_3_4: -2093758289
+      curly_walk_3_5: 124450235
+      curly_walk_3_6: 224947308
+      curly_walk_3_7: 64786224
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

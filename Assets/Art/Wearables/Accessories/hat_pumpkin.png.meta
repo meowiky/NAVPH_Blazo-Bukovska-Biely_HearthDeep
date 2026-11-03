@@ -1,0 +1,2129 @@
+fileFormatVersion: 2
+guid: df01388182c06409690b9195ca0ccd46
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 525891344375010001
+    second: hat_pumpkin_0
+  - first:
+      213: -4021623140183331111
+    second: hat_pumpkin_1
+  - first:
+      213: -5479905819807080297
+    second: hat_pumpkin_2
+  - first:
+      213: -6359693891639746188
+    second: hat_pumpkin_3
+  - first:
+      213: 6241709718414504557
+    second: hat_pumpkin_4
+  - first:
+      213: 4381728177490738671
+    second: hat_pumpkin_5
+  - first:
+      213: -846159923951439428
+    second: hat_pumpkin_6
+  - first:
+      213: -5316088320590759350
+    second: hat_pumpkin_7
+  - first:
+      213: -3861980713126291323
+    second: hat_pumpkin_8
+  - first:
+      213: 3968186514913428556
+    second: hat_pumpkin_9
+  - first:
+      213: 6669402333109632428
+    second: hat_pumpkin_10
+  - first:
+      213: -198822700201471322
+    second: hat_pumpkin_11
+  - first:
+      213: 6520653830753788769
+    second: hat_pumpkin_12
+  - first:
+      213: -8590776762618290614
+    second: hat_pumpkin_13
+  - first:
+      213: -5620880820939001079
+    second: hat_pumpkin_14
+  - first:
+      213: 1057167286996544301
+    second: hat_pumpkin_15
+  - first:
+      213: -4915142136774625866
+    second: hat_pumpkin_16
+  - first:
+      213: 8915710209407371147
+    second: hat_pumpkin_17
+  - first:
+      213: 1732465936068815965
+    second: hat_pumpkin_18
+  - first:
+      213: -1172797677492278122
+    second: hat_pumpkin_19
+  - first:
+      213: -518257643945862764
+    second: hat_pumpkin_20
+  - first:
+      213: -8241008603287258865
+    second: hat_pumpkin_21
+  - first:
+      213: 3358792008480663167
+    second: hat_pumpkin_22
+  - first:
+      213: 6148395851498610500
+    second: hat_pumpkin_23
+  - first:
+      213: -4042861886341505478
+    second: hat_pumpkin_24
+  - first:
+      213: 1004533332327746649
+    second: hat_pumpkin_25
+  - first:
+      213: 2782371903979720414
+    second: hat_pumpkin_26
+  - first:
+      213: 5366536417668635087
+    second: hat_pumpkin_27
+  - first:
+      213: -4300860665329001342
+    second: hat_pumpkin_28
+  - first:
+      213: -3852016235455115636
+    second: hat_pumpkin_29
+  - first:
+      213: -2611836085528642645
+    second: hat_pumpkin_30
+  - first:
+      213: -6279931830198982425
+    second: hat_pumpkin_31
+  - first:
+      213: 5582638158553602884
+    second: hat_pumpkin_32
+  - first:
+      213: -7167799545594082514
+    second: hat_pumpkin_33
+  - first:
+      213: 3081931653286684626
+    second: hat_pumpkin_34
+  - first:
+      213: -8626650029690198238
+    second: hat_pumpkin_35
+  - first:
+      213: 4625978483313603717
+    second: hat_pumpkin_36
+  - first:
+      213: 9177290015286859878
+    second: hat_pumpkin_37
+  - first:
+      213: -6185446071731074976
+    second: hat_pumpkin_38
+  - first:
+      213: -5971825888620608098
+    second: hat_pumpkin_39
+  - first:
+      213: 8539148214465279899
+    second: hat_pumpkin_40
+  - first:
+      213: 3673199255443484296
+    second: hat_pumpkin_41
+  - first:
+      213: 2435707816250117222
+    second: hat_pumpkin_42
+  - first:
+      213: 270729975105153801
+    second: hat_pumpkin_43
+  - first:
+      213: 8031359913465182838
+    second: hat_pumpkin_44
+  - first:
+      213: 8710864005470181852
+    second: hat_pumpkin_45
+  - first:
+      213: 8655441659923380089
+    second: hat_pumpkin_46
+  - first:
+      213: 6472966613506712669
+    second: hat_pumpkin_47
+  - first:
+      213: 1454561594339722946
+    second: hat_pumpkin_48
+  - first:
+      213: -31260558569432888
+    second: hat_pumpkin_49
+  - first:
+      213: 6760340969637311144
+    second: hat_pumpkin_50
+  - first:
+      213: 4899682735997829071
+    second: hat_pumpkin_51
+  - first:
+      213: -2428826406633163270
+    second: hat_pumpkin_52
+  - first:
+      213: 6190197392271240827
+    second: hat_pumpkin_53
+  - first:
+      213: -1177745473364630364
+    second: hat_pumpkin_54
+  - first:
+      213: 4069566121577313879
+    second: hat_pumpkin_55
+  - first:
+      213: 6074507960874714302
+    second: hat_pumpkin_56
+  - first:
+      213: -1763461651430895119
+    second: hat_pumpkin_57
+  - first:
+      213: 8916671901188147756
+    second: hat_pumpkin_58
+  - first:
+      213: 140184486392983402
+    second: hat_pumpkin_59
+  - first:
+      213: -3561942729111499511
+    second: hat_pumpkin_60
+  - first:
+      213: 5520827454517406119
+    second: hat_pumpkin_61
+  - first:
+      213: 4503642685668966288
+    second: hat_pumpkin_62
+  - first:
+      213: -2970165880580486133
+    second: hat_pumpkin_63
+  - first:
+      213: -2709826598364142319
+    second: hat_pumpkin_64
+  - first:
+      213: 2989230641058751972
+    second: hat_pumpkin_65
+  - first:
+      213: -95015338847348878
+    second: hat_pumpkin_66
+  - first:
+      213: 2913533755854809152
+    second: hat_pumpkin_67
+  - first:
+      213: 6839587020965103039
+    second: hat_pumpkin_68
+  - first:
+      213: 1678083915600258867
+    second: hat_pumpkin_69
+  - first:
+      213: -8602985679215366568
+    second: hat_pumpkin_70
+  - first:
+      213: 1095264393969002034
+    second: hat_pumpkin_71
+  - first:
+      213: 137031652273520473
+    second: hat_pumpkin_72
+  - first:
+      213: -5165180381397196750
+    second: hat_pumpkin_73
+  - first:
+      213: 5335732333482674027
+    second: hat_pumpkin_74
+  - first:
+      213: 4716633332681488190
+    second: hat_pumpkin_75
+  - first:
+      213: 7494415934728192509
+    second: hat_pumpkin_76
+  - first:
+      213: -3964499826064200577
+    second: hat_pumpkin_77
+  - first:
+      213: -3419923267603446871
+    second: hat_pumpkin_78
+  - first:
+      213: 293119240171898581
+    second: hat_pumpkin_79
+  - first:
+      213: 3000818054888395522
+    second: hat_pumpkin_80
+  - first:
+      213: -7736004664139375088
+    second: hat_pumpkin_81
+  - first:
+      213: 8458997953636991541
+    second: hat_pumpkin_82
+  - first:
+      213: 7999488712101461044
+    second: hat_pumpkin_83
+  - first:
+      213: -6396921362740129552
+    second: hat_pumpkin_84
+  - first:
+      213: 7756469323547430017
+    second: hat_pumpkin_85
+  - first:
+      213: -1134867844096930340
+    second: hat_pumpkin_86
+  - first:
+      213: -5515398811741647118
+    second: hat_pumpkin_87
+  - first:
+      213: 3427302837413325744
+    second: hat_pumpkin_88
+  - first:
+      213: -3197716970325801784
+    second: hat_pumpkin_89
+  - first:
+      213: -3378208359782639476
+    second: hat_pumpkin_90
+  - first:
+      213: 6680859519719787124
+    second: hat_pumpkin_91
+  - first:
+      213: -1505763058443591631
+    second: hat_pumpkin_92
+  - first:
+      213: 3827452663341049426
+    second: hat_pumpkin_93
+  - first:
+      213: -5421035513390490840
+    second: hat_pumpkin_94
+  - first:
+      213: -6434945559303822424
+    second: hat_pumpkin_95
+  - first:
+      213: 1306910431466584250
+    second: hat_pumpkin_96
+  - first:
+      213: -2844280117591809778
+    second: hat_pumpkin_97
+  - first:
+      213: 6405848845815371876
+    second: hat_pumpkin_98
+  - first:
+      213: -8352820353718622901
+    second: hat_pumpkin_99
+  - first:
+      213: -4507783581475523461
+    second: hat_pumpkin_100
+  - first:
+      213: 6406453150746225289
+    second: hat_pumpkin_101
+  - first:
+      213: -5732872712746035894
+    second: hat_pumpkin_102
+  - first:
+      213: 2401965105415052482
+    second: hat_pumpkin_103
+  - first:
+      213: 5781290794349636522
+    second: hat_pumpkin_104
+  - first:
+      213: 2515947818323416363
+    second: hat_pumpkin_105
+  - first:
+      213: -1230522242008477436
+    second: hat_pumpkin_106
+  - first:
+      213: -3906749685111945162
+    second: hat_pumpkin_107
+  - first:
+      213: -211293785347547846
+    second: hat_pumpkin_108
+  - first:
+      213: -4522486120497340693
+    second: hat_pumpkin_109
+  - first:
+      213: -5776109639219395259
+    second: hat_pumpkin_110
+  - first:
+      213: 405809898143485119
+    second: hat_pumpkin_111
+  - first:
+      213: 4797205477700094164
+    second: hat_pumpkin_112
+  - first:
+      213: 4726631393889508439
+    second: hat_pumpkin_113
+  - first:
+      213: 2758876571332167809
+    second: hat_pumpkin_114
+  - first:
+      213: 8864711945453622851
+    second: hat_pumpkin_115
+  - first:
+      213: 769943722729677516
+    second: hat_pumpkin_116
+  - first:
+      213: 8924953854904102605
+    second: hat_pumpkin_117
+  - first:
+      213: -2890174101716834218
+    second: hat_pumpkin_118
+  - first:
+      213: 2242408736653753076
+    second: hat_pumpkin_119
+  - first:
+      213: 2608098854210692165
+    second: hat_pumpkin_120
+  - first:
+      213: 5461222223114581373
+    second: hat_pumpkin_121
+  - first:
+      213: -1342614352245203175
+    second: hat_pumpkin_122
+  - first:
+      213: 4711633770647677758
+    second: hat_pumpkin_123
+  - first:
+      213: -3950352773765804791
+    second: hat_pumpkin_124
+  - first:
+      213: 6401902103120379523
+    second: hat_pumpkin_125
+  - first:
+      213: 9039213876604200447
+    second: hat_pumpkin_126
+  - first:
+      213: -5227146456303069252
+    second: hat_pumpkin_127
+  - first:
+      213: 1745340923332143432
+    second: hat_pumpkin_128
+  - first:
+      213: -4994617684319230478
+    second: hat_pumpkin_129
+  - first:
+      213: -7677808590760148430
+    second: hat_pumpkin_130
+  - first:
+      213: -5562682687930319601
+    second: hat_pumpkin_131
+  - first:
+      213: 4177951703601960757
+    second: hat_pumpkin_132
+  - first:
+      213: -840268853734971066
+    second: hat_pumpkin_133
+  - first:
+      213: 6438245113022578276
+    second: hat_pumpkin_134
+  - first:
+      213: 7313312298455303799
+    second: hat_pumpkin_135
+  - first:
+      213: -2609756913324906566
+    second: hat_pumpkin_136
+  - first:
+      213: 9090462542321697986
+    second: hat_pumpkin_137
+  - first:
+      213: -8204843643560447366
+    second: hat_pumpkin_138
+  - first:
+      213: 4425541651817828023
+    second: hat_pumpkin_139
+  - first:
+      213: 5885297001985713552
+    second: hat_pumpkin_140
+  - first:
+      213: 446452298114767709
+    second: hat_pumpkin_141
+  - first:
+      213: 8021868074896874037
+    second: hat_pumpkin_142
+  - first:
+      213: 6495559282390166572
+    second: hat_pumpkin_143
+  - first:
+      213: 1781136176076001254
+    second: hat_pumpkin_144
+  - first:
+      213: -5914688151400058484
+    second: hat_pumpkin_145
+  - first:
+      213: 534334338662274492
+    second: hat_pumpkin_146
+  - first:
+      213: 1744321060983721901
+    second: hat_pumpkin_147
+  - first:
+      213: 7060445641953791926
+    second: hat_pumpkin_148
+  - first:
+      213: -8242903547112682346
+    second: hat_pumpkin_149
+  - first:
+      213: -1981726589623275775
+    second: hat_pumpkin_150
+  - first:
+      213: 3828776198515411352
+    second: hat_pumpkin_151
+  - first:
+      213: 1991739878854385194
+    second: hat_pumpkin_152
+  - first:
+      213: -6290715175074417839
+    second: hat_pumpkin_153
+  - first:
+      213: -3328142303268826600
+    second: hat_pumpkin_154
+  - first:
+      213: 1411085723017072422
+    second: hat_pumpkin_155
+  - first:
+      213: -1329129899824299581
+    second: hat_pumpkin_156
+  - first:
+      213: 9142292925549139110
+    second: hat_pumpkin_157
+  - first:
+      213: 33135069318944955
+    second: hat_pumpkin_158
+  - first:
+      213: -5592440935726485345
+    second: hat_pumpkin_159
+  - first:
+      213: -6958836334707004110
+    second: hat_pumpkin_160
+  - first:
+      213: -4767024714584369193
+    second: hat_pumpkin_161
+  - first:
+      213: 2337697650195350383
+    second: hat_pumpkin_162
+  - first:
+      213: -2031917983083585629
+    second: hat_pumpkin_163
+  - first:
+      213: -4145764143610422054
+    second: hat_pumpkin_164
+  - first:
+      213: -5976789106912321263
+    second: hat_pumpkin_165
+  - first:
+      213: -7751819568274645031
+    second: hat_pumpkin_166
+  - first:
+      213: -1833022494701146764
+    second: hat_pumpkin_167
+  - first:
+      213: 2340594101916508849
+    second: hat_pumpkin_168
+  - first:
+      213: 1518653667342188902
+    second: hat_pumpkin_169
+  - first:
+      213: -4348827540066404434
+    second: hat_pumpkin_170
+  - first:
+      213: 777409622814502397
+    second: hat_pumpkin_171
+  - first:
+      213: -5978381848369783414
+    second: hat_pumpkin_172
+  - first:
+      213: 7941006142781191252
+    second: hat_pumpkin_173
+  - first:
+      213: 2706471485830345555
+    second: hat_pumpkin_174
+  - first:
+      213: -8206775922589352209
+    second: hat_pumpkin_175
+  - first:
+      213: 6200668193849626437
+    second: hat_pumpkin_176
+  - first:
+      213: -819400522973421774
+    second: hat_pumpkin_177
+  - first:
+      213: 3435977614433035953
+    second: hat_pumpkin_178
+  - first:
+      213: 5269275340368374546
+    second: hat_pumpkin_179
+  - first:
+      213: -6344210380552391718
+    second: hat_pumpkin_180
+  - first:
+      213: 7787716179563115265
+    second: hat_pumpkin_181
+  - first:
+      213: 736746886207688575
+    second: hat_pumpkin_182
+  - first:
+      213: -6469148438222245107
+    second: hat_pumpkin_183
+  - first:
+      213: -1887819866790877012
+    second: hat_pumpkin_184
+  - first:
+      213: -2028438549670043682
+    second: hat_pumpkin_185
+  - first:
+      213: 1445722543611129284
+    second: hat_pumpkin_186
+  - first:
+      213: -8422252529898620588
+    second: hat_pumpkin_187
+  - first:
+      213: -9044090365122166172
+    second: hat_pumpkin_188
+  - first:
+      213: 8519921058209329122
+    second: hat_pumpkin_189
+  - first:
+      213: 2245601504281922474
+    second: hat_pumpkin_190
+  - first:
+      213: -616283346346388392
+    second: hat_pumpkin_191
+  - first:
+      213: 4374318251129544621
+    second: hat_pumpkin_192
+  - first:
+      213: -4859361498057102139
+    second: hat_pumpkin_193
+  - first:
+      213: 4250578189346224510
+    second: hat_pumpkin_194
+  - first:
+      213: -546694263499240630
+    second: hat_pumpkin_195
+  - first:
+      213: -4798102141093657828
+    second: hat_pumpkin_196
+  - first:
+      213: 4208929463451190806
+    second: hat_pumpkin_197
+  - first:
+      213: -7227912905532826180
+    second: hat_pumpkin_198
+  - first:
+      213: -7560774150150546204
+    second: hat_pumpkin_199
+  - first:
+      213: -358588113013247799
+    second: hat_pumpkin_200
+  - first:
+      213: -3520653321696794902
+    second: hat_pumpkin_201
+  - first:
+      213: 359461914742611352
+    second: hat_pumpkin_202
+  - first:
+      213: 3013419488719649376
+    second: hat_pumpkin_203
+  - first:
+      213: -1242697698863104033
+    second: hat_pumpkin_204
+  - first:
+      213: 6983665488972319094
+    second: hat_pumpkin_205
+  - first:
+      213: 8743330345709879863
+    second: hat_pumpkin_206
+  - first:
+      213: -4844698298398655606
+    second: hat_pumpkin_207
+  - first:
+      213: -3854629633899837918
+    second: hat_pumpkin_208
+  - first:
+      213: 69698920230773940
+    second: hat_pumpkin_209
+  - first:
+      213: -3537070442934445043
+    second: hat_pumpkin_210
+  - first:
+      213: 2499333744473003634
+    second: hat_pumpkin_211
+  - first:
+      213: 1729540691517621002
+    second: hat_pumpkin_212
+  - first:
+      213: 3049409758363927395
+    second: hat_pumpkin_213
+  - first:
+      213: -3189912858770395064
+    second: hat_pumpkin_214
+  - first:
+      213: -3503495787219057626
+    second: hat_pumpkin_215
+  - first:
+      213: 5559344652045734701
+    second: hat_pumpkin_216
+  - first:
+      213: -7258702907202112328
+    second: hat_pumpkin_217
+  - first:
+      213: -4944728231405589197
+    second: hat_pumpkin_218
+  - first:
+      213: -1499415754192110862
+    second: hat_pumpkin_219
+  - first:
+      213: 7995066660628550356
+    second: hat_pumpkin_220
+  - first:
+      213: -1705451408774305707
+    second: hat_pumpkin_221
+  - first:
+      213: 3446654281355776984
+    second: hat_pumpkin_222
+  - first:
+      213: -5131380828585857873
+    second: hat_pumpkin_223
+  - first:
+      213: -1276200189932220875
+    second: hat_pumpkin_224
+  - first:
+      213: 4424153993943213428
+    second: hat_pumpkin_225
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f60be13648dac423caaab08a92dc46c4
+      internalID: -226452798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 438c6e783cfa64eb68823a8e27e3f054
+      internalID: 32188139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 310ce7ac7b83f41e7b47a4c6d7e29ae7
+      internalID: 1382019318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90b2be86bf70d4d78a13613fefba6bfd
+      internalID: 1550263416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb3ba7e37426e4f368c044b400b9a051
+      internalID: -1031213830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aac7e9498f7a46b4bfba506d81aef70
+      internalID: 218690468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e059415d7536042b894b78d18f319924
+      internalID: 1347361161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 135f0a1b23a034fd0975eed3eca0569a
+      internalID: -874553031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 084436ee0ceeb4408927512daf9bc189
+      internalID: 810001922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9a09b41828a44c1e98490d0f5bc49a3
+      internalID: -967660681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54a5f800fcbd7491fba684f28c7b3fe1
+      internalID: -1796741763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fff796ccc24884f8fb803e762c010178
+      internalID: -1662990786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29bb73a25176d4ab99908332b862641a
+      internalID: -220256791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 221454a9eabbf46d18903844e737e003
+      internalID: -207293121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07122a20fa6dd48e3bbbf1b7f99ff546
+      internalID: -1369605441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b40823e3242843e5838ea4c4807c147
+      internalID: -1896771317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 689b98d9d297a411c865bb3bd63f83bc
+      internalID: -1200743966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8258b739988dc45fbbe4f0a04170c1ba
+      internalID: -231554006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 856f74d9cb5f84d42ac0954752a1bbaf
+      internalID: -1824711301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29822b83fc1a74939bbb35facd152baa
+      internalID: -1571215196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66e7aeed428124415974608425a396bd
+      internalID: 2049644025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f74b4feedc6343d180a1919351f76f9
+      internalID: 856259357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9aa9c2687e3f6447ab31883ad0c0dbf6
+      internalID: -1553356483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3060a0d6baf4044e595220d138562ba5
+      internalID: 866059894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbe711c3c860f4ccc90a3e7cda38ca91
+      internalID: -941175198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6361010fac93242aa99dc766420d74a8
+      internalID: -1217295038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44b9dfa2865e24fa8a02085a7099bd32
+      internalID: -1982436621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94b1fd540f43847c9af9b9c93994938b
+      internalID: -1157031525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6839adf35e1bb47e9bba3c9014d6c2c0
+      internalID: -1230750369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a38d63791d7f45d3b7a23144b931be9
+      internalID: -1301102335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11599ebd110984e0e8363118306c35be
+      internalID: -1763251159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cb233d427d4c4ec9a8b8b3e6d46b593
+      internalID: 989913595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 608fb078ff64c43bab58b1ee7b5b52bc
+      internalID: 1638787372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67afe1438753a497ab2538f1be5f35ba
+      internalID: -1109020657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bd1de46df7094359bee7264b4011944
+      internalID: -319446245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79856c0afb194464ba54f55c814d8af7
+      internalID: -1618101765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f7972060d6b94116bd0f43d37bf541a
+      internalID: -1041736404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f11fddd2c80145aa8ec52aad4b183b6
+      internalID: 2001594600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e83db6d4e1484965b861a2f44f68d13
+      internalID: 1727655428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa8ff915a177e4ba6b95c9406768cf78
+      internalID: 682459393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6165cde7988f4ce9a4a883713c60d53
+      internalID: 641045311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 209040bd08340490488aa6367ae57ed1
+      internalID: -150218503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e299ea78c1cea4eb4b96432598e80576
+      internalID: 768785271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7dae402faa164fa590a0f33dd4ec9b9
+      internalID: -1480323876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81bffd7fdcfbe4f678d79e096e1e20c6
+      internalID: -1150250984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb268fa110c074aca8aa3b65fb27593d
+      internalID: -117383688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75fab39319cf842aa82714be2af20f8b
+      internalID: -16513286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a201be09cd6924573825ade487f31884
+      internalID: -1525553703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f04d5d7b7e8b461fb7b443202bbf283
+      internalID: 787262307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f30d259e33984c9fbd881ea68003580
+      internalID: -1386114498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92467fa1776a04f2f9f1b7eae0ee7765
+      internalID: -1594188497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6e9d2b5e2cd042428e81aa026b68530
+      internalID: -1938966963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cab0960518af24ee08685c882c2433f4
+      internalID: 1613197063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a9232cbc08bc4cd7a3ed8a30c1f30d4
+      internalID: 2078206995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f824c69c488445e2ba6663617d87c1e
+      internalID: 1511214851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54c1d503ed94c484bb841047ed7fa555
+      internalID: -1597129834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a61244bda8af4b328de18dc88cc2acc
+      internalID: 1389544210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hat_pumpkin_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea89d399ce89b4f67bd9f73337671df1
+      internalID: -663889806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dec1f77b7004445afa500611f2070337
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hat_pumpkin_block_0_0: 787262307
+      hat_pumpkin_block_1_0: -1386114498
+      hat_pumpkin_block_2_0: -1594188497
+      hat_pumpkin_block_3_0: -1938966963
+      hat_pumpkin_die_0_0: 1389544210
+      hat_pumpkin_die_0_1: -663889806
+      hat_pumpkin_hurt_0_0: 1613197063
+      hat_pumpkin_hurt_1_0: 2078206995
+      hat_pumpkin_hurt_2_0: 1511214851
+      hat_pumpkin_hurt_3_0: -1597129834
+      hat_pumpkin_sword_0_0: 1638787372
+      hat_pumpkin_sword_0_1: -1109020657
+      hat_pumpkin_sword_0_2: -319446245
+      hat_pumpkin_sword_0_3: -1618101765
+      hat_pumpkin_sword_1_0: -1041736404
+      hat_pumpkin_sword_1_1: 2001594600
+      hat_pumpkin_sword_1_2: 1727655428
+      hat_pumpkin_sword_1_3: 682459393
+      hat_pumpkin_sword_2_0: 641045311
+      hat_pumpkin_sword_2_1: -150218503
+      hat_pumpkin_sword_2_2: 768785271
+      hat_pumpkin_sword_2_3: -1480323876
+      hat_pumpkin_sword_3_0: -1150250984
+      hat_pumpkin_sword_3_1: -117383688
+      hat_pumpkin_sword_3_2: -16513286
+      hat_pumpkin_sword_3_3: -1525553703
+      hat_pumpkin_walk_0_0: -226452798
+      hat_pumpkin_walk_0_1: 32188139
+      hat_pumpkin_walk_0_2: 1382019318
+      hat_pumpkin_walk_0_3: 1550263416
+      hat_pumpkin_walk_0_4: -1031213830
+      hat_pumpkin_walk_0_5: 218690468
+      hat_pumpkin_walk_0_6: 1347361161
+      hat_pumpkin_walk_0_7: -874553031
+      hat_pumpkin_walk_1_0: 810001922
+      hat_pumpkin_walk_1_1: -967660681
+      hat_pumpkin_walk_1_2: -1796741763
+      hat_pumpkin_walk_1_3: -1662990786
+      hat_pumpkin_walk_1_4: -220256791
+      hat_pumpkin_walk_1_5: -207293121
+      hat_pumpkin_walk_1_6: -1369605441
+      hat_pumpkin_walk_1_7: -1896771317
+      hat_pumpkin_walk_2_0: -1200743966
+      hat_pumpkin_walk_2_1: -231554006
+      hat_pumpkin_walk_2_2: -1824711301
+      hat_pumpkin_walk_2_3: -1571215196
+      hat_pumpkin_walk_2_4: 2049644025
+      hat_pumpkin_walk_2_5: 856259357
+      hat_pumpkin_walk_2_6: -1553356483
+      hat_pumpkin_walk_2_7: 866059894
+      hat_pumpkin_walk_3_0: -941175198
+      hat_pumpkin_walk_3_1: -1217295038
+      hat_pumpkin_walk_3_2: -1982436621
+      hat_pumpkin_walk_3_3: -1157031525
+      hat_pumpkin_walk_3_4: -1230750369
+      hat_pumpkin_walk_3_5: -1301102335
+      hat_pumpkin_walk_3_6: -1763251159
+      hat_pumpkin_walk_3_7: 989913595
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

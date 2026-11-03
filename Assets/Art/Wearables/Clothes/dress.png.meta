@@ -1,0 +1,2048 @@
+fileFormatVersion: 2
+guid: 8798435be23334c0da890e3177f99c7d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2098421156525548981
+    second: dress_0
+  - first:
+      213: -231637177984180198
+    second: dress_1
+  - first:
+      213: -2858309485164232941
+    second: dress_2
+  - first:
+      213: -2294918339363042171
+    second: dress_3
+  - first:
+      213: 5626268728016987430
+    second: dress_4
+  - first:
+      213: 3497698671978223308
+    second: dress_5
+  - first:
+      213: 7744874186184665763
+    second: dress_6
+  - first:
+      213: 6536390566302206601
+    second: dress_7
+  - first:
+      213: -6525449837843712787
+    second: dress_8
+  - first:
+      213: -7876304457786723232
+    second: dress_9
+  - first:
+      213: -68582320894757652
+    second: dress_10
+  - first:
+      213: -4690912905511883991
+    second: dress_11
+  - first:
+      213: 1052755549317767612
+    second: dress_12
+  - first:
+      213: -4051753279161777283
+    second: dress_13
+  - first:
+      213: -1658970581164494386
+    second: dress_14
+  - first:
+      213: -3540838844290507229
+    second: dress_15
+  - first:
+      213: -5665968636274007365
+    second: dress_16
+  - first:
+      213: -3123145351741955312
+    second: dress_17
+  - first:
+      213: 62907728065577054
+    second: dress_18
+  - first:
+      213: -5420777301762633689
+    second: dress_19
+  - first:
+      213: -6463615358413614964
+    second: dress_20
+  - first:
+      213: -8042419697056326440
+    second: dress_21
+  - first:
+      213: 1585147000037465487
+    second: dress_22
+  - first:
+      213: 8087742933480679046
+    second: dress_23
+  - first:
+      213: -5102733202905056805
+    second: dress_24
+  - first:
+      213: 8324824833728797521
+    second: dress_25
+  - first:
+      213: -2005998765353047675
+    second: dress_26
+  - first:
+      213: 1463697367412665264
+    second: dress_27
+  - first:
+      213: -1173557138142503602
+    second: dress_28
+  - first:
+      213: -1229526403909352215
+    second: dress_29
+  - first:
+      213: 5573617229376834893
+    second: dress_30
+  - first:
+      213: -4098811586612095432
+    second: dress_31
+  - first:
+      213: 240799036261638398
+    second: dress_32
+  - first:
+      213: 3928591323125463884
+    second: dress_33
+  - first:
+      213: -2574465448642996257
+    second: dress_34
+  - first:
+      213: -6022612243880256879
+    second: dress_35
+  - first:
+      213: 3459205044906058213
+    second: dress_36
+  - first:
+      213: -4959858641495815200
+    second: dress_37
+  - first:
+      213: -3828006688437421793
+    second: dress_38
+  - first:
+      213: 4583144051608037521
+    second: dress_39
+  - first:
+      213: 113413766756740680
+    second: dress_40
+  - first:
+      213: -1798114193007383922
+    second: dress_41
+  - first:
+      213: -562834643218951941
+    second: dress_42
+  - first:
+      213: -6486680047596674722
+    second: dress_43
+  - first:
+      213: -8277555852261279752
+    second: dress_44
+  - first:
+      213: 7534950930159947055
+    second: dress_45
+  - first:
+      213: 588352428910706825
+    second: dress_46
+  - first:
+      213: -1698215707151308616
+    second: dress_47
+  - first:
+      213: 294022021817706336
+    second: dress_48
+  - first:
+      213: 3578417884630584042
+    second: dress_49
+  - first:
+      213: 4819800954233832502
+    second: dress_50
+  - first:
+      213: 9136623403610664878
+    second: dress_51
+  - first:
+      213: -5793498908836262672
+    second: dress_52
+  - first:
+      213: -1320551504619002641
+    second: dress_53
+  - first:
+      213: 4004945576574275903
+    second: dress_54
+  - first:
+      213: -879947561973988047
+    second: dress_55
+  - first:
+      213: 7892721097182577774
+    second: dress_56
+  - first:
+      213: -8148738853175484826
+    second: dress_57
+  - first:
+      213: 8473561847974828103
+    second: dress_58
+  - first:
+      213: -15953892138710181
+    second: dress_59
+  - first:
+      213: -7482858803870735528
+    second: dress_60
+  - first:
+      213: -8574242046383451858
+    second: dress_61
+  - first:
+      213: -4543265672136706940
+    second: dress_62
+  - first:
+      213: -8376713500922738138
+    second: dress_63
+  - first:
+      213: 2370668217848445417
+    second: dress_64
+  - first:
+      213: -7983435704665465084
+    second: dress_65
+  - first:
+      213: 998642231509927662
+    second: dress_66
+  - first:
+      213: -1889005836470178693
+    second: dress_67
+  - first:
+      213: -8468848095678492117
+    second: dress_68
+  - first:
+      213: 7995664863275140372
+    second: dress_69
+  - first:
+      213: 6757073896886163406
+    second: dress_70
+  - first:
+      213: -4908698372369592038
+    second: dress_71
+  - first:
+      213: 3384108535211023032
+    second: dress_72
+  - first:
+      213: 918796467869932560
+    second: dress_73
+  - first:
+      213: -4304502365632226110
+    second: dress_74
+  - first:
+      213: 7169656507393264101
+    second: dress_75
+  - first:
+      213: -4025407567079598985
+    second: dress_76
+  - first:
+      213: 8002232747470560155
+    second: dress_77
+  - first:
+      213: 47413562665452015
+    second: dress_78
+  - first:
+      213: 6810885309103429491
+    second: dress_79
+  - first:
+      213: 3885669632958308760
+    second: dress_80
+  - first:
+      213: 3142897970469356482
+    second: dress_81
+  - first:
+      213: -4299220878368805133
+    second: dress_82
+  - first:
+      213: -8884862562082489437
+    second: dress_83
+  - first:
+      213: 9081952772775760554
+    second: dress_84
+  - first:
+      213: 1622314935749312110
+    second: dress_85
+  - first:
+      213: 5831283719967292173
+    second: dress_86
+  - first:
+      213: 7680984510320164061
+    second: dress_87
+  - first:
+      213: 1782060788557119164
+    second: dress_88
+  - first:
+      213: -6989000898491024392
+    second: dress_89
+  - first:
+      213: 5429432914517080673
+    second: dress_90
+  - first:
+      213: 6860333427747380078
+    second: dress_91
+  - first:
+      213: -151452229261226424
+    second: dress_92
+  - first:
+      213: -5881934217437560516
+    second: dress_93
+  - first:
+      213: -4241791477081810483
+    second: dress_94
+  - first:
+      213: -5261109129061639042
+    second: dress_95
+  - first:
+      213: -5551785639865490272
+    second: dress_96
+  - first:
+      213: -6257539927985050876
+    second: dress_97
+  - first:
+      213: 3283636835942510322
+    second: dress_98
+  - first:
+      213: 3160703318971405652
+    second: dress_99
+  - first:
+      213: 5018259522109329284
+    second: dress_100
+  - first:
+      213: -8552520598696384931
+    second: dress_101
+  - first:
+      213: -7831598031752648782
+    second: dress_102
+  - first:
+      213: 7725165398592799416
+    second: dress_103
+  - first:
+      213: 9115538713951888247
+    second: dress_104
+  - first:
+      213: -6103605807584728656
+    second: dress_105
+  - first:
+      213: 2014851774921576658
+    second: dress_106
+  - first:
+      213: 4116253456417751308
+    second: dress_107
+  - first:
+      213: -3357621411200918194
+    second: dress_108
+  - first:
+      213: -8778513402773517080
+    second: dress_109
+  - first:
+      213: 9202638554853497870
+    second: dress_110
+  - first:
+      213: -8223781845592418249
+    second: dress_111
+  - first:
+      213: -6726349145905036276
+    second: dress_112
+  - first:
+      213: 1329321837093847837
+    second: dress_113
+  - first:
+      213: -2360907507403468582
+    second: dress_114
+  - first:
+      213: -3910271365768720647
+    second: dress_115
+  - first:
+      213: -5079365197070406536
+    second: dress_116
+  - first:
+      213: -6546676973414864730
+    second: dress_117
+  - first:
+      213: 4475384813654450869
+    second: dress_118
+  - first:
+      213: 8391708437666030041
+    second: dress_119
+  - first:
+      213: 4312036136428668852
+    second: dress_120
+  - first:
+      213: -7057785756415992971
+    second: dress_121
+  - first:
+      213: 5073591349724178008
+    second: dress_122
+  - first:
+      213: 4353896096669498393
+    second: dress_123
+  - first:
+      213: 4028192965711295887
+    second: dress_124
+  - first:
+      213: -8598746352618497341
+    second: dress_125
+  - first:
+      213: 8112574564787179174
+    second: dress_126
+  - first:
+      213: 8689965769610920689
+    second: dress_127
+  - first:
+      213: -3836064502469331195
+    second: dress_128
+  - first:
+      213: 7654967325783017843
+    second: dress_129
+  - first:
+      213: -6684878285159493974
+    second: dress_130
+  - first:
+      213: -4660224068277664725
+    second: dress_131
+  - first:
+      213: -2159526507213047325
+    second: dress_132
+  - first:
+      213: -6471382332571953489
+    second: dress_133
+  - first:
+      213: -1279418490486235183
+    second: dress_134
+  - first:
+      213: -8366161090097644012
+    second: dress_135
+  - first:
+      213: 6154551180502320134
+    second: dress_136
+  - first:
+      213: -1410371773691887943
+    second: dress_137
+  - first:
+      213: -6521668788735102502
+    second: dress_138
+  - first:
+      213: 5470778327349030772
+    second: dress_139
+  - first:
+      213: -2577705055793456958
+    second: dress_140
+  - first:
+      213: -490599520193663589
+    second: dress_141
+  - first:
+      213: -6014910850259679519
+    second: dress_142
+  - first:
+      213: -452809844560538569
+    second: dress_143
+  - first:
+      213: -5034561700650519367
+    second: dress_144
+  - first:
+      213: -5077715517713661623
+    second: dress_145
+  - first:
+      213: -7963471917300948954
+    second: dress_146
+  - first:
+      213: 3361931192500426880
+    second: dress_147
+  - first:
+      213: 2152900056705308083
+    second: dress_148
+  - first:
+      213: 4328519394847164976
+    second: dress_149
+  - first:
+      213: 2760340207833607181
+    second: dress_150
+  - first:
+      213: 3690691855858402500
+    second: dress_151
+  - first:
+      213: -5135992855869274488
+    second: dress_152
+  - first:
+      213: 8914860284339042022
+    second: dress_153
+  - first:
+      213: 9007515236148392786
+    second: dress_154
+  - first:
+      213: 6672304832316525110
+    second: dress_155
+  - first:
+      213: -1803855464320603730
+    second: dress_156
+  - first:
+      213: -6382337870243813136
+    second: dress_157
+  - first:
+      213: -1606289176412984201
+    second: dress_158
+  - first:
+      213: 3763367027918793449
+    second: dress_159
+  - first:
+      213: 1191169210259215918
+    second: dress_160
+  - first:
+      213: -5185299357689567951
+    second: dress_161
+  - first:
+      213: -3782639700718299765
+    second: dress_162
+  - first:
+      213: 4607361945880419149
+    second: dress_163
+  - first:
+      213: 8099299748300366293
+    second: dress_164
+  - first:
+      213: -7782816952778236783
+    second: dress_165
+  - first:
+      213: 6326666695199796212
+    second: dress_166
+  - first:
+      213: -1544800194164768000
+    second: dress_167
+  - first:
+      213: -7576538959878545904
+    second: dress_168
+  - first:
+      213: -7768530795814617951
+    second: dress_169
+  - first:
+      213: 4725074970067096272
+    second: dress_170
+  - first:
+      213: -6078813518664132704
+    second: dress_171
+  - first:
+      213: 4851540433505163844
+    second: dress_172
+  - first:
+      213: 4996419480474974230
+    second: dress_173
+  - first:
+      213: 7501706481092271813
+    second: dress_174
+  - first:
+      213: -4845097574056757860
+    second: dress_175
+  - first:
+      213: -7058374071898297275
+    second: dress_176
+  - first:
+      213: 8292962999611799321
+    second: dress_177
+  - first:
+      213: -4506190661446063148
+    second: dress_178
+  - first:
+      213: -3110475223579615581
+    second: dress_179
+  - first:
+      213: -7755218912074917527
+    second: dress_180
+  - first:
+      213: -1291276389338406818
+    second: dress_181
+  - first:
+      213: -250164417700649780
+    second: dress_182
+  - first:
+      213: -4328241068672980495
+    second: dress_183
+  - first:
+      213: 1731202182591178846
+    second: dress_184
+  - first:
+      213: -2836472526294486568
+    second: dress_185
+  - first:
+      213: -4386620694439055902
+    second: dress_186
+  - first:
+      213: 1357625452354152325
+    second: dress_187
+  - first:
+      213: -5844943015143313064
+    second: dress_188
+  - first:
+      213: 1127469554372839891
+    second: dress_189
+  - first:
+      213: 3597458913266701687
+    second: dress_190
+  - first:
+      213: -3386918176068553929
+    second: dress_191
+  - first:
+      213: -7260396938576559028
+    second: dress_192
+  - first:
+      213: 7381492323397202207
+    second: dress_193
+  - first:
+      213: -7641047087693030151
+    second: dress_194
+  - first:
+      213: -5800020033945092113
+    second: dress_195
+  - first:
+      213: -8367225411050269659
+    second: dress_196
+  - first:
+      213: -8834055854887614647
+    second: dress_197
+  - first:
+      213: -8559742461557507773
+    second: dress_198
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dress_walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a803b95a07294600b3abcbb21ac1f23
+      internalID: 27429424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 889d861ce89f84952a06b78c74d10edf
+      internalID: 919584859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48adf4f132cad44ab81a72a9a02c1561
+      internalID: -347714774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50ad629b06a05458c9d4484e8f78366b
+      internalID: 1981702917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 226c7e26b749f4929b1432a71bc18336
+      internalID: -1689370923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cd35b71211664ce381e3a190f6afbf4
+      internalID: 371222248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91117d398f0c44e51be5344e8a03de29
+      internalID: 1346710944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1536
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0ecd3601c9524f25aee44a670d56c76
+      internalID: -1651547555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 289661e88a303446083250dbe0bdb4b4
+      internalID: -2013205620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb5149b2c8f7743aab119bc2ca005d12
+      internalID: -801288231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bbd1ff5cb82346108d9a1842ec97f9e
+      internalID: -1919718578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13b19b3cce98b40b08ccfb788296d90f
+      internalID: 1423406737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2a5ca383bfac4595a0e7038ba8ee49b
+      internalID: 1422274847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef2ef54041a51439da99bdd20cb1e189
+      internalID: -1912300293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66784d7549dd04902a703edfcb9809f2
+      internalID: 72126508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32d5d33152575480a82ae8fb115e661e
+      internalID: -1963976287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08f62059d82cb48ce83c4e17fba714a9
+      internalID: 939882564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 369f8769b12794935ac0d727a2f2c84a
+      internalID: 81137951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40acfbb141ed049939d1ef2c2c8f4fd3
+      internalID: -1901919787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c2fcb5df287b41fc9689d918c8aa4a5
+      internalID: -1845433645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d74a1e63679c3461eae23fd9f2ad36a9
+      internalID: 1551897798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b78264809968b49119707b053cf5061c
+      internalID: 836223536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac166045ff1f04befbf459ac1e172306
+      internalID: -1152244337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bd44ab6d94b848ef97db313fe873c79
+      internalID: -395410922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cdcf9df48962423d89f1b7b11a351cf
+      internalID: -217649272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bb9eee1c52a447d0981ec863b8b9d31
+      internalID: 1338156662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 947e558b9f0894a259252a4083f146a8
+      internalID: -632076659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad531de4c5ee24b5d87f76511ae57f33
+      internalID: 1796006430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb6d54cea86bb45f4ac3a99e5deb16dd
+      internalID: 508889965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf89aae10d36f4305b6032f3e19ac800
+      internalID: -1432559360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 394e243ce47ce4ac89d0d80ee829980d
+      internalID: -257164713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feb0a9fc99fbe4902bd241e577bc205d
+      internalID: -576764361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ee0d17ad95354da6bf99ed5ccbf0176
+      internalID: 1092586853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d20dc574bdca44a0c9d5a5435e994414
+      internalID: 915125787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b8cb61bf3e094bf9ab5a745ede4faf2
+      internalID: 568675082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51ff3b6b6882e4393a61fdbb7f2b2067
+      internalID: -132185441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e196aa14dd8f44fbaa363c62b590d94
+      internalID: -1961184655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_1_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2681fd669a0514643a73a7b49a02e6e2
+      internalID: 1389089709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_1_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a5ee59e903ce421c8742849e099bb2a
+      internalID: 808938094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 992
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 625d3afd381e642e4b54850097e9b20c
+      internalID: -58096288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 691270194d83c452cbdb7b62c2943263
+      internalID: 1283577930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95e30105cac324a0b9bf370fe1e76a80
+      internalID: -1105584344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b18b13291dff24e49a0be88abec6f712
+      internalID: 1184142328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 960
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96c266f83222e4487889288325ff86a2
+      internalID: 336289911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ad675b2824c94a078b6648a0748a696
+      internalID: -452369926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d99ce245b96a4df88aeddc109912d00
+      internalID: 2047269501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b052271f20fd4b94b2f002adc152b4f
+      internalID: 1694031004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_sword_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 928
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe5fd04e703d64640aeb746a64b239cd
+      internalID: -2052546270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_block_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4f409a1103d3486bace84cd3c61a2e2
+      internalID: 1686529220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_block_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e4c651ba763c49328d177edf22d6908
+      internalID: -1327142334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_block_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01b63dcdd5c1b402f92ea1e4161ef582
+      internalID: 1265144799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_block_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aedd7c7f21013404d991da23d2493f6b
+      internalID: 27255396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_hurt_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7ae548a045b84befbe0c7b1dc431733
+      internalID: 1318225232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_hurt_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24357df4f18c44d179207cd52f2afa25
+      internalID: -367580052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_hurt_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a559725b8fdc48a1b8ba6cf1d4b2622
+      internalID: -27513114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_hurt_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47700ad9c043c482db802b83eb48351d
+      internalID: -175548721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_die_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e4d9fa5984d444b19ed81f750448502
+      internalID: -1472778101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dress_die_0_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e16bf2942e0164b98a28b50bb97d6d79
+      internalID: -1360588009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d990f087be6ff48c7bec532fb0a366e5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dress_block_0_0: 1686529220
+      dress_block_1_0: -1327142334
+      dress_block_2_0: 1265144799
+      dress_block_3_0: 27255396
+      dress_die_0_0: -1472778101
+      dress_die_0_1: -1360588009
+      dress_hurt_0_0: 1318225232
+      dress_hurt_1_0: -367580052
+      dress_hurt_2_0: -27513114
+      dress_hurt_3_0: -175548721
+      dress_sword_0_0: 1092586853
+      dress_sword_0_1: 915125787
+      dress_sword_0_2: 568675082
+      dress_sword_0_3: -132185441
+      dress_sword_1_0: -1961184655
+      dress_sword_1_1: 1389089709
+      dress_sword_1_2: 808938094
+      dress_sword_1_3: -58096288
+      dress_sword_2_0: 1283577930
+      dress_sword_2_1: -1105584344
+      dress_sword_2_2: 1184142328
+      dress_sword_2_3: 336289911
+      dress_sword_3_0: -452369926
+      dress_sword_3_1: 2047269501
+      dress_sword_3_2: 1694031004
+      dress_sword_3_3: -2052546270
+      dress_walk_0_0: 27429424
+      dress_walk_0_1: 919584859
+      dress_walk_0_2: -347714774
+      dress_walk_0_3: 1981702917
+      dress_walk_0_4: -1689370923
+      dress_walk_0_5: 371222248
+      dress_walk_0_6: 1346710944
+      dress_walk_0_7: -1651547555
+      dress_walk_1_0: -2013205620
+      dress_walk_1_1: -801288231
+      dress_walk_1_2: -1919718578
+      dress_walk_1_3: 1423406737
+      dress_walk_1_4: 1422274847
+      dress_walk_1_5: -1912300293
+      dress_walk_1_6: 72126508
+      dress_walk_1_7: -1963976287
+      dress_walk_2_0: 939882564
+      dress_walk_2_1: 81137951
+      dress_walk_2_2: -1901919787
+      dress_walk_2_3: -1845433645
+      dress_walk_2_4: 1551897798
+      dress_walk_2_5: 836223536
+      dress_walk_2_6: -1152244337
+      dress_walk_2_7: -395410922
+      dress_walk_3_0: -217649272
+      dress_walk_3_1: 1338156662
+      dress_walk_3_2: -632076659
+      dress_walk_3_3: 1796006430
+      dress_walk_3_4: 508889965
+      dress_walk_3_5: -1432559360
+      dress_walk_3_6: -257164713
+      dress_walk_3_7: -576764361
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
