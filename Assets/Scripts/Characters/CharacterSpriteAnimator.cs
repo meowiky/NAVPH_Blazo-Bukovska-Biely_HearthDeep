@@ -1,36 +1,39 @@
 using UnityEngine;
+using UnityEngine.Rendering;
 
-[RequireComponent(typeof(SpriteRenderer))]
+[RequireComponent(typeof(SortingGroup))]
 public class CharacterSpriteAnimator : MonoBehaviour
 {
     [SerializeField] private CharacterMotor motor;
 
     [Header("Walk")]
-    [SerializeField] private DirectionalSprites walk;
+    [SerializeField] private int walkFrameCount = 8;
     [SerializeField] private float walkFrameTime = 0.1f;
 
-    private SpriteRenderer spriteRenderer;
+    private CharacterLayer[] layers;
     private float walkTime;
 
     private void Awake()
     {
-        spriteRenderer = GetComponent<SpriteRenderer>();
+        layers = GetComponentsInChildren<CharacterLayer>();
         if (motor == null)
             motor = GetComponentInParent<CharacterMotor>();
     }
 
     private void LateUpdate()
     {
-        Sprite[] walkFrames = walk.Get(motor.Facing);
+        int frame = 0;
         if (motor.IsMoving)
         {
             walkTime += Time.deltaTime;
-            spriteRenderer.sprite = walkFrames[(int)(walkTime / walkFrameTime) % walkFrames.Length];
+            frame = (int)(walkTime / walkFrameTime) % walkFrameCount;
         }
         else
         {
             walkTime = 0f;
-            spriteRenderer.sprite = walkFrames[0];
         }
+
+        foreach (CharacterLayer layer in layers)
+            layer.Show(motor.Facing, frame);
     }
 }
