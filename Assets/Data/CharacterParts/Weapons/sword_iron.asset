@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9af035e5a638a4799b0c7eea6829df6c, type: 3}
+  m_Name: sword_iron
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterPart
+  slot: 150
+  walk:
+    down: []
+    up: []
+    right: []
+    left: []
+  attack:
+    down:
+    - {fileID: -272921356, guid: ac86088127b5644d198d16360fadd4c5, type: 3}
+    - {fileID: -1244356203, guid: ac86088127b5644d198d16360fadd4c5, type: 3}
+    - {fileID: 61378288, guid: ac86088127b5644d198d16360fadd4c5, type: 3}
+    - {fileID: 1219343520, guid: ac86088127b5644d198d16360fadd4c5, type: 3}
+    up:
+    - {fileID: -913605046, guid: ac86088127b5644d198d16360fadd4c5, type: 3}
+    - {fileID: -721510168, guid: ac86088127b5644d198d16360fadd4c5, type: 3}
+    - {fileID: 148291092, guid: ac86088127b5644d198d16360fadd4c5, type: 3}
+    - {fileID: -776451543, guid: ac86088127b5644d198d16360fadd4c5, type: 3}
+    right:
+    - {fileID: 2124850992, guid: ac86088127b5644d198d16360fadd4c5, type: 3}
+    - {fileID: -1783528562, guid: ac86088127b5644d198d16360fadd4c5, type: 3}
+    - {fileID: 59942352, guid: ac86088127b5644d198d16360fadd4c5, type: 3}
+    - {fileID: -888065271, guid: ac86088127b5644d198d16360fadd4c5, type: 3}
+    left:
+    - {fileID: -891267880, guid: ac86088127b5644d198d16360fadd4c5, type: 3}
+    - {fileID: 905431520, guid: ac86088127b5644d198d16360fadd4c5, type: 3}
+    - {fileID: 2064254870, guid: ac86088127b5644d198d16360fadd4c5, type: 3}
+    - {fileID: 568723427, guid: ac86088127b5644d198d16360fadd4c5, type: 3}

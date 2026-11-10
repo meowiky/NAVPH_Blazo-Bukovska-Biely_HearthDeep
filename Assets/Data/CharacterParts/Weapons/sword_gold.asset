@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9af035e5a638a4799b0c7eea6829df6c, type: 3}
+  m_Name: sword_gold
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterPart
+  slot: 150
+  walk:
+    down: []
+    up: []
+    right: []
+    left: []
+  attack:
+    down:
+    - {fileID: 213486494, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}
+    - {fileID: -1349641886, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}
+    - {fileID: 1957263187, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}
+    - {fileID: 783363363, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}
+    up:
+    - {fileID: 410458208, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}
+    - {fileID: -681225350, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}
+    - {fileID: 98606614, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}
+    - {fileID: 633329946, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}
+    right:
+    - {fileID: 518720700, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}
+    - {fileID: 497769425, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}
+    - {fileID: -475449638, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}
+    - {fileID: 1603555967, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}
+    left:
+    - {fileID: 1578112428, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}
+    - {fileID: -1146459315, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}
+    - {fileID: 1138478658, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}
+    - {fileID: -682539016, guid: 80b56d7dee5864b3abaab1b2e6ee96ef, type: 3}

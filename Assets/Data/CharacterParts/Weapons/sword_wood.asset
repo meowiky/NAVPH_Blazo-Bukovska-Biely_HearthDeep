@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9af035e5a638a4799b0c7eea6829df6c, type: 3}
+  m_Name: sword_wood
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterPart
+  slot: 150
+  walk:
+    down: []
+    up: []
+    right: []
+    left: []
+  attack:
+    down:
+    - {fileID: -611977403, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}
+    - {fileID: 1366441413, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}
+    - {fileID: 2019738269, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}
+    - {fileID: 1146465529, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}
+    up:
+    - {fileID: -1797851364, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}
+    - {fileID: -157464894, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}
+    - {fileID: 694142467, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}
+    - {fileID: -341409821, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}
+    right:
+    - {fileID: -2085625537, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}
+    - {fileID: -1379811864, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}
+    - {fileID: -1908560155, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}
+    - {fileID: -824218135, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}
+    left:
+    - {fileID: 1459345195, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}
+    - {fileID: -2095183523, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}
+    - {fileID: 798487385, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}
+    - {fileID: -833253927, guid: cee1e7e782a684e418f7d46f3fbc2c86, type: 3}

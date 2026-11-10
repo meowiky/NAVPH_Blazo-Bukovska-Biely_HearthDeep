@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b689c7aa4daaf41c5ac93ccfa11f1df4, type: 3}
+  m_Name: Sword
+  m_EditorClassIdentifier: Assembly-CSharp::SwordData
+  tiers:
+  - name: Ruin - wood
+    look: {fileID: 11400000, guid: d253b0e72de374a64adf34b65f2fb503, type: 2}
+    damage: 10
+    reach: 1.5
+  - name: Tier 1 - copper
+    look: {fileID: 11400000, guid: d703a97ce4c2243d48629f4561fc6b8e, type: 2}
+    damage: 13
+    reach: 1.5
+  - name: Tier 2 - iron
+    look: {fileID: 11400000, guid: 5553dd74080654f8cb4369e62ea453da, type: 2}
+    damage: 16
+    reach: 1.75
+  - name: Tier 3 - gold
+    look: {fileID: 11400000, guid: f096381c26af24d4c9e1d720a8d7baf6, type: 2}
+    damage: 20
+    reach: 2
