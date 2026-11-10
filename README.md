@@ -6,8 +6,10 @@ Top-down roguelite v Unity 6000.3 (URP 2D). Co ma hra robit je v GDD.
 
 - WASD - pohyb
 - lave tlacidlo mysi - utok (sek tam, kam sa hrac pozera)
+- E - pouzit schody (UP / DOWN)
 
 Testovacia scena je `Assets/Scenes/SampleScene.unity`, je tam hrac a 3 nepriatelia.
+Dungeon je v `Assets/Scenes/Dungeon.unity`.
 
 ## Kde co je
 
@@ -16,13 +18,16 @@ Assets/
   Scripts/
     Characters/   pohyb, animacie a vrstvy postavy (pre hraca aj NPC)
     Combat/       zivoty, utoky, strely, mec
+    Dungeon/      generovanie dungeonu, miestnosti, schody
     Enemies/      AI nepriatelov
     Player/       ovladanie hraca
-  Art/            obrazky (Player, Enemies, Weapons, Wearables, Placeholders)
+  Art/            obrazky (Player, Enemies, Weapons, Wearables, Placeholders, Dungeon)
   Data/
-    CharacterParts/   kusy postavy - telo, oblecenie, vlasy, mece
-    Weapons/          Sword.asset - tiery meca
-  Prefabs/        nepriatelia a fireball
+    CharacterParts/     kusy postavy - telo, oblecenie, vlasy, mece
+    Weapons/            Sword.asset - tiery meca
+    DungeonConfig.asset nastavenia dungeonu
+  Prefabs/        nepriatelia, fireball, dungeon (miestnosti, schody)
+  Scenes/         SampleScene (test), Dungeon
   Shaders/, Materials/   shader na farbenie oblecenia
 ```
 
@@ -80,11 +85,69 @@ Nastavenia v `EnemyBrain`:
 
 Novy nepriatel: duplikuj prefab, zmen `Body` a cisla.
 
+## Dungeon
+
+Scena `Assets/Scenes/Dungeon.unity`. Na objekte `Dungeon` je `DungeonManager`, ten pri starte postavi poschodie 1.
+
+Ako funguje:
+
+1. `DungeonGenerator` vyberie policka na gride, kde budu miestnosti. Start je vzdy na (0, 0), dalsie sa pridavaju vedla existujucich tak, aby sa dotykali len jednej miestnosti nech sa to vetvi a neni z toho blob.
+2. `DungeonManager` na kazde policko polozi prefab miestnosti. Na (0, 0) start miestnost, inde nahodnu basic. Kazdej povie, na ktorych stranach ma susedov a kde su dvere a steny.
+3. Prva start roomka je cleared.
+4. V nom roomke sa spawnu enemies a locknu dvere.
+5. Ked su vsetci mrtvi (`Health.IsDead` alebo zniceni), dvere sa odomknu.
+6. Ked je cleared posledna miestnost, v jej strede sa objavi UP (`ExitUp`) a DOWN (`StairsDown`). Na poslednom poschodi je len UP.
+7. E na DOWN - nove poschodie (stare sa zmaze, hrac ide do novej start miestnosti). E na UP - nacita sa scena z `Return Scene`. (village to bude ale zatial prazdne)
+8. Ak ma poschodie bossa, posledna nevycistena miestnost spawne len bossa namiesto nepriatelov.
+
+| Skript | Co robi |
+|---|---|
+| `DungeonManager` | stavia poschodia, pocita kolko miestnosti ostava, spawne UP/DOWN, prechod dole a hore |
+| `DungeonGenerator` | rozlozenie miestnosti na mriezke |
+| `DungeonConfig` | asset so vsetkymi nastaveniami |
+| `Room` | na prefabe miestnosti sa nachadza: spawn nepriatelov, zamykanie dveri, kedy je vycistena |
+| `RoomDoor` | jedna strana miestnosti - stena alebo otvor so zamykatelnymi dverami |
+| `FloorExit` | na UP/DOWN prefaboch sa nachadza: E, ked na nom hrac stoji |
+
+Miestnost (`Assets/Prefabs/Dungeon/BasicRoom`):
+
+```
+BasicRoom      BoxCollider2D (trigger, hrac vosiel dnu), Room
+├─ Floor
+├─ North / East / South / West   RoomDoor
+│  ├─ Wall A, Wall B   stena okolo prechodu
+│  ├─ Wall Plug        zaplata otvoru, ked tam nie je sused
+│  └─ Door             zamknute dvere pocas boja
+└─ Spawn Points        kde sa spawnu nepriatelia
+```
+Kazda cela stena ma 3 casti, kus steny, dieru a dalsi kus steny. Diera je bud prechodna, docasne zatvorena dverami alebo permanentne zatvorena kusom steny -> wall plug
+
+Nastavenia v `Assets/Data/DungeonConfig.asset`:
+
+- `Start Room Prefab`, `Basic Room Prefabs` - miestnosti, basic sa vybera nahodne zo zoznamu
+- `Room Size` - velkost miestnosti (18 x 12), musi sediet s prefabmi
+- `Base Room Count` - pocet miestnosti na 1. poschodi, `Rooms Per Floor` - kolko pribudne kazde dalsie, `Max Room Count` - strop
+- `Last Floor` - posledne poschodie, tam uz nie je DOWN
+- `Enemies` - kto sa moze spawnut. `Min Floor` / `Max Floor` - na ktorych poschodiach, `Weight` - ako casto (vacsie = castejsie)
+- `Enemies Per Room` - min a max nepriatelov v miestnosti, `Extra Enemies Per Floor` - kolko pribudne za kazde poschodie
+- `Bosses` - poschodie + prefab bossa
+- `Stairs Down Prefab`, `Exit Up Prefab` - schody
+
+Na objekte `Dungeon` v scene:
+
+- `Return Scene` - pridat sem scenu dediny. Musi byt aj v File > Build Profiles > Scene List.
+- `On Floor Started` - zavola sa pri kazdom novom poschodi s jeho cislom (napr. heal 50 % HP)
+- `On Run Ended` - zavola sa pred navratom do dediny (napr. ulozit zlato)
+- v kode: `DungeonManager.Instance.CurrentFloor` - aktualne poschodie
+
+Nova miestnost: duplikuj `BasicRoom`, uprav a pridaj do `Basic Room Prefabs`. Velkost musi sediet s `Room Size`, otvory v strede stien (3 policka) a stred nechaj volny pre UP/DOWN.
+
 ## Assety
 
 - postavy, oblecenie, mece - balik Cozy People
 - slime - balik Cozy Farm
 - skeleton je prefarbeny char1
 - fireball je zatial len cerveny kruh
+- miestnosti a schody v dungeone su zatial len farebne stvorce (`Art/Dungeon/Square.png`)
 
 Baliky su kupene, licencia dovoluje ich pouzit a upravit.
