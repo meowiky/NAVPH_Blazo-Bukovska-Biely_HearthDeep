@@ -50,3 +50,24 @@ MonoBehaviour:
     - {fileID: 577947003, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
     - {fileID: -1502238530, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
     - {fileID: 768580449, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+  attack:
+    down:
+    - {fileID: 921768812, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+    - {fileID: 475518719, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+    - {fileID: -745318892, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+    - {fileID: 964947658, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+    up:
+    - {fileID: 947187045, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+    - {fileID: -2143715832, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+    - {fileID: 445498366, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+    - {fileID: 2021597045, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+    right:
+    - {fileID: -1192840615, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+    - {fileID: 1467057931, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+    - {fileID: 1500881619, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+    - {fileID: -941082925, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+    left:
+    - {fileID: 39997516, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+    - {fileID: 1372472140, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+    - {fileID: 136098646, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}
+    - {fileID: 1429908357, guid: e2c96e3581c7f45a395b1ebc2cb906bd, type: 3}

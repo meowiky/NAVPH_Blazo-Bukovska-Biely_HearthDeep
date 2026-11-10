@@ -50,3 +50,24 @@ MonoBehaviour:
     - {fileID: 841757478, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
     - {fileID: -344636257, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
     - {fileID: -1094509901, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+  attack:
+    down:
+    - {fileID: -715642288, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+    - {fileID: -1056604620, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+    - {fileID: 2055731245, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+    - {fileID: -833992947, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+    up:
+    - {fileID: -813730930, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+    - {fileID: 338129638, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+    - {fileID: -372135778, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+    - {fileID: -15215575, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+    right:
+    - {fileID: 2146613670, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+    - {fileID: 155364583, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+    - {fileID: -78139989, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+    - {fileID: 829193272, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+    left:
+    - {fileID: 1489328948, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+    - {fileID: 691921766, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+    - {fileID: 1921542088, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}
+    - {fileID: -1611859059, guid: 54554b7e0e2824212ab72d94fffb3802, type: 3}

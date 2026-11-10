@@ -50,3 +50,24 @@ MonoBehaviour:
     - {fileID: 1778091871, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
     - {fileID: 426933778, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
     - {fileID: -870685138, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+  attack:
+    down:
+    - {fileID: 442233940, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+    - {fileID: -903225517, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+    - {fileID: 957875562, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+    - {fileID: 1362707839, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+    up:
+    - {fileID: -743523805, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+    - {fileID: 1319508445, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+    - {fileID: 102224726, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+    - {fileID: -841425858, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+    right:
+    - {fileID: -692874539, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+    - {fileID: 2011088424, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+    - {fileID: 504525569, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+    - {fileID: 605570132, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+    left:
+    - {fileID: 410090046, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+    - {fileID: 579002382, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+    - {fileID: -362530423, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
+    - {fileID: -1973532024, guid: 5e40a7ae3fb8346498ce84c1964b44f6, type: 3}
