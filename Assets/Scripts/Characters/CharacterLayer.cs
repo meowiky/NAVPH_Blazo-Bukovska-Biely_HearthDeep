@@ -28,14 +28,27 @@ public class CharacterLayer : MonoBehaviour
     }
 #endif
 
-    public void Show(FacingDirection facing, int frame)
+    public void Show(CharacterAnimation animation, FacingDirection facing, int frame)
     {
         if (part == null)
             return;
 
-        Sprite[] frames = part.GetWalk(facing);
-        if (frames != null && frames.Length > 0)
-            spriteRenderer.sprite = frames[frame % frames.Length];
+        Sprite[] frames = part.Get(animation, facing);
+        spriteRenderer.sprite = frames != null && frames.Length > 0 ? frames[frame % frames.Length] : null;
+    }
+
+    public void SetPart(CharacterPart newPart)
+    {
+        part = newPart;
+        if (spriteRenderer == null)
+            spriteRenderer = GetComponent<SpriteRenderer>();
+
+        Refresh();
+    }
+
+    public void SetAlpha(float alpha)
+    {
+        spriteRenderer.color = new Color(color.r, color.g, color.b, color.a * alpha);
     }
 
     private void Refresh()
@@ -46,6 +59,6 @@ public class CharacterLayer : MonoBehaviour
             return;
 
         spriteRenderer.sortingOrder = (int)part.Slot;
-        Show(FacingDirection.Down, 0);
+        Show(CharacterAnimation.Walk, FacingDirection.Down, 0);
     }
 }

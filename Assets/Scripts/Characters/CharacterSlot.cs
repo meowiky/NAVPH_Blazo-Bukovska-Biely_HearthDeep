@@ -14,5 +14,6 @@ public enum CharacterSlot
     Beard = 110,
     Mask = 120,
     Glasses = 130,
-    Hat = 140
+    Hat = 140,
+    Weapon = 150
 }

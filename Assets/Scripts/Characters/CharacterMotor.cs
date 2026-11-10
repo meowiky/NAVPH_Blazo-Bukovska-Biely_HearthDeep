@@ -12,6 +12,15 @@ public class CharacterMotor : MonoBehaviour
 
     public FacingDirection Facing { get; private set; } = FacingDirection.Down;
     public bool IsMoving => moveDirection.sqrMagnitude > 0.01f;
+    public bool IsLocked { get; private set; }
+
+    public Vector2 FacingVector => Facing switch
+    {
+        FacingDirection.Up => Vector2.up,
+        FacingDirection.Right => Vector2.right,
+        FacingDirection.Left => Vector2.left,
+        _ => Vector2.down
+    };
 
     private void Awake()
     {
@@ -22,9 +31,22 @@ public class CharacterMotor : MonoBehaviour
 
     public void SetMoveDirection(Vector2 direction)
     {
-        moveDirection = Vector2.ClampMagnitude(direction, 1f);
+        moveDirection = IsLocked ? Vector2.zero : Vector2.ClampMagnitude(direction, 1f);
         if (IsMoving)
             Facing = ToFacing(moveDirection);
+    }
+
+    public void Face(Vector2 direction)
+    {
+        if (!IsLocked && direction.sqrMagnitude > 0.01f)
+            Facing = ToFacing(direction);
+    }
+
+    public void SetLocked(bool locked)
+    {
+        IsLocked = locked;
+        if (locked)
+            moveDirection = Vector2.zero;
     }
 
     private void FixedUpdate()
