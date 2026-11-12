@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad2487a9e503fe648ba619e0d69702f0, type: 3}
+  m_Name: DungeonConfig
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonConfig
+  startRoomPrefab: {fileID: 596528711270546436, guid: 93aec8acea8912141aff69e4725f9dd9, type: 3}
+  basicRoomPrefabs:
+  - {fileID: 9052173273210220204, guid: da5b4029e3d7d8c4c928de9f387a1d44, type: 3}
+  roomSize: {x: 18, y: 12}
+  baseRoomCount: 2
+  roomsPerFloor: 1
+  maxRoomCount: 15
+  lastFloor: 5
+  enemies:
+  - prefab: {fileID: 4797344622349583902, guid: adba6747c39884497a3009271d95d0f9, type: 3}
+    minFloor: 1
+    maxFloor: 99
+    weight: 1
+  - prefab: {fileID: 835856855030625271, guid: 47fd0176db3de48f1ab621912f1a3532, type: 3}
+    minFloor: 1
+    maxFloor: 99
+    weight: 1
+  - prefab: {fileID: 8726822267965447525, guid: c91cf77fbd399428d90a113c914bb0b8, type: 3}
+    minFloor: 1
+    maxFloor: 99
+    weight: 1
+  enemiesPerRoom: {x: 2, y: 4}
+  extraEnemiesPerFloor: 0.5
+  bosses: []
+  stairsDownPrefab: {fileID: 594453661978472880, guid: fd96bd5392327e64885018470775a6b4, type: 3}
+  exitUpPrefab: {fileID: 3067850276653072448, guid: 46eeb4fc17287f849bff45fa7ec5e793, type: 3}

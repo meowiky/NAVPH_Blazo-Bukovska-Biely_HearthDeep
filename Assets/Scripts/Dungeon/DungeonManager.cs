@@ -1,0 +1,109 @@
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Events;
+using UnityEngine.SceneManagement;
+
+public class DungeonManager : MonoBehaviour
+{
+    [SerializeField] private DungeonConfig config;
+
+#if UNITY_EDITOR
+    [SerializeField] private UnityEditor.SceneAsset returnScene;
+#endif
+    [SerializeField, HideInInspector] private string returnSceneName;
+
+    [Header("Events")]
+    [SerializeField] private UnityEvent<int> onFloorStarted;
+    [SerializeField] private UnityEvent onRunEnded;
+
+    private Transform floorRoot;
+    private Transform player;
+    private int unclearedCount;
+
+    public static DungeonManager Instance { get; private set; }
+    public int CurrentFloor { get; private set; }
+
+    private void Awake()
+    {
+        Instance = this;
+    }
+
+    private void Start()
+    {
+        player = GameObject.FindGameObjectWithTag("Player").transform;
+        BuildFloor(1);
+    }
+
+    public void GoDown()
+    {
+        BuildFloor(CurrentFloor + 1);
+    }
+
+    public void ReturnToVillage()
+    {
+        onRunEnded.Invoke();
+        SceneManager.LoadScene(returnSceneName);
+    }
+
+    public void OnPlayerEnteredRoom(Room room)
+    {
+        if (room.IsCleared || room.EncounterStarted)
+            return;
+        GameObject boss = unclearedCount == 1 ? config.GetBoss(CurrentFloor) : null;
+        room.StartEncounter(boss != null ? new List<GameObject> { boss } : config.PickEnemies(CurrentFloor));
+    }
+
+    public void OnRoomCleared(Room room)
+    {
+        unclearedCount--;
+        if (unclearedCount == 0)
+            SpawnExits(room);
+    }
+
+    private void BuildFloor(int floor)
+    {
+        CurrentFloor = floor;
+
+        if (floorRoot != null)
+            Destroy(floorRoot.gameObject);
+        floorRoot = new GameObject($"Floor {floor}").transform;
+        floorRoot.SetParent(transform, false);
+
+        HashSet<Vector2Int> cells = DungeonGenerator.Generate(config.GetRoomCount(floor));
+        unclearedCount = cells.Count - 1;
+        foreach (Vector2Int cell in cells)
+        {
+            bool isStart = cell == Vector2Int.zero;
+            Room prefab = isStart ? config.StartRoomPrefab : config.GetRandomBasicRoom();
+            Vector3 position = new(cell.x * config.RoomSize.x, cell.y * config.RoomSize.y, 0f);
+
+            Room room = Instantiate(prefab, position, Quaternion.identity, floorRoot);
+            room.Setup(this,
+                cells.Contains(cell + Vector2Int.up),
+                cells.Contains(cell + Vector2Int.right),
+                cells.Contains(cell + Vector2Int.down),
+                cells.Contains(cell + Vector2Int.left));
+
+            if (isStart)
+                player.position = room.Center;
+        }
+
+        onFloorStarted.Invoke(floor);
+    }
+
+    private void SpawnExits(Room room)
+    {
+        // exits spawn in the center of room
+        Instantiate(config.ExitUpPrefab, room.Center + Vector3.left * 1.5f, Quaternion.identity, room.transform);
+
+        if (CurrentFloor < config.LastFloor)
+            Instantiate(config.StairsDownPrefab, room.Center + Vector3.right * 1.5f, Quaternion.identity, room.transform);
+    }
+
+#if UNITY_EDITOR
+    private void OnValidate()
+    {
+        returnSceneName = returnScene != null ? returnScene.name : "";
+    }
+#endif
+}
