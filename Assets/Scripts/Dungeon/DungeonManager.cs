@@ -12,6 +12,10 @@ public class DungeonManager : MonoBehaviour
 #endif
     [SerializeField, HideInInspector] private string returnSceneName;
 
+    [Header("Village upgrades")]
+    [SerializeField] private TownHallData townHall;
+    [SerializeField] private ShieldmasterData shieldmaster;
+
     [Header("Events")]
     [SerializeField] private UnityEvent<int> onFloorStarted;
     [SerializeField] private UnityEvent onRunEnded;
@@ -31,7 +35,17 @@ public class DungeonManager : MonoBehaviour
     private void Start()
     {
         player = GameObject.FindGameObjectWithTag("Player").transform;
+        ApplyVillageUpgrades();
         BuildFloor(1);
+    }
+
+    private void ApplyVillageUpgrades()
+    {
+        player.GetComponent<MeleeAttack>().Tier = VillageProgress.GetTier(BuildingType.Blacksmith);
+
+        Health health = player.GetComponent<Health>();
+        health.SetMaxHealth(townHall.GetMaxHealth(VillageProgress.GetTier(BuildingType.TownHall)));
+        health.SetDamageReduction(shieldmaster.GetDamageReduction(VillageProgress.GetTier(BuildingType.Shieldmaster)));
     }
 
     public void GoDown()

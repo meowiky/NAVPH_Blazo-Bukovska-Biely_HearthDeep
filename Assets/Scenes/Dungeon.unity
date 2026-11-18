@@ -149,8 +149,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DungeonManager
   config: {fileID: 11400000, guid: dcbf8aeb63570ed4399ced56e95c7a1a, type: 2}
-  returnScene: {fileID: 0}
-  returnSceneName: 
+  returnScene: {fileID: 102900000, guid: 5d8ac9427cb045f78c48744bccff4764, type: 3}
+  returnSceneName: Village
+  townHall: {fileID: 11400000, guid: b43acb5e417c4cccba8420c3089b1195, type: 2}
+  shieldmaster: {fileID: 11400000, guid: 26381523ab5d4caf8a2dc68e5a025191, type: 2}
   onFloorStarted:
     m_PersistentCalls:
       m_Calls: []
