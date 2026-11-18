@@ -21,14 +21,16 @@ Assets/
     Dungeon/      generovanie dungeonu, miestnosti, schody
     Enemies/      AI nepriatelov
     Player/       ovladanie hraca
+    UI/           HUD, health bary, cisla damage
   Art/            obrazky (Player, Enemies, Weapons, Wearables, Placeholders, Dungeon)
   Data/
     CharacterParts/     kusy postavy - telo, oblecenie, vlasy, mece
     Weapons/            Sword.asset - tiery meca
     DungeonConfig.asset nastavenia dungeonu
-  Prefabs/        nepriatelia, fireball, dungeon (miestnosti, schody)
+  Prefabs/        nepriatelia, fireball, dungeon (miestnosti, schody), UI (HUD, DamagePopup)
   Scenes/         SampleScene (test), Dungeon
-  Shaders/, Materials/   shader na farbenie oblecenia
+  Shaders/, Materials/   shader na farbenie oblecenia, obrys cisel damage
+  TextMesh Pro/   pismo a shadery pre text (TMP Essentials), netreba menit
 ```
 
 ## Postavy
@@ -56,9 +58,11 @@ Oblecenie je sede a farbu mu dava shader `SpriteLitTintGrey`. Farbi len sede pix
 
 Ked pridavas oblecenie z balika, ber ho z `greyscale` a najsvetlejsiu sedu daj na bielu, inak bude po zafarbeni tmave.
 
+Hrac nie je prefab, je v `SampleScene` aj v `Dungeon` ako samostatna kopia. Ked menis hraca, treba to urobit v oboch.
+
 ## Boj
 
-- `Health` - zivoty a tim (Player / Enemy). Utok nezrani vlastny tim.
+- `Health` - zivoty a tim (Player / Enemy). Utok nezrani vlastny tim. Eventy `Damaged` (kolko HP ubudlo), `Changed` a `Died`, na ne sa napaja UI.
 - `CharacterAttack` - zaklad pre utoky. Zastavi postavu, pusti animaciu a po `actionDelay` urobi utok.
   - `MeleeAttack` - mec, zasiahne vsetko pred postavou v dosahu
   - `ProjectileAttack` - hodi strelu
@@ -84,6 +88,14 @@ Nastavenia v `EnemyBrain`:
 - `attackRange` / `attackCooldown` - kedy a ako casto utoci
 
 Novy nepriatel: duplikuj prefab, zmen `Body` a cisla.
+
+## UI
+
+- HUD - `Assets/Prefabs/UI/HUD.prefab`, pruh zivotov hraca vlavo hore. `PlayerHealthBar` si najde hraca cez tag Player, takze v scene musi byt hrac aj HUD.
+- Health bar nad nepriatelom - objekt `HealthBar` v prefabe nepriatela. `WorldHealthBar` zmensuje `Fill` podla HP. Vysku nastavis posunutim `HealthBar`.
+- Cisla damage - `DamageNumbers` na postave. Pri zasahu vytvori `DamagePopup`, cislo leti hore a po chvili zmizne. Hrac ma cervene, nepriatelia zlte. Farbu a vysku menis v `DamageNumbers`.
+
+Text je cez TextMeshPro, font LiberationSans s obrysom (`Materials/DamageNumbers.mat`).
 
 ## Dungeon
 
@@ -149,5 +161,6 @@ Nova miestnost: duplikuj `BasicRoom`, uprav a pridaj do `Basic Room Prefabs`. Ve
 - skeleton je prefarbeny char1
 - fireball je zatial len cerveny kruh
 - miestnosti a schody v dungeone su zatial len farebne stvorce (`Art/Dungeon/Square.png`)
+- health bary su zatial obycajne obdlzniky (`Art/Placeholders/pixel.png`), pismo nie je pixelove
 
 Baliky su kupene, licencia dovoluje ich pouzit a upravit.

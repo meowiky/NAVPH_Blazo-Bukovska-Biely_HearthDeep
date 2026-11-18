@@ -16,6 +16,7 @@ public class Health : MonoBehaviour
     public bool IsDead => Current <= 0;
 
     public event Action<int> Damaged;
+    public event Action Changed;
     public event Action Died;
 
     private void Awake()
@@ -28,9 +29,11 @@ public class Health : MonoBehaviour
         if (IsDead || Time.time < invulnerableUntil)
             return;
 
+        int before = Current;
         Current = Mathf.Max(0, Current - amount);
         invulnerableUntil = Time.time + invulnerableTime;
-        Damaged?.Invoke(amount);
+        Damaged?.Invoke(before - Current);
+        Changed?.Invoke();
 
         if (!IsDead)
             return;
