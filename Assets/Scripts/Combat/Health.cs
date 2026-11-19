@@ -7,11 +7,13 @@ public class Health : MonoBehaviour
     [SerializeField] private int maxHealth = 100;
     [SerializeField] private float invulnerableTime = 0.2f;
     [SerializeField] private bool destroyOnDeath = true;
+    [SerializeField, Range(0, 100)] private int damageReduction;
 
     private float invulnerableUntil;
 
     public Team Team => team;
     public int MaxHealth => maxHealth;
+    public int DamageReduction => damageReduction;
     public int Current { get; private set; }
     public bool IsDead => Current <= 0;
 
@@ -24,10 +26,25 @@ public class Health : MonoBehaviour
         Current = maxHealth;
     }
 
+    public void SetMaxHealth(int value)
+    {
+        maxHealth = Mathf.Max(1, value);
+        Current = maxHealth;
+        Changed?.Invoke();
+    }
+
+    public void SetDamageReduction(int percent)
+    {
+        damageReduction = Mathf.Clamp(percent, 0, 100);
+    }
+
     public void TakeDamage(int amount)
     {
         if (IsDead || Time.time < invulnerableUntil)
             return;
+
+        if (damageReduction > 0)
+            amount = Mathf.Max(1, Mathf.RoundToInt(amount * (100 - damageReduction) / 100f));
 
         int before = Current;
         Current = Mathf.Max(0, Current - amount);
