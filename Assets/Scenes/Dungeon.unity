@@ -153,6 +153,8 @@ MonoBehaviour:
   returnSceneName: Village
   townHall: {fileID: 11400000, guid: b43acb5e417c4cccba8420c3089b1195, type: 2}
   shieldmaster: {fileID: 11400000, guid: 26381523ab5d4caf8a2dc68e5a025191, type: 2}
+  difficulty: {fileID: 11400000, guid: f2491550af077425d99156ec601e277e, type: 2}
+  deathDelay: 2
   onFloorStarted:
     m_PersistentCalls:
       m_Calls: []
@@ -655,6 +657,7 @@ MonoBehaviour:
   maxHealth: 100
   invulnerableTime: 0.5
   destroyOnDeath: 0
+  damageReduction: 0
 --- !u!114 &444351737
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -35,6 +35,7 @@ MonoBehaviour:
     weight: 1
   enemiesPerRoom: {x: 2, y: 4}
   extraEnemiesPerFloor: 0.5
+  extraGoldPerFloor: 0.25
   bosses: []
   stairsDownPrefab: {fileID: 594453661978472880, guid: fd96bd5392327e64885018470775a6b4, type: 3}
   exitUpPrefab: {fileID: 3067850276653072448, guid: 46eeb4fc17287f849bff45fa7ec5e793, type: 3}

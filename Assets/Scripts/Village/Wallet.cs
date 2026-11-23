@@ -3,9 +3,10 @@ using UnityEngine;
 
 public static class Wallet
 {
-    public const int DummyStartingGold = 100;
+    public const int StartingGold = 0;
 
-    public static int Gold { get; private set; } = DummyStartingGold;
+    public static int Gold { get; private set; } = StartingGold;
+    public static int RunGold { get; private set; }
 
     public static event Action Changed;
 
@@ -28,11 +29,42 @@ public static class Wallet
         return true;
     }
 
+    public static void StartRun()
+    {
+        RunGold = 0;
+        Changed?.Invoke();
+    }
+
+    public static void AddRunGold(int amount)
+    {
+        if (amount <= 0)
+            return;
+
+        RunGold += amount;
+        Changed?.Invoke();
+    }
+
+    public static int LoseRunGold(int percent)
+    {
+        int lost = Mathf.RoundToInt(RunGold * Mathf.Clamp(percent, 0, 100) / 100f);
+        RunGold -= lost;
+        Changed?.Invoke();
+        return lost;
+    }
+
+    public static void BankRunGold()
+    {
+        Gold += RunGold;
+        RunGold = 0;
+        Changed?.Invoke();
+    }
+
     // Domain reload is disabled in this project, so statics survive between play sessions unless reset here.
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetWallet()
     {
-        Gold = DummyStartingGold;
+        Gold = StartingGold;
+        RunGold = 0;
         Changed = null;
     }
 }

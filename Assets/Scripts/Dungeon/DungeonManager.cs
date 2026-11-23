@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
@@ -16,16 +17,22 @@ public class DungeonManager : MonoBehaviour
     [SerializeField] private TownHallData townHall;
     [SerializeField] private ShieldmasterData shieldmaster;
 
+    [Header("Death")]
+    [SerializeField] private DifficultyData difficulty;
+    [SerializeField] private float deathDelay = 2f;
+
     [Header("Events")]
     [SerializeField] private UnityEvent<int> onFloorStarted;
     [SerializeField] private UnityEvent onRunEnded;
 
     private Transform floorRoot;
     private Transform player;
+    private Health playerHealth;
     private int unclearedCount;
 
     public static DungeonManager Instance { get; private set; }
     public int CurrentFloor { get; private set; }
+    public float GoldMultiplier => config.GetGoldMultiplier(CurrentFloor);
 
     private void Awake()
     {
@@ -35,8 +42,17 @@ public class DungeonManager : MonoBehaviour
     private void Start()
     {
         player = GameObject.FindGameObjectWithTag("Player").transform;
+        playerHealth = player.GetComponent<Health>();
+        playerHealth.Died += OnPlayerDied;
+        Wallet.StartRun();
         ApplyVillageUpgrades();
         BuildFloor(1);
+    }
+
+    private void OnDestroy()
+    {
+        if (playerHealth != null)
+            playerHealth.Died -= OnPlayerDied;
     }
 
     private void ApplyVillageUpgrades()
@@ -55,8 +71,21 @@ public class DungeonManager : MonoBehaviour
 
     public void ReturnToVillage()
     {
+        Wallet.BankRunGold();
         onRunEnded.Invoke();
         SceneManager.LoadScene(returnSceneName);
+    }
+
+    private void OnPlayerDied()
+    {
+        Wallet.LoseRunGold(difficulty.GetGoldLostOnDeath(GameSettings.Difficulty));
+        StartCoroutine(ReturnAfterDeath());
+    }
+
+    private IEnumerator ReturnAfterDeath()
+    {
+        yield return new WaitForSeconds(deathDelay);
+        ReturnToVillage();
     }
 
     public void OnPlayerEnteredRoom(Room room)

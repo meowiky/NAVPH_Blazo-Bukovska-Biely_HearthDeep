@@ -18,17 +18,21 @@ Assets/
   Scripts/
     Characters/   pohyb, animacie a vrstvy postavy (pre hraca aj NPC)
     Combat/       zivoty, utoky, strely, mec
+    Difficulty/   obtiaznost (zatial len kolko penazi sa strati pri smrti)
     Dungeon/      generovanie dungeonu, miestnosti, schody
     Enemies/      AI nepriatelov
+    Gold/         mince z nepriatelov a ich zbieranie
     Player/       ovladanie hraca
-    UI/           HUD, health bary, cisla damage
-    Village/      budovy v dedine, ich okna, vstup do dungeonu
-  Art/            obrazky (Player, Enemies, Weapons, Wearables, Placeholders, Dungeon)
+    UI/           HUD, health bary, cisla damage, pocitadlo penazi
+    Village/      budovy v dedine, ich okna, vstup do dungeonu, Wallet
+  Art/            obrazky (Player, Enemies, Weapons, Wearables, Gold, Placeholders, Dungeon)
   Data/
     CharacterParts/     kusy postavy - telo, oblecenie, vlasy, mece
     Weapons/            Sword.asset - tiery meca
+    Village/            hodnoty budov pre kazdy tier
     DungeonConfig.asset nastavenia dungeonu
-  Prefabs/        nepriatelia, fireball, dungeon (miestnosti, schody), UI (HUD, DamagePopup)
+    Difficulty.asset    kolko % penazi sa strati pri smrti
+  Prefabs/        nepriatelia, fireball, dungeon (miestnosti, schody), Pickups (minca), UI (HUD, DamagePopup)
   Scenes/         SampleScene (test), Dungeon, Village
   Shaders/, Materials/   shader na farbenie oblecenia, obrys cisel damage
   TextMesh Pro/   pismo a shadery pre text (TMP Essentials), netreba menit
@@ -78,17 +82,19 @@ Mec: `Assets/Data/Weapons/Sword.asset` ma 4 tiery (drevo, med, zelezo, zlato), d
 
 Prefaby su v `Assets/Prefabs/Enemies`.
 
-| Prefab | Utok | HP |
-|---|---|---|
-| Slime | dotykom | 15 |
-| SkeletonSwordsman | mec | 20 |
-| SkeletonMage | fireball | 15 |
+| Prefab | Utok | HP | Zlato |
+|---|---|---|---|
+| Slime | dotykom | 15 | 1-2 |
+| SkeletonSwordsman | mec | 20 | 1-2 |
+| SkeletonMage | fireball | 15 | 2-3 |
 
 Nastavenia v `EnemyBrain`:
 
 - `detectRange` - odkial si vsimne hraca
 - `keepMin` / `keepMax` - v akej vzdialenosti od hraca sa drzi (blizsie cuva, dalej ide k nemu)
 - `attackRange` / `attackCooldown` - kedy a ako casto utoci
+
+Kolko zlata vypadne je v `GoldDrop` (`Min Gold`, `Max Gold`), viac v casti Peniaze.
 
 Novy nepriatel: duplikuj prefab, zmen `Body` a cisla.
 
@@ -97,6 +103,7 @@ Novy nepriatel: duplikuj prefab, zmen `Body` a cisla.
 - HUD - `Assets/Prefabs/UI/HUD.prefab`, pruh zivotov hraca vlavo hore. `PlayerHealthBar` si najde hraca cez tag Player, takze v scene musi byt hrac aj HUD.
 - Health bar nad nepriatelom - objekt `HealthBar` v prefabe nepriatela. `WorldHealthBar` zmensuje `Fill` podla HP. Vysku nastavis posunutim `HealthBar`.
 - Cisla damage - `DamageNumbers` na postave. Pri zasahu vytvori `DamagePopup`, cislo leti hore a po chvili zmizne. Hrac ma cervene, nepriatelia zlte. Farbu a vysku menis v `DamageNumbers`.
+- Peniaze - v HUD pod zivotmi. Velke cislo s mincou su peniaze z dungeonu, pod tym `Village: x` su peniaze v dedine. V dedine je pocitadlo vlavo hore (`VillageUI > Gold`). Text prepisuje `GoldCounter`, v nom nastavis `Source` (Run / Village) a `Format`.
 
 Text je cez TextMeshPro, font LiberationSans s obrysom (`Materials/DamageNumbers.mat`).
 
@@ -112,8 +119,9 @@ Ako funguje:
 4. V nom roomke sa spawnu enemies a locknu dvere.
 5. Ked su vsetci mrtvi (`Health.IsDead` alebo zniceni), dvere sa odomknu.
 6. Ked je cleared posledna miestnost, v jej strede sa objavi UP (`ExitUp`) a DOWN (`StairsDown`). Na poslednom poschodi je len UP.
-7. E na DOWN - nove poschodie (stare sa zmaze, hrac ide do novej start miestnosti). E na UP - nacita sa scena z `Return Scene` (dedina).
+7. E na DOWN - nove poschodie (stare sa zmaze, hrac ide do novej start miestnosti). E na UP - peniaze z dungeonu sa pripocitaju do dediny a nacita sa scena z `Return Scene` (dedina).
 8. Ak ma poschodie bossa, posledna nevycistena miestnost spawne len bossa namiesto nepriatelov.
+9. Ked hrac zomrie, strati cast penazi z dungeonu, zvysok sa pripocita do dediny a po 2 s sa nacita dedina.
 
 | Skript | Co robi |
 |---|---|
@@ -145,6 +153,7 @@ Nastavenia v `Assets/Data/DungeonConfig.asset`:
 - `Last Floor` - posledne poschodie, tam uz nie je DOWN
 - `Enemies` - kto sa moze spawnut. `Min Floor` / `Max Floor` - na ktorych poschodiach, `Weight` - ako casto (vacsie = castejsie)
 - `Enemies Per Room` - min a max nepriatelov v miestnosti, `Extra Enemies Per Floor` - kolko pribudne za kazde poschodie
+- `Extra Gold Per Floor` - o kolko viac zlata padne za kazde dalsie poschodie (0.25 = +25 %)
 - `Bosses` - poschodie + prefab bossa
 - `Stairs Down Prefab`, `Exit Up Prefab` - schody
 
@@ -152,8 +161,9 @@ Na objekte `Dungeon` v scene:
 
 - `Return Scene` - scena dediny (`Village`). Musi byt aj v File > Build Profiles > Scene List.
 - `On Floor Started` - zavola sa pri kazdom novom poschodi s jeho cislom (napr. heal 50 % HP)
-- `On Run Ended` - zavola sa pred navratom do dediny (napr. ulozit zlato)
-- v kode: `DungeonManager.Instance.CurrentFloor` - aktualne poschodie
+- `Difficulty` - asset s % penazi, ktore sa stratia pri smrti, `Death Delay` - kolko sekund po smrti sa nacita dedina
+- `On Run Ended` - zavola sa pred navratom do dediny (aj po smrti), peniaze su uz vtedy pripocitane
+- v kode: `DungeonManager.Instance.CurrentFloor` - aktualne poschodie, `GoldMultiplier` - nasobic zlata na tomto poschodi
 
 Nova miestnost: duplikuj `BasicRoom`, uprav a pridaj do `Basic Room Prefabs`. Velkost musi sediet s `Room Size`, otvory v strede stien (3 policka) a stred nechaj volny pre UP/DOWN.
 
@@ -175,7 +185,15 @@ Rozlozenie: hore skala so vstupom do dungeonu, pod nim namestie s Blacksmith (vl
 
 ### Tiery
 
-Kazda budova ma 4 stavy: Ruin (0), Tier 1, Tier 2, Tier 3. Vsetky zacinaju ako Ruin. Upgrade je zatial zadarmo (tlacidlo v okne), cena pribudne ked bude zlato.
+Kazda budova ma 4 stavy: Ruin (0), Tier 1, Tier 2, Tier 3. Vsetky zacinaju ako Ruin. Upgrade sa plati penazmi z dediny, ceny su na `TierUpgrade` v okne budovy (`Costs`):
+
+| Z | Na | Cena |
+|---|---|---|
+| Ruin | Tier 1 | 60 |
+| Tier 1 | Tier 2 | 200 |
+| Tier 2 | Tier 3 | 450 |
+
+Ceny su z GDD, kazda budova ma vlastne, takze sa daju zmenit zvlast. Tlacidlo ukaze cenu (napr. `Upgrade 200g`) a da sa kliknut len ked je dost penazi.
 
 Tiery drzi `VillageProgress` (`GetTier`, `Upgrade`, event `Changed`). Prezije prechod do dungeonu a spat, ale nie restart hry (zatial sa neuklada). Po zastaveni Play modu sa resetuje.
 
@@ -236,16 +254,48 @@ Ako Ruin je casino zatvorene. Tier urcuje max stavku (`Assets/Data/Village/Casin
 | 2 | 100 |
 | 3 | 250 |
 
-Peniaze su v `Wallet` (staticky): `Gold`, `Add(x)`, `TrySpend(x)`, event `Changed`. Zatial je to dummy zostatok, zacina na 100 a po zastaveni Play modu sa resetuje. Ked bude zlato, pridavat ho cez `Wallet.Add` (napr. z dropov alebo v `On Run Ended`) a casino bude fungovat bez zmeny.
+Casino hra s penazmi z dediny (`Wallet.Gold`), viac v casti Peniaze.
 
 Klikanie ide cez `EventSystem` a `Physics2DRaycaster` na kamere (projekt ma len novy Input System, `OnMouseDown` nefunguje). Nova klikatelna vec potrebuje `Collider2D` a `IPointerClickHandler`.
 
 `Dungeon` ma v `Return Scene` nastavenu `Village`, takze UP v dungeone vrati hraca do dediny.
 
+## Peniaze
+
+Su dve kopy:
+
+- peniaze v dedine (`Wallet.Gold`) - tie sa uz nestratia, platia sa nimi upgrady a casino
+- peniaze z dungeonu (`Wallet.RunGold`) - co hrac nazbiera pocas runu, kazdy run zacina na 0
+
+Do dediny sa pripocitaju az ked run skonci. Cez UP vsetky, pri smrti sa cast strati.
+
+Ako sa zbieraju:
+
+1. Ked nepriatel zomrie, `GoldDrop` z neho vyhodi mince (`Assets/Prefabs/Pickups/Gold.prefab`). 1 minca = 1 zlato.
+2. Kolko ich padne je v prefabe nepriatela v `GoldDrop` (`Min Gold`, `Max Gold`).
+3. Hlbsie poschodia davaju viac. Pocet sa vynasobi `GoldMultiplier` a zaokruhli nahor. S `Extra Gold Per Floor` 0.25 je to x1 na 1. poschodi, x1.25 na 2. az x2 na 5. (ako v GDD).
+4. Minca k hracovi priletie, ked je blizsie ako 1.5 policka (`Magnet Radius` na `GoldPickup`). Ked je miestnost vycistena, priletia vsetky mince v nej.
+5. Na zemi sa minca toci (`Spin Frames`), pri hracovi prehra `Collect Frames` a zmizne. Rychlost je `Frame Time`. Ikona v HUD a v dedine je prvy frame otacania.
+6. Co ostane lezat, sa pri zostupe na dalsie poschodie zmaze spolu s miestnostou.
+
+Smrt a obtiaznost: kolko % penazi z dungeonu sa strati je v `Assets/Data/Difficulty.asset` (Easy 50, Medium 75, Hard 100 podla GDD). Aktualna obtiaznost je v `GameSettings.Difficulty`, zatial je vzdy Medium. Ked bude obrazovka na vyber obtiaznosti, staci tam nastavit napr. `GameSettings.Difficulty = Difficulty.Hard`. HP a damage nepriatelov podla obtiaznosti este nie su.
+
+`Wallet` (staticky):
+
+- `Gold`, `Add(x)`, `TrySpend(x)` - peniaze v dedine
+- `RunGold`, `AddRunGold(x)` - peniaze z dungeonu
+- `StartRun()` - vynuluje `RunGold`, vola ho `DungeonManager` na starte
+- `LoseRunGold(percent)` - pri smrti
+- `BankRunGold()` - presunie `RunGold` do `Gold`
+- event `Changed` - pri kazdej zmene, na to sa napaja UI
+
+Hra zacina s 0 (`Wallet.StartingGold`). Zatial sa nic neuklada, po zastaveni Play modu su peniaze aj tiery zase na nule. Ked chces testovat dedinu bez hrania dungeonu, docasne zmen `StartingGold`.
+
 ## Assety
 
 - postavy, oblecenie, mece - balik Cozy People
 - slime - balik Cozy Farm
+- minca - `Art/Gold/gold_spin.png` (otacanie, 7 framov) a `gold_collect.png` (zobratie, 6 framov), 25 x 25
 - skeleton je prefarbeny char1
 - fireball je zatial len cerveny kruh
 - miestnosti a schody v dungeone su zatial len farebne stvorce (`Art/Dungeon/Square.png`)

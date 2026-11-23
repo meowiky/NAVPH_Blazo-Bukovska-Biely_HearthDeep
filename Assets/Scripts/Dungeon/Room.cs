@@ -61,6 +61,8 @@ public class Room : MonoBehaviour
 
         IsCleared = true;
         SetDoorsLocked(false);
+        foreach (GoldPickup gold in GetComponentsInChildren<GoldPickup>())
+            gold.Attract();
         manager.OnRoomCleared(this);
     }
 
