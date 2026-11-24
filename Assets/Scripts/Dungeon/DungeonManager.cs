@@ -17,9 +17,10 @@ public class DungeonManager : MonoBehaviour
     [SerializeField] private TownHallData townHall;
     [SerializeField] private ShieldmasterData shieldmaster;
 
-    [Header("Death")]
+    [Header("Run end")]
     [SerializeField] private DifficultyData difficulty;
     [SerializeField] private float deathDelay = 2f;
+    [SerializeField] private RunSummaryWindow runSummary;
 
     [Header("Events")]
     [SerializeField] private UnityEvent<int> onFloorStarted;
@@ -32,6 +33,7 @@ public class DungeonManager : MonoBehaviour
 
     public static DungeonManager Instance { get; private set; }
     public int CurrentFloor { get; private set; }
+    public int EnemiesDefeated { get; set; }
     public float GoldMultiplier => config.GetGoldMultiplier(CurrentFloor);
 
     private void Awake()
@@ -71,21 +73,44 @@ public class DungeonManager : MonoBehaviour
 
     public void ReturnToVillage()
     {
-        Wallet.BankRunGold();
-        onRunEnded.Invoke();
-        SceneManager.LoadScene(returnSceneName);
+        EndRun(RunOutcome.ReturnedSafely, Wallet.RunGold, 0);
+    }
+
+    // TODO call this for beating final boss
+    public void WinRun()
+    {
+        EndRun(RunOutcome.Victory, Wallet.RunGold, 0);
     }
 
     private void OnPlayerDied()
     {
-        Wallet.LoseRunGold(difficulty.GetGoldLostOnDeath(GameSettings.Difficulty));
-        StartCoroutine(ReturnAfterDeath());
+        int collected = Wallet.RunGold;
+        int lost = Wallet.LoseRunGold(difficulty.GetGoldLostOnDeath(GameSettings.Difficulty));
+        StartCoroutine(EndRunAfterDeath(collected, lost));
     }
 
-    private IEnumerator ReturnAfterDeath()
+    private IEnumerator EndRunAfterDeath(int collected, int lost)
     {
         yield return new WaitForSeconds(deathDelay);
-        ReturnToVillage();
+        EndRun(RunOutcome.Died, collected, lost);
+    }
+
+    private void EndRun(RunOutcome outcome, int collected, int lost)
+    {
+        int banked = Wallet.RunGold;
+        Wallet.BankRunGold();
+        onRunEnded.Invoke();
+
+        // freezing the dungeon becasuse enemies were running around
+        Time.timeScale = 0f;
+        runSummary.Show(outcome, CurrentFloor, EnemiesDefeated, collected, lost, banked, Wallet.Gold);
+    }
+
+    public void LoadReturnScene()
+    {
+        // stays frozen, needs to unfreze
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(returnSceneName);
     }
 
     public void OnPlayerEnteredRoom(Room room)

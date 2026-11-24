@@ -55,7 +55,9 @@ public class Room : MonoBehaviour
         if (!EncounterStarted || IsCleared)
             return;
 
+        int alive = enemies.Count;
         enemies.RemoveAll(e => e == null || e.IsDead);
+        manager.EnemiesDefeated += alive - enemies.Count;
         if (enemies.Count > 0)
             return;
 

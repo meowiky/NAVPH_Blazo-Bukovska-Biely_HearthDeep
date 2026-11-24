@@ -103,6 +103,7 @@ Novy nepriatel: duplikuj prefab, zmen `Body` a cisla.
 - HUD - `Assets/Prefabs/UI/HUD.prefab`, pruh zivotov hraca vlavo hore. `PlayerHealthBar` si najde hraca cez tag Player, takze v scene musi byt hrac aj HUD.
 - Health bar nad nepriatelom - objekt `HealthBar` v prefabe nepriatela. `WorldHealthBar` zmensuje `Fill` podla HP. Vysku nastavis posunutim `HealthBar`.
 - Cisla damage - `DamageNumbers` na postave. Pri zasahu vytvori `DamagePopup`, cislo leti hore a po chvili zmizne. Hrac ma cervene, nepriatelia zlte. Farbu a vysku menis v `DamageNumbers`.
+- Run summary - `Assets/Prefabs/UI/RunSummary.prefab`, popup na konci runu (viac v casti Dungeon).
 - Peniaze - v HUD pod zivotmi. Velke cislo s mincou su peniaze z dungeonu, pod tym `Village: x` su peniaze v dedine. V dedine je pocitadlo vlavo hore (`VillageUI > Gold`). Text prepisuje `GoldCounter`, v nom nastavis `Source` (Run / Village) a `Format`.
 
 Text je cez TextMeshPro, font LiberationSans s obrysom (`Materials/DamageNumbers.mat`).
@@ -119,9 +120,19 @@ Ako funguje:
 4. V nom roomke sa spawnu enemies a locknu dvere.
 5. Ked su vsetci mrtvi (`Health.IsDead` alebo zniceni), dvere sa odomknu.
 6. Ked je cleared posledna miestnost, v jej strede sa objavi UP (`ExitUp`) a DOWN (`StairsDown`). Na poslednom poschodi je len UP.
-7. E na DOWN - nove poschodie (stare sa zmaze, hrac ide do novej start miestnosti). E na UP - peniaze z dungeonu sa pripocitaju do dediny a nacita sa scena z `Return Scene` (dedina).
+7. E na DOWN - nove poschodie (stare sa zmaze, hrac ide do novej start miestnosti). E na UP - peniaze z dungeonu sa pripocitaju do dediny a ukaze sa run summary.
 8. Ak ma poschodie bossa, posledna nevycistena miestnost spawne len bossa namiesto nepriatelov.
-9. Ked hrac zomrie, strati cast penazi z dungeonu, zvysok sa pripocita do dediny a po 2 s sa nacita dedina.
+9. Ked hrac zomrie, hned strati cast penazi z dungeonu, po 2 s sa zvysok pripocita do dediny a ukaze sa run summary.
+10. Run summary zastavi hru. CONTINUE nacita scenu z `Return Scene` (village).
+
+Run summary (`RunSummaryWindow` na prefabe `RunSummary`, v scene je vypnuty):
+
+- vysledok: RETURNED SAFELY (up), DIED (death), VICTORY (TODO)
+- Deepest floor - poschodie, na ktorom run skoncil
+- Enemies defeated - kolko nepriatelov zomrelo (pocita `Room`)
+- Gold collected / Gold lost / Gold banked - peniaze z dungeonu, kolko sa stratilo pri smrti a kolko islo do dediny
+- New banked total - vsetky peniaze v dedine po pripocitani
+- prefab ma vlastny `EventSystem`, lebo v Dungeon scene ziadny nie je a bez neho sa neda kliknut na CONTINUE
 
 | Skript | Co robi |
 |---|---|
@@ -161,9 +172,10 @@ Na objekte `Dungeon` v scene:
 
 - `Return Scene` - scena dediny (`Village`). Musi byt aj v File > Build Profiles > Scene List.
 - `On Floor Started` - zavola sa pri kazdom novom poschodi s jeho cislom (napr. heal 50 % HP)
-- `Difficulty` - asset s % penazi, ktore sa stratia pri smrti, `Death Delay` - kolko sekund po smrti sa nacita dedina
-- `On Run Ended` - zavola sa pred navratom do dediny (aj po smrti), peniaze su uz vtedy pripocitane
-- v kode: `DungeonManager.Instance.CurrentFloor` - aktualne poschodie, `GoldMultiplier` - nasobic zlata na tomto poschodi
+- `Difficulty` - asset s % penazi, ktore sa stratia pri smrti, `Death Delay` - kolko sekund po smrti sa ukaze run summary
+- `Run Summary` - popup na konci runu (objekt `RunSummary` v scene)
+- `On Run Ended` - zavola sa ked sa ukaze run summary (aj po smrti), peniaze su uz vtedy pripocitane
+- v kode: `DungeonManager.Instance.CurrentFloor` - aktualne poschodie, `GoldMultiplier` - nasobok goldu na tomto poschodi, `EnemiesDefeated` - kolko nepriatelov zomrelo v tomto rune
 
 Nova miestnost: duplikuj `BasicRoom`, uprav a pridaj do `Basic Room Prefabs`. Velkost musi sediet s `Room Size`, otvory v strede stien (3 policka) a stred nechaj volny pre UP/DOWN.
 
