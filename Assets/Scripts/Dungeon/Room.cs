@@ -44,7 +44,10 @@ public class Room : MonoBehaviour
                 position += (Vector3)Random.insideUnitCircle;
 
             GameObject enemy = Instantiate(enemyPrefabs[i], position, Quaternion.identity, transform);
-            enemies.Add(enemy.GetComponent<Health>());
+            Health health = enemy.GetComponent<Health>();
+            health.SetMaxHealth(Mathf.RoundToInt(health.MaxHealth * manager.HealthMultiplier));
+            health.DamageMultiplier = manager.DamageMultiplier;
+            enemies.Add(health);
         }
 
         SetDoorsLocked(true);

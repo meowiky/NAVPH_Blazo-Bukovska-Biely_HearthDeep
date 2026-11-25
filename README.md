@@ -18,7 +18,7 @@ Assets/
   Scripts/
     Characters/   pohyb, animacie a vrstvy postavy (pre hraca aj NPC)
     Combat/       zivoty, utoky, strely, mec
-    Difficulty/   obtiaznost (zatial len kolko penazi sa strati pri smrti)
+    Difficulty/   obtiaznost - strata penazi pri smrti, HP / damage / gold nepriatelov
     Dungeon/      generovanie dungeonu, miestnosti, schody
     Enemies/      AI nepriatelov
     Gold/         mince z nepriatelov a ich zbieranie
@@ -31,7 +31,7 @@ Assets/
     Weapons/            Sword.asset - tiery meca
     Village/            hodnoty budov pre kazdy tier
     DungeonConfig.asset nastavenia dungeonu
-    Difficulty.asset    kolko % penazi sa strati pri smrti
+    Difficulty.asset    obtiaznost - % penazi stratenych pri smrti, nasobky HP / damage / gold
   Prefabs/        nepriatelia, fireball, dungeon (miestnosti, schody), Pickups (minca), UI (HUD, DamagePopup)
   Scenes/         SampleScene (test), Dungeon, Village
   Shaders/, Materials/   shader na farbenie oblecenia, obrys cisel damage
@@ -164,7 +164,7 @@ Nastavenia v `Assets/Data/DungeonConfig.asset`:
 - `Last Floor` - posledne poschodie, tam uz nie je DOWN
 - `Enemies` - kto sa moze spawnut. `Min Floor` / `Max Floor` - na ktorych poschodiach, `Weight` - ako casto (vacsie = castejsie)
 - `Enemies Per Room` - min a max nepriatelov v miestnosti, `Extra Enemies Per Floor` - kolko pribudne za kazde poschodie
-- `Extra Gold Per Floor` - o kolko viac zlata padne za kazde dalsie poschodie (0.25 = +25 %)
+- `Extra Health Per Floor`, `Extra Damage Per Floor`, `Extra Gold Per Floor` - o kolko % viac HP, damage a goldu maju nepriatelia za kazde dalsie poschodie (0.1 = +10 %, 0.25 = +25 %)
 - `Bosses` - poschodie + prefab bossa
 - `Stairs Down Prefab`, `Exit Up Prefab` - schody
 
@@ -172,10 +172,10 @@ Na objekte `Dungeon` v scene:
 
 - `Return Scene` - scena dediny (`Village`). Musi byt aj v File > Build Profiles > Scene List.
 - `On Floor Started` - zavola sa pri kazdom novom poschodi s jeho cislom (napr. heal 50 % HP)
-- `Difficulty` - asset s % penazi, ktore sa stratia pri smrti, `Death Delay` - kolko sekund po smrti sa ukaze run summary
+- `Difficulty` - asset obtiaznosti (strata penazi pri smrti, nasobky pre nepriatelov), `Death Delay` - kolko sekund po smrti sa ukaze run summary
 - `Run Summary` - popup na konci runu (objekt `RunSummary` v scene)
 - `On Run Ended` - zavola sa ked sa ukaze run summary (aj po smrti), peniaze su uz vtedy pripocitane
-- v kode: `DungeonManager.Instance.CurrentFloor` - aktualne poschodie, `GoldMultiplier` - nasobok goldu na tomto poschodi, `EnemiesDefeated` - kolko nepriatelov zomrelo v tomto rune
+- v kode: `DungeonManager.Instance.CurrentFloor` - aktualne poschodie, `HealthMultiplier` / `DamageMultiplier` / `GoldMultiplier` - nasobky pre nepriatelov na tomto poschodi (poschodie x obtiaznost), `EnemiesDefeated` - kolko nepriatelov zomrelo v tomto rune
 
 Nova miestnost: duplikuj `BasicRoom`, uprav a pridaj do `Basic Room Prefabs`. Velkost musi sediet s `Room Size`, otvory v strede stien (3 policka) a stred nechaj volny pre UP/DOWN.
 
@@ -285,12 +285,12 @@ Ako sa zbieraju:
 
 1. Ked nepriatel zomrie, `GoldDrop` z neho vyhodi mince (`Assets/Prefabs/Pickups/Gold.prefab`). 1 minca = 1 zlato.
 2. Kolko ich padne je v prefabe nepriatela v `GoldDrop` (`Min Gold`, `Max Gold`).
-3. Hlbsie poschodia davaju viac. Pocet sa vynasobi `GoldMultiplier` a zaokruhli nahor. S `Extra Gold Per Floor` 0.25 je to x1 na 1. poschodi, x1.25 na 2. az x2 na 5. (ako v GDD).
+3. Hlbsie poschodia davaju viac. Pocet sa vynasobi `GoldMultiplier` a zaokruhli nahor. S `Extra Gold Per Floor` 0.25 je to x1 na 1. poschodi, x1.25 na 2. az x2 na 5. (ako v GDD), potom sa to este vynasobi obtiaznostou.
 4. Minca k hracovi priletie, ked je blizsie ako 1.5 policka (`Magnet Radius` na `GoldPickup`). Ked je miestnost vycistena, priletia vsetky mince v nej.
 5. Na zemi sa minca toci (`Spin Frames`), pri hracovi prehra `Collect Frames` a zmizne. Rychlost je `Frame Time`. Ikona v HUD a v dedine je prvy frame otacania.
 6. Co ostane lezat, sa pri zostupe na dalsie poschodie zmaze spolu s miestnostou.
 
-Smrt a obtiaznost: kolko % penazi z dungeonu sa strati je v `Assets/Data/Difficulty.asset` (Easy 50, Medium 75, Hard 100 podla GDD). Aktualna obtiaznost je v `GameSettings.Difficulty`, zatial je vzdy Medium. Ked bude obrazovka na vyber obtiaznosti, staci tam nastavit napr. `GameSettings.Difficulty = Difficulty.Hard`. HP a damage nepriatelov podla obtiaznosti este nie su.
+Smrt a obtiaznost: kolko % penazi z dungeonu sa strati je v `Assets/Data/Difficulty.asset` (Easy 50, Medium 75, Hard 100 podla GDD). Aktualna obtiaznost je v `GameSettings.Difficulty`, zatial je vzdy Medium. Ked bude obrazovka na vyber obtiaznosti, staci tam nastavit napr. `GameSettings.Difficulty = Difficulty.Hard`.
 
 `Wallet` (staticky):
 
@@ -302,6 +302,17 @@ Smrt a obtiaznost: kolko % penazi z dungeonu sa strati je v `Assets/Data/Difficu
 - event `Changed` - pri kazdej zmene, na to sa napaja UI
 
 Hra zacina s 0 (`Wallet.StartingGold`). Zatial sa nic neuklada, po zastaveni Play modu su peniaze aj tiery zase na nule. Ked chces testovat dedinu bez hrania dungeonu, docasne zmen `StartingGold`.
+
+## Scaling nepriatelov
+
+Ked `Room` spawne nepriatela, vynasobi mu HP a damage, a `GoldDrop` vynasobi zlato. Nasobok = poschodie x obtiaznost.
+
+- poschodie - `DungeonConfig`: `Extra Health / Damage / Gold Per Floor`. 1. poschodie je x1, kazde dalsie prida tolko % (0.1 = +10 %).
+- obtiaznost - `Difficulty.asset`: nasobok pre Easy / Medium / Hard (HP a damage 0.75 / 1 / 1.25 podla GDD, gold zatial tiez 0.75 / 1 / 1.25).
+
+Priklad: Hard, 3. poschodie, `Extra Health Per Floor` 0.1 -> HP x 1.2 x 1.25 = x1.5. Slime s 15 HP ma 22 HP (zaokruhlene).
+
+Damage: `Health.DamageMultiplier` nasobi damage, ktory postava dava. Pouziva ho mec (`MeleeAttack`), fireball (`ProjectileAttack`) aj dotyk (`ContactDamage`). Hrac ma vzdy 1.
 
 ## Assety
 

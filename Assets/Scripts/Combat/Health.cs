@@ -15,6 +15,7 @@ public class Health : MonoBehaviour
     public int MaxHealth => maxHealth;
     public int DamageReduction => damageReduction;
     public int Current { get; private set; }
+    public float DamageMultiplier { get; set; } = 1f;
     public bool IsDead => Current <= 0;
 
     public event Action<int> Damaged;

@@ -36,7 +36,9 @@ public class DungeonConfig : ScriptableObject
     [SerializeField] private Vector2Int enemiesPerRoom = new(2, 4);
     [SerializeField] private float extraEnemiesPerFloor = 0.5f;
 
-    [Header("Gold")]
+    [Header("Scaling per floor (0.1 = +10 % each floor)")]
+    [SerializeField] private float extraHealthPerFloor = 0.1f;
+    [SerializeField] private float extraDamagePerFloor = 0.1f;
     [SerializeField] private float extraGoldPerFloor = 0.25f;
 
     [Header("Bosses")]
@@ -54,6 +56,8 @@ public class DungeonConfig : ScriptableObject
 
     public int GetRoomCount(int floor) => Mathf.Min(baseRoomCount + (floor - 1) * roomsPerFloor, maxRoomCount);
 
+    public float GetHealthMultiplier(int floor) => 1f + (floor - 1) * extraHealthPerFloor;
+    public float GetDamageMultiplier(int floor) => 1f + (floor - 1) * extraDamagePerFloor;
     public float GetGoldMultiplier(int floor) => 1f + (floor - 1) * extraGoldPerFloor;
 
     public Room GetRandomBasicRoom() => basicRoomPrefabs[Random.Range(0, basicRoomPrefabs.Length)];

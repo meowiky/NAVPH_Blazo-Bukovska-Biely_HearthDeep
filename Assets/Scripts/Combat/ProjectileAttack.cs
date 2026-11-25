@@ -10,6 +10,6 @@ public class ProjectileAttack : CharacterAttack
     protected override void Perform(Vector2 direction)
     {
         Projectile projectile = Instantiate(projectilePrefab, (Vector2)transform.position + origin, Quaternion.identity);
-        projectile.Launch(direction, damage, OwnHealth.Team);
+        projectile.Launch(direction, Mathf.RoundToInt(damage * OwnHealth.DamageMultiplier), OwnHealth.Team);
     }
 }

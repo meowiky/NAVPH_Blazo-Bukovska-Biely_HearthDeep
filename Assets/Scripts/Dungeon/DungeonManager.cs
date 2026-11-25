@@ -34,7 +34,9 @@ public class DungeonManager : MonoBehaviour
     public static DungeonManager Instance { get; private set; }
     public int CurrentFloor { get; private set; }
     public int EnemiesDefeated { get; set; }
-    public float GoldMultiplier => config.GetGoldMultiplier(CurrentFloor);
+    public float HealthMultiplier => config.GetHealthMultiplier(CurrentFloor) * difficulty.GetHealthMultiplier(GameSettings.Difficulty);
+    public float DamageMultiplier => config.GetDamageMultiplier(CurrentFloor) * difficulty.GetDamageMultiplier(GameSettings.Difficulty);
+    public float GoldMultiplier => config.GetGoldMultiplier(CurrentFloor) * difficulty.GetGoldMultiplier(GameSettings.Difficulty);
 
     private void Awake()
     {

@@ -25,7 +25,7 @@ public class ContactDamage : MonoBehaviour
         if (target == null || target.Team == health.Team)
             return;
 
-        target.TakeDamage(damage);
+        target.TakeDamage(Mathf.RoundToInt(damage * health.DamageMultiplier));
         nextHitTime = Time.time + cooldown;
         if (animator != null)
             animator.PlayAttack();

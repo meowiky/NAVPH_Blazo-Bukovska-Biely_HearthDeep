@@ -56,7 +56,7 @@ public class MeleeAttack : CharacterAttack
 
             Vector2 toTarget = (Vector2)hit.bounds.center - center;
             if (Vector2.Angle(forward, toTarget) <= arcAngle * 0.5f)
-                target.TakeDamage(current.Damage);
+                target.TakeDamage(Mathf.RoundToInt(current.Damage * OwnHealth.DamageMultiplier));
         }
     }
 
