@@ -22,6 +22,17 @@ public static class VillageProgress
         Changed?.Invoke(building);
     }
 
+    public static int[] GetTiers() => (int[])tiers.Clone();
+
+    public static void Restore(int[] saved)
+    {
+        for (int i = 0; i < tiers.Length; i++)
+            tiers[i] = saved != null && i < saved.Length ? Mathf.Clamp(saved[i], 0, MaxTier) : 0;
+
+        foreach (BuildingType building in Enum.GetValues(typeof(BuildingType)))
+            Changed?.Invoke(building);
+    }
+
     // Domain reload is disabled in this project, so statics survive between play sessions unless reset here.
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetProgress()

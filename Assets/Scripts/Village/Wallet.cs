@@ -59,6 +59,13 @@ public static class Wallet
         Changed?.Invoke();
     }
 
+    public static void Restore(int gold)
+    {
+        Gold = Mathf.Max(0, gold);
+        RunGold = 0;
+        Changed?.Invoke();
+    }
+
     // Domain reload is disabled in this project, so statics survive between play sessions unless reset here.
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetWallet()
