@@ -34,6 +34,11 @@ public class Health : MonoBehaviour
         Changed?.Invoke();
     }
 
+    public void SetInvulnerable(float seconds)
+    {
+        invulnerableUntil = Time.time + seconds;
+    }
+
     public void SetDamageReduction(int percent)
     {
         damageReduction = Mathf.Clamp(percent, 0, 100);

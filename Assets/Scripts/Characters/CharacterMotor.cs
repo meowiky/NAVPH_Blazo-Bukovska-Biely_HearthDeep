@@ -13,6 +13,7 @@ public class CharacterMotor : MonoBehaviour
     public FacingDirection Facing { get; private set; } = FacingDirection.Down;
     public bool IsMoving => moveDirection.sqrMagnitude > 0.01f;
     public bool IsLocked { get; private set; }
+    public float SpeedMultiplier { get; set; } = 1f;
 
     public Vector2 FacingVector => Facing switch
     {
@@ -51,7 +52,7 @@ public class CharacterMotor : MonoBehaviour
 
     private void FixedUpdate()
     {
-        rb.linearVelocity = moveDirection * moveSpeed;
+        rb.linearVelocity = moveDirection * moveSpeed * SpeedMultiplier;
     }
 
     private static FacingDirection ToFacing(Vector2 direction)

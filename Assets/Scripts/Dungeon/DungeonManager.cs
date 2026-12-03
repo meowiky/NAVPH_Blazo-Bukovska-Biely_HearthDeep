@@ -38,6 +38,12 @@ public class DungeonManager : MonoBehaviour
     public float DamageMultiplier => config.GetDamageMultiplier(CurrentFloor) * difficulty.GetDamageMultiplier(GameSettings.Difficulty);
     public float GoldMultiplier => config.GetGoldMultiplier(CurrentFloor) * difficulty.GetGoldMultiplier(GameSettings.Difficulty);
 
+    public void ScaleEnemy(Health enemy)
+    {
+        enemy.SetMaxHealth(Mathf.RoundToInt(enemy.MaxHealth * HealthMultiplier));
+        enemy.DamageMultiplier = DamageMultiplier;
+    }
+
     private void Awake()
     {
         Instance = this;

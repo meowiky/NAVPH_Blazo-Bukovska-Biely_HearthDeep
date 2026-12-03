@@ -127,7 +127,7 @@ Ako funguje:
 
 Run summary (`RunSummaryWindow` na prefabe `RunSummary`, v scene je vypnuty):
 
-- vysledok: RETURNED SAFELY (up), DIED (death), VICTORY (TODO)
+- vysledok: RETURNED SAFELY (up), DIED (death), VICTORY (po zabiti finalneho bossa)
 - Deepest floor - poschodie, na ktorom run skoncil
 - Enemies defeated - kolko nepriatelov zomrelo (pocita `Room`)
 - Gold collected / Gold lost / Gold banked - peniaze z dungeonu, kolko sa stratilo pri smrti a kolko islo do dediny
@@ -313,6 +313,26 @@ Ked `Room` spawne nepriatela, vynasobi mu HP a damage, a `GoldDrop` vynasobi zla
 Priklad: Hard, 3. poschodie, `Extra Health Per Floor` 0.1 -> HP x 1.2 x 1.25 = x1.5. Slime s 15 HP ma 22 HP (zaokruhlene).
 
 Damage: `Health.DamageMultiplier` nasobi damage, ktory postava dava. Pouziva ho mec (`MeleeAttack`), fireball (`ProjectileAttack`) aj dotyk (`ContactDamage`). Hrac ma vzdy 1.
+
+## Finalny boss
+
+Prefab `Assets/Prefabs/Enemies/FinalBoss.prefab`, skript `FinalBoss`. V `DungeonConfig > Bosses` je na poslednom poschodi (`Last Floor`, zatial 5, neskor 21). Spawne sa v poslednej nevycistenej miestnosti. HP a damage sa mu nasobia ako ostatnym (poschodie x obtiaznost).
+
+1. faza (nad 50 % HP), bez bomb:
+- ide k hracovi
+- charge - kazdych 6 s zastane, pod nim sa ukaze cerveny kruh (1 s) a potom sa rozbehne rovno na hraca. Ked hraca trafi, da `Charge Damage`. Da sa uhnut.
+- summon - kazdych 12 s privola 2 nepriatelov (`Summon Prefabs`). Miestnost na nich neceka, len na bossa.
+
+Pri 50 % HP: na 1.5 s je nesmrtelny a stoji, vypne sa `Phase1Visual` a zapne `Phase2Visual`.
+
+2. faza:
+- drzi sa 4 - 6 policok od hraca, je o 30 % rychlejsi
+- bomby - kazdych 3 s hodi 1 - 3 bomby (`Bomb`). Prva leti na hraca, dalsie okolo. Bomba dopadne, 1 s ukazuje cerveny kruh a potom vybuchne - zrani vsetko v kruhu.
+- kruh striel - kazdych 5 s vystreli 8 fireballov do vsetkych stran
+
+Smrt: `DungeonManager.Instance.WinRun()` - run summary s VICTORY.
+
+Vsetky casy a damage su na komponente `FinalBoss` v prefabe.
 
 ## Assety
 

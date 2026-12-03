@@ -45,8 +45,7 @@ public class Room : MonoBehaviour
 
             GameObject enemy = Instantiate(enemyPrefabs[i], position, Quaternion.identity, transform);
             Health health = enemy.GetComponent<Health>();
-            health.SetMaxHealth(Mathf.RoundToInt(health.MaxHealth * manager.HealthMultiplier));
-            health.DamageMultiplier = manager.DamageMultiplier;
+            manager.ScaleEnemy(health);
             enemies.Add(health);
         }
 
