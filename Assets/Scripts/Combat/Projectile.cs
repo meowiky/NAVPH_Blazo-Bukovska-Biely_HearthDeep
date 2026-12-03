@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody2D))]
@@ -8,14 +9,17 @@ public class Projectile : MonoBehaviour
     [SerializeField] private float lifetime = 3f;
 
     private Rigidbody2D rb;
+    private CircleCollider2D circle;
     private int damage;
     private Team team;
+    private readonly List<Collider2D> startWalls = new();
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         rb.bodyType = RigidbodyType2D.Kinematic;
-        GetComponent<CircleCollider2D>().isTrigger = true;
+        circle = GetComponent<CircleCollider2D>();
+        circle.isTrigger = true;
     }
 
     public void Launch(Vector2 direction, int damage, Team team)
@@ -23,6 +27,7 @@ public class Projectile : MonoBehaviour
         this.damage = damage;
         this.team = team;
         rb.linearVelocity = direction.normalized * speed;
+        startWalls.AddRange(Physics2D.OverlapCircleAll(transform.position, circle.radius * transform.lossyScale.x));
         Destroy(gameObject, lifetime);
     }
 
@@ -39,7 +44,7 @@ public class Projectile : MonoBehaviour
             return;
         }
 
-        if (!other.isTrigger)
+        if (!other.isTrigger && !startWalls.Contains(other))
             Destroy(gameObject);
     }
 }

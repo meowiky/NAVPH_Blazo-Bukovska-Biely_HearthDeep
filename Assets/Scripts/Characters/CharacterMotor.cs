@@ -9,6 +9,8 @@ public class CharacterMotor : MonoBehaviour
 
     private Rigidbody2D rb;
     private Vector2 moveDirection;
+    private Vector2 knockbackVelocity;
+    private float knockbackUntil;
 
     public FacingDirection Facing { get; private set; } = FacingDirection.Down;
     public bool IsMoving => moveDirection.sqrMagnitude > 0.01f;
@@ -50,9 +52,15 @@ public class CharacterMotor : MonoBehaviour
             moveDirection = Vector2.zero;
     }
 
+    public void Knockback(Vector2 velocity, float duration)
+    {
+        knockbackVelocity = velocity;
+        knockbackUntil = Time.time + duration;
+    }
+
     private void FixedUpdate()
     {
-        rb.linearVelocity = moveDirection * moveSpeed * SpeedMultiplier;
+        rb.linearVelocity = Time.time < knockbackUntil ? knockbackVelocity : moveDirection * moveSpeed * SpeedMultiplier;
     }
 
     private static FacingDirection ToFacing(Vector2 direction)

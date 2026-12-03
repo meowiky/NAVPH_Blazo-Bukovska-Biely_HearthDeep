@@ -1,18 +1,25 @@
 using UnityEngine;
 
 [RequireComponent(typeof(Health))]
+[RequireComponent(typeof(CharacterMotor))]
 public class ContactDamage : MonoBehaviour
 {
     [SerializeField] private int damage = 10;
     [SerializeField] private float cooldown = 1f;
 
+    [Header("Bounce back after a hit")]
+    [SerializeField] private float bounceSpeed = 4f;
+    [SerializeField] private float bounceTime = 0.2f;
+
     private Health health;
+    private CharacterMotor motor;
     private CharacterSpriteAnimator animator;
     private float nextHitTime;
 
     private void Awake()
     {
         health = GetComponent<Health>();
+        motor = GetComponent<CharacterMotor>();
         animator = GetComponentInChildren<CharacterSpriteAnimator>();
     }
 
@@ -27,6 +34,9 @@ public class ContactDamage : MonoBehaviour
 
         target.TakeDamage(Mathf.RoundToInt(damage * health.DamageMultiplier));
         nextHitTime = Time.time + cooldown;
+
+        Vector2 away = transform.position - target.transform.position;
+        motor.Knockback(away.normalized * bounceSpeed, bounceTime);
         if (animator != null)
             animator.PlayAttack();
     }

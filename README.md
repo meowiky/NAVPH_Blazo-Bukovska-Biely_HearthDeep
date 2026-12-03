@@ -50,7 +50,7 @@ Postava    Rigidbody2D, CapsuleCollider2D, CharacterMotor, Health, utok, mozog
    └─ ...
 ```
 
-- `CharacterMotor` hybe postavou. Nic nerozhoduje, len dostane smer.
+- `CharacterMotor` hybe postavou. Nic nerozhoduje, len dostane smer. `Knockback(rychlost, cas)` ju na chvilu odhodi bez ohladu na smer.
 - Mozog rozhoduje kam ist a kedy utocit. Hrac ma `PlayerInputHandler`, nepriatel `EnemyBrain`.
 - `CharacterSpriteAnimator` kazdy frame povie vrstvam aky sprite maju ukazat (chodza alebo utok).
 - `CharacterLayer` je jedna vrstva - telo, tricko, vlasy, mec. Ma `Part` a `Color`.
@@ -71,10 +71,11 @@ Hrac nie je prefab, je v `SampleScene` aj v `Dungeon` ako samostatna kopia. Ked 
   - `Damage Reduction` - kolko % damage odrazi (0-100), min. 1 damage za zasah. Hracovi ho nastavuje Shieldmaster.
   - `SetMaxHealth(x)` nastavi max HP a doplni zivoty.
 - `CharacterAttack` - zaklad pre utoky. Zastavi postavu, pusti animaciu a po `actionDelay` urobi utok.
-  - `MeleeAttack` - mec, zasiahne vsetko pred postavou v dosahu
+  - `MeleeAttack` - mec, zasiahne vsetko pred postavou v dosahu. Ci je ciel pred postavou, sa meria od stredu jej collidera, takze trafi aj nepriatela, ktory sa na nu nalepi.
+    - `knockbackSpeed` / `knockbackTime` - ako silno a dlho zasiahnuteho odhodi (hrac 5 / 0.15 s, SkeletonSwordsman 0, aby neodhadzoval hraca)
   - `ProjectileAttack` - hodi strelu
-- `ContactDamage` - zranuje dotykom (slime)
-- `Projectile` - strela, leti rovno, zmizne po zasahu alebo po 3 s
+- `ContactDamage` - zranuje dotykom (slime). Po zasahu sa odrazi od hraca (`bounceSpeed` / `bounceTime`), aby na nom nevisel cely cas
+- `Projectile` - strela, leti rovno, zmizne po zasahu alebo po 3 s. Stenu, v ktorej sa spawnla, ignoruje, takze z nej vyleti
 
 Mec: `Assets/Data/Weapons/Sword.asset` ma 4 tiery (drevo, med, zelezo, zlato), damage a reach su z GDD. Tier sa meni na postave v `MeleeAttack > Tier` alebo v kode `meleeAttack.Tier = 2`. S tierom sa zmeni aj farba meca.
 
@@ -93,6 +94,7 @@ Nastavenia v `EnemyBrain`:
 - `detectRange` - odkial si vsimne hraca
 - `keepMin` / `keepMax` - v akej vzdialenosti od hraca sa drzi (blizsie cuva, dalej ide k nemu)
 - `attackRange` / `attackCooldown` - kedy a ako casto utoci
+- `wallDistance` - pri cuvani kontroluje, ci nema stenu blizsie ako toto. Ak ano, skusi uhnut o 45° a potom o 90°, takze ide popri stene. Ked je zaseknuty v rohu, stoji a utoci
 
 Kolko zlata vypadne je v `GoldDrop` (`Min Gold`, `Max Gold`), viac v casti Peniaze.
 

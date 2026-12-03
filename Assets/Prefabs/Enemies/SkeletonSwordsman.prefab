@@ -153,6 +153,8 @@ MonoBehaviour:
   weaponLayer: {fileID: 4408889317637367815}
   arcAngle: 120
   origin: {x: 0, y: 0.3}
+  knockbackSpeed: 0
+  knockbackTime: 0.15
 --- !u!114 &2985773334381469894
 MonoBehaviour:
   m_ObjectHideFlags: 0
