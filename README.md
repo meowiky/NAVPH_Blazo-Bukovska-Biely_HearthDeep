@@ -149,14 +149,24 @@ Miestnost (`Assets/Prefabs/Dungeon/BasicRoom`):
 
 ```
 BasicRoom      BoxCollider2D (trigger, hrac vosiel dnu), Room
-├─ Floor
+├─ Tiles       Grid
+│  ├─ Floor    tilemapa so zemou
+│  └─ Walls    tilemapa so stenami, bez colliderov
 ├─ North / East / South / West   RoomDoor
-│  ├─ Wall A, Wall B   stena okolo prechodu
-│  ├─ Wall Plug        zaplata otvoru, ked tam nie je sused
+│  ├─ Wall A, Wall B   collider steny okolo prechodu (neviditelny, stenu kresli Walls)
+│  ├─ Wall Plug        zaplata otvoru, ked tam nie je sused (2 dlazdice steny a 2 dlazdice zeme pred nou)
 │  └─ Door             zamknute dvere pocas boja
 └─ Spawn Points        kde sa spawnu nepriatelia
 ```
-Kazda cela stena ma 3 casti, kus steny, dieru a dalsi kus steny. Diera je bud prechodna, docasne zatvorena dverami alebo permanentne zatvorena kusom steny -> wall plug
+Kazda cela stena ma 3 casti, kus steny, dieru a dalsi kus steny. Diera je bud prechodna, docasne zatvorena dverami alebo permanentne zatvorena kusom steny -> wall plug. Diera ma 2 policka.
+
+Vzhlad miestnosti:
+
+- tileset `Art/Dungeon/Dungeon_Tileset.png`, dlazdice 16 x 16 px, PPU 16, takze 1 dlazdica = 1 policko. Miestnost ma 18 x 12 dlazdic.
+- Tile assety su v `Art/Dungeon/Tiles`. Miestnost sa da prekreslit cez Tile Palette na tilemape `Tiles/Floor` alebo `Tiles/Walls` v prefabe.
+- na zem v strede pouzivaj dlazdice 6-9, 16-19, 22 a 23. Ostatne maju v tilesete vedla seba priehladne pixely alebo tien a na hranach dlazdic potom vidno ciary.
+- dvere su vyrezane z toho isteho tilesetu: `door_front` hore a dole (2 x 1), `door_side_east` a `door_side_west` na bokoch (1 x 2).
+- kamera v Dungeon scene ma pozadie vo farbe tmy z tilesetu (#25131a), aby medzi miestnostami nebolo modro.
 
 Nastavenia v `Assets/Data/DungeonConfig.asset`:
 
@@ -179,7 +189,7 @@ Na objekte `Dungeon` v scene:
 - `On Run Ended` - zavola sa ked sa ukaze run summary (aj po smrti), peniaze su uz vtedy pripocitane
 - v kode: `DungeonManager.Instance.CurrentFloor` - aktualne poschodie, `HealthMultiplier` / `DamageMultiplier` / `GoldMultiplier` - nasobky pre nepriatelov na tomto poschodi (poschodie x obtiaznost), `EnemiesDefeated` - kolko nepriatelov zomrelo v tomto rune
 
-Nova miestnost: duplikuj `BasicRoom`, uprav a pridaj do `Basic Room Prefabs`. Velkost musi sediet s `Room Size`, otvory v strede stien (3 policka) a stred nechaj volny pre UP/DOWN.
+Nova miestnost: duplikuj `BasicRoom`, uprav a pridaj do `Basic Room Prefabs`. Velkost musi sediet s `Room Size`, otvory v strede stien (2 policka) a stred nechaj volny pre UP/DOWN.
 
 ## Dedina
 
@@ -343,7 +353,8 @@ Vsetky casy a damage su na komponente `FinalBoss` v prefabe.
 - minca - `Art/Gold/gold_spin.png` (otacanie, 7 framov) a `gold_collect.png` (zobratie, 6 framov), 25 x 25
 - skeleton je prefarbeny char1
 - fireball je zatial len cerveny kruh
-- miestnosti a schody v dungeone su zatial len farebne stvorce (`Art/Dungeon/Square.png`)
+- steny, zem a dvere dungeonu - 2D Pixel Dungeon Asset Pack od Pixel_Poem (`Art/Dungeon/Dungeon_Tileset.png`)
+- schody v dungeone su zatial len farebne stvorce (`Art/Dungeon/Square.png`)
 - health bary su zatial obycajne obdlzniky (`Art/Placeholders/pixel.png`), pismo nie je pixelove
 
 Baliky su kupene, licencia dovoluje ich pouzit a upravit.
