@@ -172,6 +172,7 @@ MonoBehaviour:
   keepMax: 0.9
   attackRange: 1.3
   attackCooldown: 1.2
+  wallDistance: 0.6
 --- !u!114 &5202944921866659965
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -275,8 +276,8 @@ Transform:
   m_GameObject: {fileID: 1705977964157761947}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.28125, y: 0, z: 0}
-  m_LocalScale: {x: 0.5625, y: 0.125, z: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.9221311, y: 0.9221311, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1947738331186350508}
@@ -330,8 +331,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 300
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b6440d2d5bb0f4afaab6017d2eb93dbe, type: 3}
-  m_Color: {r: 0.12, g: 0.08, b: 0.1, a: 1}
+  m_Sprite: {fileID: -1868087072, guid: f342ffc30f01442639dda879fd181c3b, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -365,7 +366,7 @@ Transform:
   m_GameObject: {fileID: 2053263773379840092}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.25, y: 0, z: 0}
+  m_LocalPosition: {x: -0.22592214, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -469,7 +470,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.5, y: 0.0625, z: 1}
+  m_LocalScale: {x: 0.9221311, y: 0.9221311, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 8799113382205027378}
@@ -523,8 +524,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 301
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b6440d2d5bb0f4afaab6017d2eb93dbe, type: 3}
-  m_Color: {r: 0.85, g: 0.2, b: 0.2, a: 1}
+  m_Sprite: {fileID: 1015545588, guid: f342ffc30f01442639dda879fd181c3b, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0

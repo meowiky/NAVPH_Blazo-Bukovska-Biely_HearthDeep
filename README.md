@@ -25,7 +25,7 @@ Assets/
     Player/       ovladanie hraca
     UI/           HUD, health bary, cisla damage, pocitadlo penazi
     Village/      budovy v dedine, ich okna, vstup do dungeonu, Wallet
-  Art/            obrazky (Player, Enemies, Weapons, Wearables, Gold, Placeholders, Dungeon)
+  Art/            obrazky (Player, Enemies, Weapons, Wearables, Gold, Placeholders, Dungeon, UI)
   Data/
     CharacterParts/     kusy postavy - telo, oblecenie, vlasy, mece
     Weapons/            Sword.asset - tiery meca
@@ -108,7 +108,21 @@ Novy nepriatel: duplikuj prefab, zmen `Body` a cisla.
 - Run summary - `Assets/Prefabs/UI/RunSummary.prefab`, popup na konci runu (viac v casti Dungeon).
 - Peniaze - v HUD pod zivotmi. Velke cislo s mincou su peniaze z dungeonu, pod tym `Village: x` su peniaze v dedine. V dedine je pocitadlo vlavo hore (`VillageUI > Gold`). Text prepisuje `GoldCounter`, v nom nastavis `Source` (Run / Village) a `Format`.
 
-Text je cez TextMeshPro, font LiberationSans s obrysom (`Materials/DamageNumbers.mat`).
+Text je cez TextMeshPro, fonty su v `Assets/Art/UI/Fonts`:
+
+- `Pixeloid/PixeloidSans SDF` - vsetky texty okrem nazvu hry. Tucne texty (Bold) pouziju `PixeloidSans-Bold SDF`, je nastaveny vo `Font Weights` regular fontu.
+- `Pixeloid/PixeloidSans SDF Outline.mat` - material s tmavym obrysom pre texty mimo tabule (HUD, menu, tlacidla). Texty na tabuli maju zakladny material bez obrysu, tmavohnedu farbu (#331C12) a su tucne.
+- Velkost daj ako nasobok 9 (18, 27, 36, 45...). Pixeloid ma 9 pixelov na vysku, takze vtedy je pismo ostre.
+- V atlase su anglicke znaky, Latin-1, slovenske pismena s diakritikou a typograficke znaky. Ked treba dalsi znak, pridaj ho vo font assete cez `Font Asset Creator` alebo docasne prepni `Atlas Population Mode` na Dynamic.
+- `UI_Font_B` - drevene pismo z obrazku, je len na nazve HEARTHDEEP v hlavnom menu. Farba je v obrazku, preto ma text bielu `Color`.
+- Cisla damage (`DamagePopup`) ostali v LiberationSans s obrysom (`Materials/DamageNumbers.mat`).
+
+Vzhlad UI je z `Assets/Art/UI/MedievalUI.png`:
+
+- `healthbar_frame` - ram health baru, v HUD ako Image Sliced (da sa natiahnut do sirky), nad nepriatelmi ako sprite
+- `healthbar_fill` - cervena vypln. V HUD je Image Filled (Horizontal), nad nepriatelmi ju `WorldHealthBar` zmensuje zlava
+- `board` - drevena tabula pod texty. Je na paneli v run summary, v oknach budov v dedine a v potvrdeni prepisu savu v menu. Image Type Sliced, `Pixels Per Unit Multiplier` 0.333, takze sa da lubovolne zvacsit a rohy so skrutkami ostanu rovnake. Text na nej je tmavohnedy a tucny, svetly by na dreve nebolo vidno.
+- novy panel: daj mu Image so spritom `board`, Type Sliced a multiplier 0.333. Texty na nom daj `PixeloidSans SDF`, Bold, farba #331C12.
 
 ## Dungeon
 
@@ -353,8 +367,10 @@ Vsetky casy a damage su na komponente `FinalBoss` v prefabe.
 - minca - `Art/Gold/gold_spin.png` (otacanie, 7 framov) a `gold_collect.png` (zobratie, 6 framov), 25 x 25
 - skeleton je prefarbeny char1
 - fireball je zatial len cerveny kruh
-- steny, zem a dvere dungeonu - 2D Pixel Dungeon Asset Pack od Pixel_Poem (`Art/Dungeon/Dungeon_Tileset.png`)
+- steny, zem a dvere dungeonu - 2D Pixel Dungeon Asset Pack od Pixel_Poem (`Art/Dungeon/Dungeon_Tileset.png`) https://pixel-poem.itch.io/dungeon-assetpuck
 - schody v dungeone su zatial len farebne stvorce (`Art/Dungeon/Square.png`)
-- health bary su zatial obycajne obdlzniky (`Art/Placeholders/pixel.png`), pismo nie je pixelove
+- health bary a tabula pod texty - `MediavelFree.png` (`Art/UI/MedievalUI.png`). Tabula je bez retaze a health bar je rozdeleny na prazdny ram a vypln, aby sa dali natahovat.
+- pismo - Pixeloid Sans od GGBotNet (`Art/UI/Fonts/Pixeloid`), licencia SIL Open Font License (`License.txt` vedla fontu) https://ggbot.net/fonts/
+- nazov hry - `UI_Font_B.png` z `UI_Wood_Fonts` (`Art/UI/Fonts/UI_Font_B.png`). Chybala v nom cislica 9, je dokreslena z druheho fontu z balika.
 
 Baliky su kupene, licencia dovoluje ich pouzit a upravit.
