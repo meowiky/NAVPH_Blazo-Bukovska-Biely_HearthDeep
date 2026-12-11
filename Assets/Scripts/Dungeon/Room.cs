@@ -12,6 +12,7 @@ public class Room : MonoBehaviour
 
     [Header("Spawning")]
     [SerializeField] private Transform[] spawnPoints;
+    [SerializeField] private Transform[] chestPoints;
     [SerializeField] private bool isStartRoom;
 
     private readonly List<Health> enemies = new();
@@ -29,6 +30,15 @@ public class Room : MonoBehaviour
         south.SetConnected(hasSouth);
         west.SetConnected(hasWest);
         IsCleared = isStartRoom;
+    }
+
+    public void PlaceChest(Chest prefab)
+    {
+        if (chestPoints == null || chestPoints.Length == 0)
+            return;
+
+        Transform point = chestPoints[Random.Range(0, chestPoints.Length)];
+        Instantiate(prefab, point.position, Quaternion.identity, transform);
     }
 
     public void StartEncounter(List<GameObject> enemyPrefabs)
@@ -65,8 +75,8 @@ public class Room : MonoBehaviour
 
         IsCleared = true;
         SetDoorsLocked(false);
-        foreach (GoldPickup gold in GetComponentsInChildren<GoldPickup>())
-            gold.Attract();
+        foreach (Pickup pickup in GetComponentsInChildren<Pickup>())
+            pickup.Attract();
         manager.OnRoomCleared(this);
     }
 

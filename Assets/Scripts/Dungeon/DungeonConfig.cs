@@ -41,6 +41,10 @@ public class DungeonConfig : ScriptableObject
     [SerializeField] private float extraDamagePerFloor = 0.1f;
     [SerializeField] private float extraGoldPerFloor = 0.25f;
 
+    [Header("Chests")]
+    [SerializeField] private Chest chestPrefab;
+    [SerializeField] private Vector2Int chestsPerFloor = new(1, 2);
+
     [Header("Bosses")]
     [SerializeField] private List<BossSpawnEntry> bosses = new();
 
@@ -53,12 +57,15 @@ public class DungeonConfig : ScriptableObject
     public int LastFloor => lastFloor;
     public GameObject StairsDownPrefab => stairsDownPrefab;
     public GameObject ExitUpPrefab => exitUpPrefab;
+    public Chest ChestPrefab => chestPrefab;
 
     public int GetRoomCount(int floor) => Mathf.Min(baseRoomCount + (floor - 1) * roomsPerFloor, maxRoomCount);
 
     public float GetHealthMultiplier(int floor) => 1f + (floor - 1) * extraHealthPerFloor;
     public float GetDamageMultiplier(int floor) => 1f + (floor - 1) * extraDamagePerFloor;
     public float GetGoldMultiplier(int floor) => 1f + (floor - 1) * extraGoldPerFloor;
+
+    public int GetChestCount() => Random.Range(chestsPerFloor.x, chestsPerFloor.y + 1);
 
     public Room GetRandomBasicRoom() => basicRoomPrefabs[Random.Range(0, basicRoomPrefabs.Length)];
 

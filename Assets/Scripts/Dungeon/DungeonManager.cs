@@ -55,6 +55,7 @@ public class DungeonManager : MonoBehaviour
         playerHealth = player.GetComponent<Health>();
         playerHealth.Died += OnPlayerDied;
         Wallet.StartRun();
+        Elixirs.StartRun();
         ApplyVillageUpgrades();
         BuildFloor(1);
     }
@@ -94,6 +95,7 @@ public class DungeonManager : MonoBehaviour
     {
         int collected = Wallet.RunGold;
         int lost = Wallet.LoseRunGold(difficulty.GetGoldLostOnDeath(GameSettings.Difficulty));
+        Elixirs.LoseCarried();
         StartCoroutine(EndRunAfterDeath(collected, lost));
     }
 
@@ -107,6 +109,7 @@ public class DungeonManager : MonoBehaviour
     {
         int banked = Wallet.RunGold;
         Wallet.BankRunGold();
+        Elixirs.BankCarried();
         onRunEnded.Invoke();
 
         // freezing the dungeon becasuse enemies were running around
@@ -147,6 +150,7 @@ public class DungeonManager : MonoBehaviour
 
         HashSet<Vector2Int> cells = DungeonGenerator.Generate(config.GetRoomCount(floor));
         unclearedCount = cells.Count - 1;
+        List<Room> chestRooms = new();
         foreach (Vector2Int cell in cells)
         {
             bool isStart = cell == Vector2Int.zero;
@@ -162,9 +166,27 @@ public class DungeonManager : MonoBehaviour
 
             if (isStart)
                 player.position = room.Center;
+            else
+                chestRooms.Add(room);
         }
 
+        PlaceChests(chestRooms);
+
         onFloorStarted.Invoke(floor);
+    }
+
+    private void PlaceChests(List<Room> rooms)
+    {
+        if (config.ChestPrefab == null)
+            return;
+
+        int count = Mathf.Min(config.GetChestCount(), rooms.Count);
+        for (int i = 0; i < count; i++)
+        {
+            int pick = Random.Range(i, rooms.Count);
+            (rooms[i], rooms[pick]) = (rooms[pick], rooms[i]);
+            rooms[i].PlaceChest(config.ChestPrefab);
+        }
     }
 
     private void SpawnExits(Room room)

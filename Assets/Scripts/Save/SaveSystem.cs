@@ -9,6 +9,7 @@ public static class SaveSystem
     public static int ActiveSlot { get; private set; } = -1;
 
     private static int lastSavedGold;
+    private static int lastSavedElixirs;
 
     public static SaveData Peek(int slot)
     {
@@ -45,7 +46,7 @@ public static class SaveSystem
 
     public static void StartNew(int slot, Difficulty difficulty)
     {
-        Apply(difficulty, Wallet.StartingGold, null);
+        Apply(difficulty, Wallet.StartingGold, null, 0);
         ActiveSlot = slot;
         Save();
     }
@@ -56,7 +57,7 @@ public static class SaveSystem
         if (data == null)
             return false;
 
-        Apply(data.difficulty, data.gold, data.tiers);
+        Apply(data.difficulty, data.gold, data.tiers, data.elixirs);
         ActiveSlot = slot;
         return true;
     }
@@ -70,6 +71,7 @@ public static class SaveSystem
         {
             difficulty = GameSettings.Difficulty,
             gold = Wallet.Gold,
+            elixirs = Elixirs.Banked,
             tiers = VillageProgress.GetTiers(),
             savedAtTicks = DateTime.Now.Ticks
         };
@@ -78,6 +80,7 @@ public static class SaveSystem
         {
             File.WriteAllText(PathFor(ActiveSlot), JsonUtility.ToJson(data, true));
             lastSavedGold = data.gold;
+            lastSavedElixirs = data.elixirs;
         }
         catch (Exception e)
         {
@@ -85,13 +88,15 @@ public static class SaveSystem
         }
     }
 
-    private static void Apply(Difficulty difficulty, int gold, int[] tiers)
+    private static void Apply(Difficulty difficulty, int gold, int[] tiers, int elixirs)
     {
         ActiveSlot = -1;
         GameSettings.Difficulty = difficulty;
         Wallet.Restore(gold);
         VillageProgress.Restore(tiers);
+        Elixirs.Restore(elixirs);
         lastSavedGold = Wallet.Gold;
+        lastSavedElixirs = Elixirs.Banked;
     }
 
     private static string PathFor(int slot) => Path.Combine(Application.persistentDataPath, $"save{slot + 1}.json");
@@ -103,6 +108,12 @@ public static class SaveSystem
             Save();
     }
 
+    private static void OnElixirsChanged()
+    {
+        if (Elixirs.Banked != lastSavedElixirs)
+            Save();
+    }
+
     private static void OnProgressChanged(BuildingType building) => Save();
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -110,6 +121,7 @@ public static class SaveSystem
     {
         ActiveSlot = -1;
         lastSavedGold = 0;
+        lastSavedElixirs = 0;
     }
 
     // Runs after the SubsystemRegistration resets in Wallet and VillageProgress have cleared their events.
@@ -118,5 +130,6 @@ public static class SaveSystem
     {
         Wallet.Changed += OnWalletChanged;
         VillageProgress.Changed += OnProgressChanged;
+        Elixirs.Changed += OnElixirsChanged;
     }
 }

@@ -38,6 +38,8 @@ MonoBehaviour:
   extraHealthPerFloor: 0.1
   extraDamagePerFloor: 0.1
   extraGoldPerFloor: 0.25
+  chestPrefab: {fileID: 6460089728488010684, guid: fa0a083121aa44c82a054e321c888df7, type: 3}
+  chestsPerFloor: {x: 1, y: 2}
   bosses:
   - floor: 5
     prefab: {fileID: 1888173123275854615, guid: 0b4f4dc33b005054f8ad9a89e2b0b5de, type: 3}

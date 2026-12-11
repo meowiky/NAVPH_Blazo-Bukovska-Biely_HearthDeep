@@ -4,21 +4,26 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(CharacterMotor))]
 [RequireComponent(typeof(MeleeAttack))]
 [RequireComponent(typeof(Health))]
+[RequireComponent(typeof(ElixirDrinker))]
 public class PlayerInputHandler : MonoBehaviour
 {
     private CharacterMotor motor;
     private MeleeAttack meleeAttack;
     private Health health;
+    private ElixirDrinker elixirDrinker;
     private InputAction moveAction;
     private InputAction attackAction;
+    private InputAction elixirAction;
 
     private void Awake()
     {
         motor = GetComponent<CharacterMotor>();
         meleeAttack = GetComponent<MeleeAttack>();
         health = GetComponent<Health>();
+        elixirDrinker = GetComponent<ElixirDrinker>();
         moveAction = InputSystem.actions.FindAction("Player/Move");
         attackAction = InputSystem.actions.FindAction("Player/Attack");
+        elixirAction = InputSystem.actions.FindAction("Player/Elixir");
     }
 
     private void Update()
@@ -33,5 +38,8 @@ public class PlayerInputHandler : MonoBehaviour
 
         if (attackAction.WasPressedThisFrame())
             meleeAttack.Attack(motor.FacingVector);
+
+        if (elixirAction.WasPressedThisFrame())
+            elixirDrinker.TryDrink();
     }
 }

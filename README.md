@@ -6,7 +6,8 @@ Top-down roguelite v Unity 6000.3 (URP 2D). Co ma hra robit je v GDD.
 
 - WASD - pohyb
 - lave tlacidlo mysi - utok (sek tam, kam sa hrac pozera)
-- E - pouzit schody (UP / DOWN)
+- E - pouzit schody (UP / DOWN), otvorit truhlicu
+- Q - vypit health elixir
 
 Testovacia scena je `Assets/Scenes/SampleScene.unity`, je tam hrac a 3 nepriatelia.
 Dungeon je v `Assets/Scenes/Dungeon.unity`, dedina v `Assets/Scenes/Village.unity` (klik na budovu otvori jej okno, klik na vstup spusti dungeon).
@@ -22,17 +23,18 @@ Assets/
     Dungeon/      generovanie dungeonu, miestnosti, schody
     Enemies/      AI nepriatelov
     Gold/         mince z nepriatelov a ich zbieranie
+    Items/        zbieratelne veci (`Pickup`), health elixiry
     Player/       ovladanie hraca
-    UI/           HUD, health bary, cisla damage, pocitadlo penazi
+    UI/           HUD, health bary, cisla damage, pocitadlo penazi a elixirov
     Village/      budovy v dedine, ich okna, vstup do dungeonu, Wallet
-  Art/            obrazky (Player, Enemies, Weapons, Wearables, Gold, Placeholders, Dungeon, UI)
+  Art/            obrazky (Player, Enemies, Weapons, Wearables, Gold, Items, Placeholders, Dungeon, UI)
   Data/
     CharacterParts/     kusy postavy - telo, oblecenie, vlasy, mece
     Weapons/            Sword.asset - tiery meca
     Village/            hodnoty budov pre kazdy tier
     DungeonConfig.asset nastavenia dungeonu
     Difficulty.asset    obtiaznost - % penazi stratenych pri smrti, nasobky HP / damage / gold
-  Prefabs/        nepriatelia, fireball, dungeon (miestnosti, schody), Pickups (minca), UI (HUD, DamagePopup)
+  Prefabs/        nepriatelia, fireball, dungeon (miestnosti, schody, truhlica), Pickups (minca, elixir), UI (HUD, DamagePopup)
   Scenes/         SampleScene (test), Dungeon, Village
   Shaders/, Materials/   shader na farbenie oblecenia, obrys cisel damage
   TextMesh Pro/   pismo a shadery pre text (TMP Essentials), netreba menit
@@ -104,9 +106,10 @@ Novy nepriatel: duplikuj prefab, zmen `Body` a cisla.
 
 - HUD - `Assets/Prefabs/UI/HUD.prefab`, pruh zivotov hraca vlavo hore. `PlayerHealthBar` si najde hraca cez tag Player, takze v scene musi byt hrac aj HUD.
 - Health bar nad nepriatelom - objekt `HealthBar` v prefabe nepriatela. `WorldHealthBar` zmensuje `Fill` podla HP. Vysku nastavis posunutim `HealthBar`.
-- Cisla damage - `DamageNumbers` na postave. Pri zasahu vytvori `DamagePopup`, cislo leti hore a po chvili zmizne. Hrac ma cervene, nepriatelia zlte. Farbu a vysku menis v `DamageNumbers`.
+- Cisla damage - `DamageNumbers` na postave. Pri zasahu vytvori `DamagePopup`, cislo leti hore a po chvili zmizne. Hrac ma cervene, nepriatelia zlte. Liecenie ukaze zelene +cislo (`Heal Color`). Farbu a vysku menis v `DamageNumbers`.
 - Run summary - `Assets/Prefabs/UI/RunSummary.prefab`, popup na konci runu (viac v casti Dungeon).
 - Peniaze - v HUD pod zivotmi. Velke cislo s mincou su peniaze z dungeonu, pod tym `Village: x` su peniaze v dedine. V dedine je pocitadlo vlavo hore (`VillageUI > Gold`). Text prepisuje `GoldCounter`, v nom nastavis `Source` (Run / Village) a `Format`.
+- Health elixiry - v HUD pod penazmi (flasa, pocet a `[Q]`), v dedine pod penazmi (`VillageUI > Elixirs`). Text prepisuje `ElixirCounter`, ukazuje vsetky elixiry hraca (`Elixirs.Total`), takze po UP v run summary cislo neskoci na 0.
 
 Text je cez TextMeshPro, fonty su v `Assets/Art/UI/Fonts`:
 
@@ -158,6 +161,7 @@ Run summary (`RunSummaryWindow` na prefabe `RunSummary`, v scene je vypnuty):
 | `Room` | na prefabe miestnosti sa nachadza: spawn nepriatelov, zamykanie dveri, kedy je vycistena |
 | `RoomDoor` | jedna strana miestnosti - stena alebo otvor so zamykatelnymi dverami |
 | `FloorExit` | na UP/DOWN prefaboch sa nachadza: E, ked na nom hrac stoji |
+| `Chest` | truhlica, viac v casti Truhlice a health elixiry |
 
 Miestnost (`Assets/Prefabs/Dungeon/BasicRoom`):
 
@@ -170,7 +174,8 @@ BasicRoom      BoxCollider2D (trigger, hrac vosiel dnu), Room
 │  ├─ Wall A, Wall B   collider steny okolo prechodu (neviditelny, stenu kresli Walls)
 │  ├─ Wall Plug        zaplata otvoru, ked tam nie je sused (2 dlazdice steny a 2 dlazdice zeme pred nou)
 │  └─ Door             zamknute dvere pocas boja
-└─ Spawn Points        kde sa spawnu nepriatelia
+├─ Spawn Points        kde sa spawnu nepriatelia
+└─ Chest Points        kde moze stat truhlica (4 rohy)
 ```
 Kazda cela stena ma 3 casti, kus steny, dieru a dalsi kus steny. Diera je bud prechodna, docasne zatvorena dverami alebo permanentne zatvorena kusom steny -> wall plug. Diera ma 2 policka.
 
@@ -191,6 +196,7 @@ Nastavenia v `Assets/Data/DungeonConfig.asset`:
 - `Enemies` - kto sa moze spawnut. `Min Floor` / `Max Floor` - na ktorych poschodiach, `Weight` - ako casto (vacsie = castejsie)
 - `Enemies Per Room` - min a max nepriatelov v miestnosti, `Extra Enemies Per Floor` - kolko pribudne za kazde poschodie
 - `Extra Health Per Floor`, `Extra Damage Per Floor`, `Extra Gold Per Floor` - o kolko % viac HP, damage a goldu maju nepriatelia za kazde dalsie poschodie (0.1 = +10 %, 0.25 = +25 %)
+- `Chest Prefab`, `Chests Per Floor` - truhlica a kolko ich je na poschodi (min, max)
 - `Bosses` - poschodie + prefab bossa
 - `Stairs Down Prefab`, `Exit Up Prefab` - schody
 
@@ -329,6 +335,33 @@ Smrt a obtiaznost: kolko % penazi z dungeonu sa strati je v `Assets/Data/Difficu
 
 Hra zacina s 0 (`Wallet.StartingGold`). Zatial sa nic neuklada, po zastaveni Play modu su peniaze aj tiery zase na nule. Ked chces testovat dedinu bez hrania dungeonu, docasne zmen `StartingGold`.
 
+## Truhlice a health elixiry
+
+Truhlice (`Assets/Prefabs/Dungeon/Chest.prefab`, skript `Chest`):
+
+1. Pri stavbe poschodia `DungeonManager` vyberie nahodne 1 - 2 miestnosti okrem startovej (`DungeonConfig > Chests Per Floor`) a polozi do nich truhlicu.
+2. Truhlica stoji na nahodnom bode z `Chest Points` v prefabe miestnosti. Su v rohoch, mimo dveri a stredu, kde sa objavi UP/DOWN. Miestnost bez `Chest Points` truhlicu nedostane.
+3. Otvori sa cez E, ked pri nej hrac stoji a miestnost je vycistena. Pocas boja nejde.
+4. Vypadne z nej 15 - 25 minci (`Min Gold`, `Max Gold`, nasobi sa `GoldMultiplier` ako pri nepriateloch) a s 50 % sancou health elixir (`Elixir Chance`). Vsetko hned prileti k hracovi.
+5. Animacia: `Idle Frames` (zatvorena, framy 0 - 3) a `Open Frames` (otvaranie, framy 4 - 9).
+
+Health elixiry (`Assets/Prefabs/Pickups/HealthElixir.prefab`):
+
+- padaju z truhlic a z nepriatelov. Nepriatel ma `ElixirDrop` so sancou `Chance` 0.05 (5 %).
+- Q vypije jeden a vylieci 40 % max HP (`Heal Percent` na `ElixirDrinker` na hracovi). Pri plnych HP sa nevypije.
+- hrac si do dungeonu berie vsetky elixiry. Ked prezije (UP alebo vyhra), co mu ostalo sa ulozi na dalsi run. Ked zomrie, strati vsetky.
+- pocet je v save (`elixirs`). Na zaciatku runu sa v save nastavi na 0, takze ked sa hra zavrie pocas runu, je to ako smrt.
+
+`Elixirs` (staticky, podobne ako `Wallet`):
+
+- `Banked` - ulozene medzi runmi, `Carried` - co ma hrac pri sebe v dungeone, `Total` - spolu
+- `StartRun()` - presunie vsetky ulozene k hracovi, vola ho `DungeonManager` na starte
+- `AddCarried(x)`, `TryUseCarried()` - zobratie a vypitie
+- `LoseCarried()` - pri smrti, `BankCarried()` - na konci runu ulozi co ostalo
+- event `Changed` - pri kazdej zmene, na to sa napaja UI a save
+
+Minca aj elixir dedia z `Pickup` (`Scripts/Items`), ten robi rozsypanie, magnet a prilet k hracovi. Nova zbieratelna vec je skript z `Pickup`, ktory v `Collect()` povie, co sa ma stat.
+
 ## Scaling nepriatelov
 
 Ked `Room` spawne nepriatela, vynasobi mu HP a damage, a `GoldDrop` vynasobi zlato. Nasobok = poschodie x obtiaznost.
@@ -369,6 +402,8 @@ Vsetky casy a damage su na komponente `FinalBoss` v prefabe.
 - fireball je zatial len cerveny kruh
 - steny, zem a dvere dungeonu - 2D Pixel Dungeon Asset Pack od Pixel_Poem (`Art/Dungeon/Dungeon_Tileset.png`) https://pixel-poem.itch.io/dungeon-assetpuck
 - schody v dungeone su zatial len farebne stvorce (`Art/Dungeon/Square.png`)
+- truhlica - `Evil chest` (`Art/Dungeon/evil_chest.png`), 10 framov. Export z pixilartu bol 25x zvacseny, je zmenseny naspat na 1:1 a orezany na 32 x 40.
+- health elixir - `healthpotion.png` (`Art/Items/healthpotion.png`), 5 flias po 32 x 32. Elixir pouziva druhu (`healthpotion_1`), ostatne su volne napr. na dalsie potiony.
 - health bary a tabula pod texty - `MediavelFree.png` (`Art/UI/MedievalUI.png`). Tabula je bez retaze a health bar je rozdeleny na prazdny ram a vypln, aby sa dali natahovat.
 - pismo - Pixeloid Sans od GGBotNet (`Art/UI/Fonts/Pixeloid`), licencia SIL Open Font License (`License.txt` vedla fontu) https://ggbot.net/fonts/
 - nazov hry - `UI_Font_B.png` z `UI_Wood_Fonts` (`Art/UI/Fonts/UI_Font_B.png`). Chybala v nom cislica 9, je dokreslena z druheho fontu z balika.

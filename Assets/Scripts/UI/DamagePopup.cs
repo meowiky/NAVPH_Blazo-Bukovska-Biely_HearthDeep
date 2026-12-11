@@ -18,8 +18,13 @@ public class DamagePopup : MonoBehaviour
 
     public void Show(int amount, Color newColor)
     {
+        Show(amount.ToString(), newColor);
+    }
+
+    public void Show(string value, Color newColor)
+    {
         color = newColor;
-        text.text = amount.ToString();
+        text.text = value;
         text.color = color;
     }
 

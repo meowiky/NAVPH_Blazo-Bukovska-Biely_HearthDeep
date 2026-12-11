@@ -5,6 +5,7 @@ public class SaveData
 {
     public Difficulty difficulty;
     public int gold;
+    public int elixirs;
     public int[] tiers;
     public long savedAtTicks;
 

@@ -19,6 +19,7 @@ public class Health : MonoBehaviour
     public bool IsDead => Current <= 0;
 
     public event Action<int> Damaged;
+    public event Action<int> Healed;
     public event Action Changed;
     public event Action Died;
 
@@ -42,6 +43,20 @@ public class Health : MonoBehaviour
     public void SetDamageReduction(int percent)
     {
         damageReduction = Mathf.Clamp(percent, 0, 100);
+    }
+
+    public void Heal(int amount)
+    {
+        if (IsDead || amount <= 0)
+            return;
+
+        int before = Current;
+        Current = Mathf.Min(maxHealth, Current + amount);
+        if (Current == before)
+            return;
+
+        Healed?.Invoke(Current - before);
+        Changed?.Invoke();
     }
 
     public void TakeDamage(int amount)
