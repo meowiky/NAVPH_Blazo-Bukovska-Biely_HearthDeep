@@ -662,6 +662,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterMotor
   moveSpeed: 2.5
+  dashSpeed: 12
+  dashDuration: 0.15
+  dashCooldown: 0.6
 --- !u!114 &494371956676368718
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -21,6 +21,7 @@ public class DungeonManager : MonoBehaviour
     [SerializeField] private DifficultyData difficulty;
     [SerializeField] private float deathDelay = 2f;
     [SerializeField] private RunSummaryWindow runSummary;
+    [SerializeField] private WinScreen winScreen;
 
     [Header("Events")]
     [SerializeField] private UnityEvent<int> onFloorStarted;
@@ -85,8 +86,15 @@ public class DungeonManager : MonoBehaviour
         EndRun(RunOutcome.ReturnedSafely, Wallet.RunGold, 0);
     }
 
-    // TODO call this for beating final boss
+    // final boss died, freeze game and show the win screen
     public void WinRun()
+    {
+        Time.timeScale = 0f;
+        winScreen.Show();
+    }
+
+    // finish run after victory screen
+    public void ShowVictorySummary()
     {
         EndRun(RunOutcome.Victory, Wallet.RunGold, 0);
     }

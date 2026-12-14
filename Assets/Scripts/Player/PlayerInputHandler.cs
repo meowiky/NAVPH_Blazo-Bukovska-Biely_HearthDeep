@@ -7,6 +7,9 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(ElixirDrinker))]
 public class PlayerInputHandler : MonoBehaviour
 {
+    [SerializeField] private DashTrail dashTrail;
+    [SerializeField] private float dashTrailOffset = 0.5f;
+
     private CharacterMotor motor;
     private MeleeAttack meleeAttack;
     private Health health;
@@ -14,6 +17,7 @@ public class PlayerInputHandler : MonoBehaviour
     private InputAction moveAction;
     private InputAction attackAction;
     private InputAction elixirAction;
+    private InputAction dashAction;
 
     private void Awake()
     {
@@ -24,17 +28,34 @@ public class PlayerInputHandler : MonoBehaviour
         moveAction = InputSystem.actions.FindAction("Player/Move");
         attackAction = InputSystem.actions.FindAction("Player/Attack");
         elixirAction = InputSystem.actions.FindAction("Player/Elixir");
+        dashAction = InputSystem.actions.FindAction("Player/Dash");
     }
 
     private void Update()
     {
-        if (health.IsDead)
+        // dead or paused (pause menu, run summary)
+        if (health.IsDead || Time.timeScale == 0f)
         {
             motor.SetMoveDirection(Vector2.zero);
             return;
         }
 
-        motor.SetMoveDirection(moveAction.ReadValue<Vector2>());
+        Vector2 input = moveAction.ReadValue<Vector2>();
+        motor.SetMoveDirection(input);
+
+        // dash where the player is walking, or where it faces
+        if (dashAction.WasPressedThisFrame())
+        {
+            Vector2 direction = input.sqrMagnitude > 0.01f ? input : motor.FacingVector;
+            if (motor.TryDash(direction))
+            {
+                health.SetInvulnerable(motor.DashDuration);
+                // smoke spawn behind the player and goes the opposite direction than the dash
+                float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+                Vector3 behind = -(Vector3)direction.normalized * dashTrailOffset;
+                Instantiate(dashTrail, transform.position + Vector3.up * 0.3f + behind, Quaternion.Euler(0f, 0f, angle));
+            }
+        }
 
         if (attackAction.WasPressedThisFrame())
             meleeAttack.Attack(motor.FacingVector);

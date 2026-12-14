@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9af035e5a638a4799b0c7eea6829df6c, type: 3}
+  m_Name: BossPhase1
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterPart
+  slot: 0
+  walk:
+    down:
+    - {fileID: 21300000, guid: 97debcd6b36b0374aa48786f63ad9a2d, type: 3}
+    - {fileID: 21300000, guid: 77a346bc8a5579642920723d8a6b7167, type: 3}
+    - {fileID: 21300000, guid: 96caa00311861eb439e71cc61178b952, type: 3}
+    - {fileID: 21300000, guid: 88a170e210cf8e341aae7e22f9f4c925, type: 3}
+    up:
+    - {fileID: 21300000, guid: 6c06fcd08deb57e449230c820609911c, type: 3}
+    - {fileID: 21300000, guid: aef27c02c966abc4d9a6800487228cc1, type: 3}
+    right:
+    - {fileID: 21300000, guid: 5c26da2fe8b68c542a9cd7c20a66948b, type: 3}
+    - {fileID: 21300000, guid: e341fa4b92fa5fa468c24e5e87ac3dad, type: 3}
+    left:
+    - {fileID: 21300000, guid: 7a515d9a164941f4ea0c57d9f56e38b2, type: 3}
+    - {fileID: 21300000, guid: e1ffe804797cdb2468cd655f7fa1f859, type: 3}
+  attack:
+    down:
+    - {fileID: 21300000, guid: 97debcd6b36b0374aa48786f63ad9a2d, type: 3}
+    - {fileID: 21300000, guid: 77a346bc8a5579642920723d8a6b7167, type: 3}
+    - {fileID: 21300000, guid: 96caa00311861eb439e71cc61178b952, type: 3}
+    - {fileID: 21300000, guid: 88a170e210cf8e341aae7e22f9f4c925, type: 3}
+    up:
+    - {fileID: 21300000, guid: 6c06fcd08deb57e449230c820609911c, type: 3}
+    - {fileID: 21300000, guid: aef27c02c966abc4d9a6800487228cc1, type: 3}
+    right:
+    - {fileID: 21300000, guid: 5c26da2fe8b68c542a9cd7c20a66948b, type: 3}
+    - {fileID: 21300000, guid: e341fa4b92fa5fa468c24e5e87ac3dad, type: 3}
+    left:
+    - {fileID: 21300000, guid: 7a515d9a164941f4ea0c57d9f56e38b2, type: 3}
+    - {fileID: 21300000, guid: e1ffe804797cdb2468cd655f7fa1f859, type: 3}

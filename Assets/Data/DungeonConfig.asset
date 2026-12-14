@@ -17,7 +17,7 @@ MonoBehaviour:
   - {fileID: 9052173273210220204, guid: da5b4029e3d7d8c4c928de9f387a1d44, type: 3}
   roomSize: {x: 18, y: 12}
   baseRoomCount: 2
-  roomsPerFloor: 1
+  roomsPerFloor: 2
   maxRoomCount: 15
   lastFloor: 5
   enemies:
@@ -33,13 +33,13 @@ MonoBehaviour:
     minFloor: 1
     maxFloor: 99
     weight: 1
-  enemiesPerRoom: {x: 2, y: 4}
+  enemiesPerRoom: {x: 2, y: 5}
   extraEnemiesPerFloor: 0.5
-  extraHealthPerFloor: 0.1
-  extraDamagePerFloor: 0.1
+  extraHealthPerFloor: 0.15
+  extraDamagePerFloor: 0.25
   extraGoldPerFloor: 0.25
   chestPrefab: {fileID: 6460089728488010684, guid: fa0a083121aa44c82a054e321c888df7, type: 3}
-  chestsPerFloor: {x: 1, y: 2}
+  chestsPerFloor: {x: 0, y: 2}
   bosses:
   - floor: 5
     prefab: {fileID: 1888173123275854615, guid: 0b4f4dc33b005054f8ad9a89e2b0b5de, type: 3}

@@ -8,6 +8,8 @@ Top-down roguelite v Unity 6000.3 (URP 2D). Co ma hra robit je v GDD.
 - lave tlacidlo mysi - utok (sek tam, kam sa hrac pozera)
 - E - pouzit schody (UP / DOWN), otvorit truhlicu
 - Q - vypit health elixir
+- Space - dash
+- ESC - pauza
 
 Testovacia scena je `Assets/Scenes/SampleScene.unity`, je tam hrac a 3 nepriatelia.
 Dungeon je v `Assets/Scenes/Dungeon.unity`, dedina v `Assets/Scenes/Village.unity` (klik na budovu otvori jej okno, klik na vstup spusti dungeon).
@@ -52,7 +54,7 @@ Postava    Rigidbody2D, CapsuleCollider2D, CharacterMotor, Health, utok, mozog
    └─ ...
 ```
 
-- `CharacterMotor` hybe postavou. Nic nerozhoduje, len dostane smer. `Knockback(rychlost, cas)` ju na chvilu odhodi bez ohladu na smer.
+- `CharacterMotor` hybe postavou. Nic nerozhoduje, len dostane smer. `Knockback(rychlost, cas)` ju na chvilu odhodi bez ohladu na smer. `TryDash(smer)` spravi dash (`Dash Speed`, `Dash Duration`, `Dash Cooldown`), hrac ho vola klavesou Space (akcia `Player/Dash`). Na mieste kde dash zacal sa ukaze dym `Assets/Prefabs/Effects/DashTrail.prefab` (`DashTrail` prehra snimky a zmaze sa, nastavuje sa v `Dash Trail` na hracovi).
 - Mozog rozhoduje kam ist a kedy utocit. Hrac ma `PlayerInputHandler`, nepriatel `EnemyBrain`.
 - `CharacterSpriteAnimator` kazdy frame povie vrstvam aky sprite maju ukazat (chodza alebo utok).
 - `CharacterLayer` je jedna vrstva - telo, tricko, vlasy, mec. Ma `Part` a `Color`.
@@ -108,6 +110,8 @@ Novy nepriatel: duplikuj prefab, zmen `Body` a cisla.
 - Health bar nad nepriatelom - objekt `HealthBar` v prefabe nepriatela. `WorldHealthBar` zmensuje `Fill` podla HP. Vysku nastavis posunutim `HealthBar`.
 - Cisla damage - `DamageNumbers` na postave. Pri zasahu vytvori `DamagePopup`, cislo leti hore a po chvili zmizne. Hrac ma cervene, nepriatelia zlte. Liecenie ukaze zelene +cislo (`Heal Color`). Farbu a vysku menis v `DamageNumbers`.
 - Run summary - `Assets/Prefabs/UI/RunSummary.prefab`, popup na konci runu (viac v casti Dungeon).
+- Pauza - `Assets/Prefabs/UI/PauseMenu.prefab`. ESC zastavi hru (`Time.timeScale = 0`) a ukaze RESUME / CONTROLS / MAIN MENU. CONTROLS ukaze zoznam ovladania (text je v `Window > ControlsPanel > List`), BACK alebo ESC sa vrati spat. Scenu pre MAIN MENU nastavis pretiahnutim do `Main Menu Scene`. Ked je hra zastavena niecim inym (run summary, win screen), ESC nic nerobi. Do dalsej sceny ho staci pretiahnut.
+- Win screen - `Assets/Prefabs/UI/WinScreen.prefab`, VICTORY po zabiti finalneho bossa. CONTINUE ukaze run summary.
 - Peniaze - v HUD pod zivotmi. Velke cislo s mincou su peniaze z dungeonu, pod tym `Village: x` su peniaze v dedine. V dedine je pocitadlo vlavo hore (`VillageUI > Gold`). Text prepisuje `GoldCounter`, v nom nastavis `Source` (Run / Village) a `Format`.
 - Health elixiry - v HUD pod penazmi (flasa, pocet a `[Q]`), v dedine pod penazmi (`VillageUI > Elixirs`). Text prepisuje `ElixirCounter`, ukazuje vsetky elixiry hraca (`Elixirs.Total`), takze po UP v run summary cislo neskoci na 0.
 
@@ -206,6 +210,7 @@ Na objekte `Dungeon` v scene:
 - `On Floor Started` - zavola sa pri kazdom novom poschodi s jeho cislom (napr. heal 50 % HP)
 - `Difficulty` - asset obtiaznosti (strata penazi pri smrti, nasobky pre nepriatelov), `Death Delay` - kolko sekund po smrti sa ukaze run summary
 - `Run Summary` - popup na konci runu (objekt `RunSummary` v scene)
+- `Win Screen` - victory screen po finalnom bossovi (objekt `WinScreen` v scene)
 - `On Run Ended` - zavola sa ked sa ukaze run summary (aj po smrti), peniaze su uz vtedy pripocitane
 - v kode: `DungeonManager.Instance.CurrentFloor` - aktualne poschodie, `HealthMultiplier` / `DamageMultiplier` / `GoldMultiplier` - nasobky pre nepriatelov na tomto poschodi (poschodie x obtiaznost), `EnemiesDefeated` - kolko nepriatelov zomrelo v tomto rune
 
@@ -389,7 +394,7 @@ Pri 50 % HP: na 1.5 s je nesmrtelny a stoji, vypne sa `Phase1Visual` a zapne `Ph
 - bomby - kazdych 3 s hodi 1 - 3 bomby (`Bomb`). Prva leti na hraca, dalsie okolo. Bomba dopadne, 1 s ukazuje cerveny kruh a potom vybuchne - zrani vsetko v kruhu.
 - kruh striel - kazdych 5 s vystreli 8 fireballov do vsetkych stran
 
-Smrt: `DungeonManager.Instance.WinRun()` - run summary s VICTORY.
+Smrt: `DungeonManager.Instance.WinRun()` - zastavi hru a ukaze win screen, CONTINUE na nom ukaze run summary s VICTORY.
 
 Vsetky casy a damage su na komponente `FinalBoss` v prefabe.
 

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9af035e5a638a4799b0c7eea6829df6c, type: 3}
+  m_Name: BossPhase2
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterPart
+  slot: 0
+  walk:
+    down:
+    - {fileID: 21300000, guid: e318630a97efa444e9598d4d9a5dc215, type: 3}
+    - {fileID: 21300000, guid: 60f9800a405a058468d4e8064789f9f9, type: 3}
+    - {fileID: 21300000, guid: d3c261e64b7335448b19ff92d12a2c30, type: 3}
+    - {fileID: 21300000, guid: eab7ce7c442e6904da88873d809ec0fe, type: 3}
+    up:
+    - {fileID: 21300000, guid: 6ad689d67b98a9549be989e982fd9eae, type: 3}
+    - {fileID: 21300000, guid: fbced50f268965940a5955e6319d1df5, type: 3}
+    right:
+    - {fileID: 21300000, guid: 1685e1d240091804892e20ffc9c5c203, type: 3}
+    - {fileID: 21300000, guid: 753a9bd6eda57ba4c90937b64a5bee69, type: 3}
+    left:
+    - {fileID: 21300000, guid: aa75ea8da5b9d8b4c8fd7bd6caa0c049, type: 3}
+    - {fileID: 21300000, guid: bc61396cfdfeed54dae1e17787689b9c, type: 3}
+  attack:
+    down:
+    - {fileID: 21300000, guid: e318630a97efa444e9598d4d9a5dc215, type: 3}
+    - {fileID: 21300000, guid: 60f9800a405a058468d4e8064789f9f9, type: 3}
+    - {fileID: 21300000, guid: d3c261e64b7335448b19ff92d12a2c30, type: 3}
+    - {fileID: 21300000, guid: eab7ce7c442e6904da88873d809ec0fe, type: 3}
+    up:
+    - {fileID: 21300000, guid: 6ad689d67b98a9549be989e982fd9eae, type: 3}
+    - {fileID: 21300000, guid: fbced50f268965940a5955e6319d1df5, type: 3}
+    right:
+    - {fileID: 21300000, guid: 1685e1d240091804892e20ffc9c5c203, type: 3}
+    - {fileID: 21300000, guid: 753a9bd6eda57ba4c90937b64a5bee69, type: 3}
+    left:
+    - {fileID: 21300000, guid: aa75ea8da5b9d8b4c8fd7bd6caa0c049, type: 3}
+    - {fileID: 21300000, guid: bc61396cfdfeed54dae1e17787689b9c, type: 3}
