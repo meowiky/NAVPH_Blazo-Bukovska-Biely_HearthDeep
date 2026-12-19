@@ -5,9 +5,7 @@ using UnityEngine.EventSystems;
 public class Building : MonoBehaviour, IPointerClickHandler
 {
     [SerializeField] private BuildingType type;
-    [SerializeField] private string displayName;
     [SerializeField] private GameObject[] tierLooks;
-    [SerializeField] private TextMesh label;
     [SerializeField] private BuildingWindow window;
 
     private void OnEnable()
@@ -38,8 +36,5 @@ public class Building : MonoBehaviour, IPointerClickHandler
         int tier = VillageProgress.GetTier(type);
         for (int i = 0; i < tierLooks.Length; i++)
             tierLooks[i].SetActive(i == tier);
-
-        if (label != null)
-            label.text = tier == 0 ? $"Ruin: {displayName}" : $"{displayName} T{tier}";
     }
 }
