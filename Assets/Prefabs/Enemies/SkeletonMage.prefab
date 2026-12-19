@@ -682,6 +682,7 @@ MonoBehaviour:
   invulnerableTime: 0.1
   destroyOnDeath: 1
   damageReduction: 0
+  hurtSound: {fileID: 0}
 --- !u!114 &5480605610688087623
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -695,6 +696,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileAttack
   actionDelay: 0.3
+  attackSound: {fileID: 8300000, guid: 6c9d96d5818543669e51114e0888403f, type: 3}
   projectilePrefab: {fileID: 5616173458156577318, guid: 2dcf9750b30e64574bbf3dbbb9fc457f, type: 3}
   damage: 8
   origin: {x: 0, y: 0.4}

@@ -8,6 +8,9 @@ public abstract class CharacterAttack : MonoBehaviour
     [Header("Timing")]
     [SerializeField] private float actionDelay = 0.3f;
 
+    [Header("Sound")]
+    [SerializeField] private AudioClip attackSound;
+
     private CharacterSpriteAnimator animator;
 
     protected CharacterMotor Motor { get; private set; }
@@ -40,6 +43,7 @@ public abstract class CharacterAttack : MonoBehaviour
         animator.PlayAttack();
 
         yield return new WaitForSeconds(actionDelay);
+        SoundEffects.Play(attackSound);
         Perform(direction);
 
         yield return new WaitForSeconds(Mathf.Max(0f, animator.AttackDuration - actionDelay));

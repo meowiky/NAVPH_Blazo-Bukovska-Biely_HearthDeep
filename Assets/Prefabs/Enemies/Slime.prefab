@@ -485,6 +485,7 @@ MonoBehaviour:
   invulnerableTime: 0.1
   destroyOnDeath: 1
   damageReduction: 0
+  hurtSound: {fileID: 0}
 --- !u!114 &1946337451259395513
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -499,6 +500,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ContactDamage
   damage: 10
   cooldown: 1
+  hitSound: {fileID: 8300000, guid: d2778abbe2ea494b9150bbe23867b2de, type: 3}
   bounceSpeed: 4
   bounceTime: 0.2
 --- !u!114 &3831465872569889111

@@ -233,3 +233,4 @@ MonoBehaviour:
   fuseTime: 1
   radius: 1.2
   warning: {fileID: 3361298539943748414}
+  explodeSound: {fileID: 8300000, guid: cea6a195e48849d8b43fd733da17cdf3, type: 3}

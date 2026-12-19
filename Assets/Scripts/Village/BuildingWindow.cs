@@ -4,6 +4,9 @@ using UnityEngine.InputSystem;
 public class BuildingWindow : MonoBehaviour
 {
     private static BuildingWindow current;
+    private static int escapeFrame = -1;
+
+    public static bool EscapeHandled => current != null || escapeFrame == Time.frameCount;
 
     public void Open()
     {
@@ -25,7 +28,10 @@ public class BuildingWindow : MonoBehaviour
     private void Update()
     {
         if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
+        {
+            escapeFrame = Time.frameCount;
             Close();
+        }
     }
 
     private void OnDestroy()

@@ -21,14 +21,21 @@ public class PauseMenu : MonoBehaviour
     [SerializeField] private Button controlsButton;
     [SerializeField] private Button backButton;
 
+    [Header("Settings")]
+    [SerializeField] private GameObject settingsPanel;
+    [SerializeField] private SettingsScreen settings;
+    [SerializeField] private Button settingsButton;
+
     private bool paused;
 
     private void Awake()
     {
         resumeButton.onClick.AddListener(Resume);
         mainMenuButton.onClick.AddListener(GoToMainMenu);
-        controlsButton.onClick.AddListener(() => ShowControls(true));
-        backButton.onClick.AddListener(() => ShowControls(false));
+        controlsButton.onClick.AddListener(() => ShowPanel(controlsPanel));
+        backButton.onClick.AddListener(() => ShowPanel(pausePanel));
+        settingsButton.onClick.AddListener(() => ShowPanel(settingsPanel));
+        settings.Closed += () => ShowPanel(pausePanel);
         window.SetActive(false);
     }
 
@@ -37,12 +44,13 @@ public class PauseMenu : MonoBehaviour
         if (!Keyboard.current.escapeKey.wasPressedThisFrame)
             return;
 
-        if (controlsPanel.activeSelf)
-            ShowControls(false);
+        if (controlsPanel.activeSelf || settingsPanel.activeSelf)
+            ShowPanel(pausePanel);
         else if (paused)
             Resume();
-        // game is already frozen by something else (run summary or win screen)
-        else if (Time.timeScale > 0f)
+        // game is already frozen by something else (run summary or win screen),
+        // or this Esc closes a building window in the village
+        else if (Time.timeScale > 0f && !BuildingWindow.EscapeHandled)
             Pause();
     }
 
@@ -50,7 +58,7 @@ public class PauseMenu : MonoBehaviour
     {
         paused = true;
         Time.timeScale = 0f;
-        ShowControls(false);
+        ShowPanel(pausePanel);
         window.SetActive(true);
     }
 
@@ -61,10 +69,11 @@ public class PauseMenu : MonoBehaviour
         window.SetActive(false);
     }
 
-    private void ShowControls(bool show)
+    private void ShowPanel(GameObject panel)
     {
-        pausePanel.SetActive(!show);
-        controlsPanel.SetActive(show);
+        pausePanel.SetActive(panel == pausePanel);
+        controlsPanel.SetActive(panel == controlsPanel);
+        settingsPanel.SetActive(panel == settingsPanel);
     }
 
     private void GoToMainMenu()

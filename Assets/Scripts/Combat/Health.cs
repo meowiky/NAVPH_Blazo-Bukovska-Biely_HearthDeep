@@ -8,6 +8,7 @@ public class Health : MonoBehaviour
     [SerializeField] private float invulnerableTime = 0.2f;
     [SerializeField] private bool destroyOnDeath = true;
     [SerializeField, Range(0, 100)] private int damageReduction;
+    [SerializeField] private AudioClip hurtSound;
 
     private float invulnerableUntil;
 
@@ -70,6 +71,7 @@ public class Health : MonoBehaviour
         int before = Current;
         Current = Mathf.Max(0, Current - amount);
         invulnerableUntil = Time.time + invulnerableTime;
+        SoundEffects.Play(hurtSound);
         Damaged?.Invoke(before - Current);
         Changed?.Invoke();
 

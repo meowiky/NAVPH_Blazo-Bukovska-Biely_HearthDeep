@@ -6,6 +6,7 @@ public class ContactDamage : MonoBehaviour
 {
     [SerializeField] private int damage = 10;
     [SerializeField] private float cooldown = 1f;
+    [SerializeField] private AudioClip hitSound;
 
     [Header("Bounce back after a hit")]
     [SerializeField] private float bounceSpeed = 4f;
@@ -32,6 +33,7 @@ public class ContactDamage : MonoBehaviour
         if (target == null || target.Team == health.Team)
             return;
 
+        SoundEffects.Play(hitSound);
         target.TakeDamage(Mathf.RoundToInt(damage * health.DamageMultiplier));
         nextHitTime = Time.time + cooldown;
 

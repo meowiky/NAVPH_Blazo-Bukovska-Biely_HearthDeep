@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-[RequireComponent(typeof(SpriteRenderer))]
+[RequireComponent(typeof(SpriteRenderer), typeof(InteractPrompt))]
 public class Chest : MonoBehaviour
 {
     [Header("Loot")]
@@ -19,6 +19,7 @@ public class Chest : MonoBehaviour
     [SerializeField] private float openFrameTime = 0.08f;
 
     private SpriteRenderer spriteRenderer;
+    private InteractPrompt prompt;
     private InputAction interactAction;
     private Room room;
     private bool playerInside;
@@ -26,9 +27,12 @@ public class Chest : MonoBehaviour
     private bool looted;
     private float age;
 
+    private bool CanOpen => !opened && playerInside && (room == null || room.IsCleared);
+
     private void Awake()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
+        prompt = GetComponent<InteractPrompt>();
         interactAction = InputSystem.actions.FindAction("Player/Interact");
         room = GetComponentInParent<Room>();
     }
@@ -36,12 +40,13 @@ public class Chest : MonoBehaviour
     private void Update()
     {
         age += Time.deltaTime;
+        prompt.Show(CanOpen);
         if (!opened)
         {
             if (idleFrames.Length > 0)
                 spriteRenderer.sprite = idleFrames[(int)(age / idleFrameTime) % idleFrames.Length];
 
-            if (playerInside && interactAction.WasPressedThisFrame() && (room == null || room.IsCleared))
+            if (CanOpen && interactAction.WasPressedThisFrame())
             {
                 opened = true;
                 age = 0f;

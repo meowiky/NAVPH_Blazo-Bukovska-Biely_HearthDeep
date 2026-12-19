@@ -299,6 +299,7 @@ MonoBehaviour:
   invulnerableTime: 0.1
   destroyOnDeath: 1
   damageReduction: 0
+  hurtSound: {fileID: 0}
 --- !u!114 &6164327583039351315
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -369,6 +370,10 @@ MonoBehaviour:
   pulseCooldown: 5
   pulseCount: 8
   pulseDamage: 10
+  music: {fileID: 8300000, guid: 6f69b1c59d4746c2ad91d5f42e5f0939, type: 3}
+  chargeSound: {fileID: 0}
+  summonSound: {fileID: 8300000, guid: c84b3a1338be41058f30b15b975934d1, type: 3}
+  pulseSound: {fileID: 8300000, guid: 771d28b43c4145719de9605ae9f518dd, type: 3}
 --- !u!1 &2662810581599206646
 GameObject:
   m_ObjectHideFlags: 0

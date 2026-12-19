@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 3396445269529587857}
   - component: {fileID: 9014619138814408860}
   - component: {fileID: 6460089728488010684}
+  - component: {fileID: 2998444908187855821}
   m_Layer: 0
   m_Name: Chest
   m_TagString: Untagged
@@ -208,3 +209,18 @@ MonoBehaviour:
   - {fileID: 6084008822257206164, guid: b21147de49c8b46a0a09c8be3bf3178f, type: 3}
   idleFrameTime: 0.15
   openFrameTime: 0.08
+--- !u!114 &2998444908187855821
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6988021624680333810}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 361c194761ec406dae2afe2a7fbe203f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractPrompt
+  promptPrefab: {fileID: 598619304928291592, guid: f720206082154e61be9f77d0fec7dbdb, type: 3}
+  action: Open
+  offset: {x: 0, y: 1.6}

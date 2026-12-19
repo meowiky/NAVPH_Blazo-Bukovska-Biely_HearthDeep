@@ -52,6 +52,12 @@ public class FinalBoss : MonoBehaviour
     [SerializeField] private int pulseCount = 8;
     [SerializeField] private int pulseDamage = 10;
 
+    [Header("Sound")]
+    [SerializeField] private AudioClip music;
+    [SerializeField] private AudioClip chargeSound;
+    [SerializeField] private AudioClip summonSound;
+    [SerializeField] private AudioClip pulseSound;
+
     private CharacterMotor motor;
     private Health health;
     private Transform player;
@@ -87,6 +93,7 @@ public class FinalBoss : MonoBehaviour
         chargeWarning.SetActive(false);
         nextCharge = Time.time + chargeCooldown;
         nextSummon = Time.time + summonCooldown;
+        MusicPlayer.Play(music);
     }
 
     private void Update()
@@ -135,6 +142,7 @@ public class FinalBoss : MonoBehaviour
             chargeState = ChargeState.Windup;
             chargeTimer = Time.time + chargeWindup;
             chargeWarning.SetActive(true);
+            SoundEffects.Play(chargeSound);
         }
     }
 
@@ -168,6 +176,7 @@ public class FinalBoss : MonoBehaviour
     private void Summon()
     {
         nextSummon = Time.time + summonCooldown;
+        SoundEffects.Play(summonSound);
         for (int i = 0; i < summonCount; i++)
         {
             GameObject prefab = summonPrefabs[Random.Range(0, summonPrefabs.Length)];
@@ -228,6 +237,7 @@ public class FinalBoss : MonoBehaviour
     private void Pulse()
     {
         nextPulse = Time.time + pulseCooldown;
+        SoundEffects.Play(pulseSound);
         int damage = Mathf.RoundToInt(pulseDamage * health.DamageMultiplier);
         for (int i = 0; i < pulseCount; i++)
         {
@@ -239,6 +249,7 @@ public class FinalBoss : MonoBehaviour
 
     private void OnDied()
     {
+        MusicPlayer.Play(null);
         DungeonManager.Instance.WinRun();
     }
 }

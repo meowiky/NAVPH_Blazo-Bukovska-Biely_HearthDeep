@@ -9,6 +9,7 @@ public class Bomb : MonoBehaviour
     [SerializeField] private float fuseTime = 1f;
     [SerializeField] private float radius = 1.2f;
     [SerializeField] private GameObject warning;
+    [SerializeField] private AudioClip explodeSound;
 
     private Vector3 start;
     private Vector3 target;
@@ -43,6 +44,7 @@ public class Bomb : MonoBehaviour
 
     private void Explode()
     {
+        SoundEffects.Play(explodeSound);
         HashSet<Health> hitTargets = new();
         foreach (Collider2D hit in Physics2D.OverlapCircleAll(transform.position, radius))
         {

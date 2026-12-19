@@ -1,11 +1,10 @@
+using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class SettingsScreen : MonoBehaviour
 {
-    [SerializeField] private MainMenu menu;
-
     [Header("Audio")]
     [SerializeField] private Slider masterSlider;
     [SerializeField] private TMP_Text masterValue;
@@ -22,6 +21,8 @@ public class SettingsScreen : MonoBehaviour
     [SerializeField] private Color trackOff = new Color(0.35f, 0.33f, 0.32f);
 
     [SerializeField] private Button backButton;
+
+    public event Action Closed;
 
     private void Awake()
     {
@@ -41,7 +42,7 @@ public class SettingsScreen : MonoBehaviour
             sfxValue.text = Percent(value);
         });
         fullscreenToggle.onValueChanged.AddListener(SetFullscreen);
-        backButton.onClick.AddListener(menu.ShowMain);
+        backButton.onClick.AddListener(() => Closed?.Invoke());
     }
 
     private void OnEnable()

@@ -643,6 +643,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MeleeAttack
   actionDelay: 0.3
+  attackSound: {fileID: 8300000, guid: 4432baa8cc22451cb123e78edd9b5119, type: 3}
   sword: {fileID: 11400000, guid: 5c159e4996abb4beebe60e81a685db53, type: 2}
   tier: 0
   weaponLayer: {fileID: 359962946}
@@ -667,6 +668,7 @@ MonoBehaviour:
   invulnerableTime: 0.5
   destroyOnDeath: 0
   damageReduction: 0
+  hurtSound: {fileID: 8300000, guid: 0c17ed5620a84d599fc64de5fff90b0e, type: 3}
 --- !u!114 &444351737
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1687,6 +1689,51 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d96c9fa276e644ec6964ef6509f5c199, type: 3}
+--- !u!1 &731000001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 731000003}
+  - component: {fileID: 731000002}
+  m_Layer: 0
+  m_Name: Music
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &731000002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 731000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27b19073dc4945caacbe364599e97611, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneMusic
+  music: {fileID: 8300000, guid: f8117287c92b4d4eaf162e8aa7b1d389, type: 3}
+--- !u!4 &731000003
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 731000001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1698,3 +1745,4 @@ SceneRoots:
   - {fileID: 836843279}
   - {fileID: 996212399}
   - {fileID: 1609775840}
+  - {fileID: 731000003}

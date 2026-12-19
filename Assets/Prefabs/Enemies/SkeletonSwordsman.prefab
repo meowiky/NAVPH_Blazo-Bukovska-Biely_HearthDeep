@@ -139,6 +139,7 @@ MonoBehaviour:
   invulnerableTime: 0.1
   destroyOnDeath: 1
   damageReduction: 0
+  hurtSound: {fileID: 0}
 --- !u!114 &5830192889203855549
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -152,6 +153,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MeleeAttack
   actionDelay: 0.3
+  attackSound: {fileID: 8300000, guid: 4432baa8cc22451cb123e78edd9b5119, type: 3}
   sword: {fileID: 11400000, guid: 5c159e4996abb4beebe60e81a685db53, type: 2}
   tier: 0
   weaponLayer: {fileID: 4408889317637367815}

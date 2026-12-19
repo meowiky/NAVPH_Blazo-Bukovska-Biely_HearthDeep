@@ -6,6 +6,8 @@ using UnityEngine.SceneManagement;
 
 public class DungeonManager : MonoBehaviour
 {
+    private const float ExitSpacing = 3.5f;
+
     [SerializeField] private DungeonConfig config;
 
 #if UNITY_EDITOR
@@ -199,11 +201,13 @@ public class DungeonManager : MonoBehaviour
 
     private void SpawnExits(Room room)
     {
-        // exits spawn in the center of room
-        Instantiate(config.ExitUpPrefab, room.Center + Vector3.left * 1.5f, Quaternion.identity, room.transform);
+        // exits spawn in the center of room, side by side when both are there
+        bool hasDown = CurrentFloor < config.LastFloor;
+        float offset = hasDown ? ExitSpacing : 0f;
+        Instantiate(config.ExitUpPrefab, room.Center + Vector3.left * offset, Quaternion.identity, room.transform);
 
-        if (CurrentFloor < config.LastFloor)
-            Instantiate(config.StairsDownPrefab, room.Center + Vector3.right * 1.5f, Quaternion.identity, room.transform);
+        if (hasDown)
+            Instantiate(config.StairsDownPrefab, room.Center + Vector3.right * offset, Quaternion.identity, room.transform);
     }
 
 #if UNITY_EDITOR

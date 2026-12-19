@@ -30,6 +30,7 @@ public class MainMenu : MonoBehaviour
         loadButton.onClick.AddListener(() => ShowSaveSlots(SaveSlotsScreen.Mode.Load));
         settingsButton.onClick.AddListener(ShowSettings);
         quitButton.onClick.AddListener(Quit);
+        settingsScreen.Closed += ShowMain;
     }
 
     private void Start()
